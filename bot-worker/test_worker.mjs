@@ -591,4 +591,36 @@ describe('worker.fetch end-to-end with mocked fetch', () => {
     );
     assert.equal(badMethod.status, 405);
   });
+
+  it('supports Cloudflare Secrets Store bindings with async .get()', async () => {
+    const storeEnv = {
+      ...ENV,
+      TELEGRAM_BOT_TOKEN: { async get() { return ENV.TELEGRAM_BOT_TOKEN; } },
+      WEBHOOK_SECRET: { async get() { return ENV.WEBHOOK_SECRET; } },
+    };
+
+    const unauth = await worker.fetch(
+      new Request('https://bot.example.com/webhook', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ update_id: 1 }),
+      }),
+      storeEnv
+    );
+    assert.equal(unauth.status, 401);
+
+    const ok = await worker.fetch(
+      new Request('https://bot.example.com/webhook', {
+        method: 'POST',
+        headers: {
+          'content-type': 'application/json',
+          'X-Telegram-Bot-Api-Secret-Token': ENV.WEBHOOK_SECRET,
+        },
+        body: JSON.stringify({ update_id: 2, message: { chat: { id: 1, type: 'private' }, text: '/start' } }),
+      }),
+      storeEnv
+    );
+    assert.equal(ok.status, 200);
+    assert.ok(calls.some((c) => c.url.includes('/sendMessage')));
+  });
 });

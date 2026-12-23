@@ -14,6 +14,17 @@ MINI_APP_URL = "https://denyysss.github.io/ai-radar/"
 #   npx wrangler secret put TELEGRAM_BOT_TOKEN
 #   npx wrangler secret put WEBHOOK_SECRET
 #
+# Cloudflare Secrets Store bindings (keeps dashboard settings in sync on deploy):
+[[secrets_store_secrets]]
+binding = "TELEGRAM_BOT_TOKEN"
+store_id = "e1f7ed28fe384e07bd2dd9c690cc715e"
+secret_name = "TELEGRAM_BOT_TOKEN"
+
+[[secrets_store_secrets]]
+binding = "WEBHOOK_SECRET"
+store_id = "e1f7ed28fe384e07bd2dd9c690cc715e"
+secret_name = "WEBHOOK_SECRET"
+
 # Deploy:
 #   cd bot-worker
 #   npx wrangler deploy

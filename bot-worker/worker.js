@@ -875,6 +875,15 @@ function needsDataFetch(command, chatType) {
   return Boolean(FILTER_ALIASES[command] && CALLBACK_FILTERS.has(FILTER_ALIASES[command]));
 }
 
+async function resolveSecret(value) {
+  if (typeof value === 'string') return value;
+  if (value && typeof value.get === 'function') {
+    const resolved = await value.get();
+    return typeof resolved === 'string' ? resolved : '';
+  }
+  return '';
+}
+
 export default {
   async fetch(request, env = {}, _ctx) {
     const url = new URL(request.url);
@@ -898,7 +907,7 @@ export default {
       return jsonResponse({ ok: false, error: 'Method not allowed' }, 405);
     }
 
-    const webhookSecret = typeof env.WEBHOOK_SECRET === 'string' ? env.WEBHOOK_SECRET : '';
+    const webhookSecret = await resolveSecret(env.WEBHOOK_SECRET);
     if (webhookSecret.length > 0) {
       const providedSecret = request.headers.get('X-Telegram-Bot-Api-Secret-Token') ?? '';
       if (!timingSafeEqual(providedSecret, webhookSecret)) {
@@ -913,7 +922,7 @@ export default {
       return jsonResponse({ ok: false, error: 'Invalid JSON' }, 400);
     }
 
-    const token = typeof env.TELEGRAM_BOT_TOKEN === 'string' ? env.TELEGRAM_BOT_TOKEN.trim() : '';
+    const token = (await resolveSecret(env.TELEGRAM_BOT_TOKEN)).trim();
     if (!token) {
       return jsonResponse({ ok: false, error: 'Bot token not configured' }, 500);
     }
