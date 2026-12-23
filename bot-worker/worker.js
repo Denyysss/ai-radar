@@ -1018,6 +1018,24 @@ export default {
       return jsonResponse({ ok: true, ignored: true });
     }
 
+    if (parsed.command === 'chatid') {
+      const threadId = message.message_thread_id;
+      const lines = [
+        `🆔 <b>Chat ID:</b> <code>${escapeHtml(String(chatId))}</code>`,
+        `📁 <b>Тип:</b> <code>${escapeHtml(String(chatType))}</code>`,
+      ];
+      if (threadId !== undefined) {
+        lines.push(`🧵 <b>Topic ID:</b> <code>${escapeHtml(String(threadId))}</code>`);
+      }
+      await callTelegram(token, 'sendMessage', {
+        chat_id: chatId,
+        ...(threadId !== undefined ? { message_thread_id: threadId } : {}),
+        text: lines.join('\n'),
+        parse_mode: 'HTML',
+      });
+      return jsonResponse({ ok: true });
+    }
+
     let items = [];
     let meta = null;
     if (needsDataFetch(parsed.command, chatType)) {
