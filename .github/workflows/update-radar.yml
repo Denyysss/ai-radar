@@ -2,8 +2,8 @@ name: Update AI Radar
 
 on:
   schedule:
-    # Runs every 2 hours on GitHub servers (even when your PC is off)
-    - cron: '0 */2 * * *'
+    # Off-hour minute (:50) avoids GitHub Actions top-of-hour cron drops/delays (runs every 2h, 24/7)
+    - cron: '50 */2 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
