@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T19:38:30Z",
-  "total_items": 147,
+  "updated_at": "2026-12-23T19:59:48Z",
+  "total_items": 145,
   "sources_checked": 29,
-  "sources_ok": 28,
+  "sources_ok": 29,
   "sources": [
     {
       "id": "openai-news",
@@ -175,9 +175,9 @@
     {
       "id": "class-central",
       "name": "Class Central Report",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "count": 9,
+      "error": null
     },
     {
       "id": "coursera-blog",
@@ -208,11 +208,11 @@
       "error": null
     }
   ],
-  "ai_summarized": 147,
+  "ai_summarized": 145,
   "categories": {
-    "release": 93,
-    "limits": 16,
-    "course": 15,
-    "freebie": 23
+    "release": 95,
+    "limits": 15,
+    "course": 13,
+    "freebie": 22
   }
 }
