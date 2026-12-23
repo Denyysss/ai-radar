@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T13:39:58Z",
-  "total_items": 134,
+  "updated_at": "2026-12-23T19:38:30Z",
+  "total_items": 147,
   "sources_checked": 29,
   "sources_ok": 28,
   "sources": [
@@ -14,9 +14,9 @@
     {
       "id": "deepmind-blog",
       "name": "Google DeepMind",
-      "ok": false,
-      "count": 0,
-      "error": "not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "count": 12,
+      "error": null
     },
     {
       "id": "google-ai-blog",
@@ -175,9 +175,9 @@
     {
       "id": "class-central",
       "name": "Class Central Report",
-      "ok": true,
-      "count": 9,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "coursera-blog",
@@ -208,11 +208,11 @@
       "error": null
     }
   ],
-  "ai_summarized": 134,
+  "ai_summarized": 147,
   "categories": {
-    "release": 86,
-    "limits": 13,
-    "course": 13,
-    "freebie": 22
+    "release": 93,
+    "limits": 16,
+    "course": 15,
+    "freebie": 23
   }
 }

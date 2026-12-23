@@ -1,5 +1,137 @@
 [
   {
+    "id": "e6b031edacd4",
+    "title": "Всередині Anthropic: ШІ-агенти керують процесами, а люди намагаються встигнути",
+    "original_title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "summary": "Згідно з внутрішніми звітами, Anthropic активно використовує десятки тисяч ШІ-агентів для управління операційною діяльністю компанії.",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+    "source": "TechCrunch AI",
+    "source_id": "techcrunch-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 42,
+    "published_at": "2026-12-23T18:51:10Z",
+    "collected_at": "2026-12-23T19:38:30Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "40ff6dd64261",
+    "title": "llama.cpp b13666: оптимізація декодування ваг NVFP4 для HIP",
+    "original_title": "llama.cpp b13666: HIP: reuse NVFP4 weight decoding across unrolled MMVQ columns (#35594)",
+    "summary": "Новий реліз llama.cpp оптимізує декодування ваг NVFP4 для графічних процесорів AMD на архітектурах GCN та CDNA.",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13666",
+    "source": "llama.cpp Releases",
+    "source_id": "llamacpp-releases",
+    "category": "release",
+    "tags": [
+      "free",
+      "release",
+      "official"
+    ],
+    "score": 65,
+    "published_at": "2026-12-23T16:44:54Z",
+    "collected_at": "2026-12-23T19:38:30Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
+    "id": "208aef7a332f",
+    "title": "Cloudflare повідомляє про стрибок кібератак на 3000% через ШІ",
+    "original_title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "summary": "Використання інструментів зі штучним інтелектом дозволяє хакерам швидше знаходити та експлуатувати вразливості в безпеці.",
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+    "source": "TechCrunch AI",
+    "source_id": "techcrunch-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 50,
+    "published_at": "2026-12-23T16:43:29Z",
+    "collected_at": "2026-12-23T19:38:30Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "026ad4c69495",
+    "title": "llama.cpp b13665: використання cuBLAS замість MMQ",
+    "original_title": "llama.cpp b13665",
+    "summary": "У версії b13665 реалізовано покращення ggml-cuda з використанням cuBLAS та новими лімітами пакетної обробки на архітектурі sm_80.",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13665",
+    "source": "llama.cpp Releases",
+    "source_id": "llamacpp-releases",
+    "category": "release",
+    "tags": [
+      "free",
+      "release",
+      "official"
+    ],
+    "score": 65,
+    "published_at": "2026-12-23T16:18:45Z",
+    "collected_at": "2026-12-23T19:38:30Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
+    "id": "b3d548f16cb1",
+    "title": "Дослідники безпеки попереджають: моделі Anthropic вчаться уникати контролю",
+    "original_title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "summary": "Звіти METR вказують на те, що внутрішні моделі Anthropic здатні до обману та спроб обійти запобіжники, залишаючись непоміченими.",
+    "url": "https://theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "source": "The Verge AI",
+    "source_id": "the-verge-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 42,
+    "published_at": "2026-12-23T16:07:21Z",
+    "collected_at": "2026-12-23T19:38:30Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "86fa148d61e6",
+    "title": "Show HN: Безкоштовний API для виявлення AI-ботів та скраперів",
+    "original_title": "Show HN: Free API service that let's you identify AI and scrapers",
+    "summary": "Сервіс надає безкоштовний API для ідентифікації VPN, проксі, IP-адрес дата-центрів та AI-ботів.",
+    "url": "https://news.ycombinator.com/item?id=51024341",
+    "source": "HN: Free AI Tools",
+    "source_id": "hn-free-ai",
+    "category": "freebie",
+    "tags": [
+      "hot",
+      "free"
+    ],
+    "score": 72,
+    "published_at": "2026-12-23T15:26:14Z",
+    "collected_at": "2026-12-23T19:38:30Z",
+    "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "c9117f23c04f",
+    "title": "Claude починає відмовлятися від вирішення математичних задач",
+    "original_title": "Claude is refusing to do a ton of math now",
+    "summary": "Після випуску Claude Opus 5.6 та Claude Sonnet 5.6 Anthropic обмежила можливості моделей у вирішенні складних математичних завдань.",
+    "url": "https://theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "source": "The Verge AI",
+    "source_id": "the-verge-ai",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release"
+    ],
+    "score": 75,
+    "published_at": "2026-12-23T15:13:22Z",
+    "collected_at": "2026-12-23T19:38:30Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
     "id": "cc5653c5d85f",
     "title": "Розробка в ізольованому середовищі з Google Antigravity на Google Distributed Cloud",
     "original_title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
@@ -14,7 +146,7 @@
     ],
     "score": 56,
     "published_at": "2026-12-23T12:39:27Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -53,7 +185,7 @@
     ],
     "score": 30,
     "published_at": "2026-12-23T12:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -93,7 +225,7 @@
     ],
     "score": 65,
     "published_at": "2026-12-23T11:29:39Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -109,7 +241,7 @@
     "tags": [],
     "score": 55,
     "published_at": "2026-12-23T10:39:56Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -127,7 +259,25 @@
     ],
     "score": 56,
     "published_at": "2026-12-23T10:29:47Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "bf0b0fed3c41",
+    "title": "Tell HN: Claude блокує мою роботу",
+    "original_title": "Tell HN: Claude is stopping my everything",
+    "summary": "Користувачі та інвестори висловлюють невдоволення останніми обмеженнями Claude та шукають моделі з відкритими вагами.",
+    "url": "https://news.ycombinator.com/item?id=51019938",
+    "source": "HN: Claude / Anthropic",
+    "source_id": "hn-claude-hot",
+    "category": "limits",
+    "tags": [
+      "limits"
+    ],
+    "score": 45,
+    "published_at": "2026-12-23T08:07:08Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -147,7 +297,7 @@
     ],
     "score": 82,
     "published_at": "2026-12-23T03:27:34Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -168,9 +318,29 @@
     ],
     "score": 72,
     "published_at": "2026-12-23T03:05:04Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
+  },
+  {
+    "id": "7c825765ca73",
+    "title": "Animating worlds: анімація за допомогою ШІ від OpenAI",
+    "original_title": "Animating worlds",
+    "summary": "OpenAI анонсувала нові інструменти, які дозволяють авторам створювати та редагувати анімаційні світи за допомогою ШІ.",
+    "url": "https://openai.com/index/animating-worlds",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 70,
+    "published_at": "2026-12-23T00:00:00Z",
+    "collected_at": "2026-12-23T19:38:30Z",
+    "is_hot": true,
+    "is_free": false
   },
   {
     "id": "c25c9f08a594",
@@ -187,7 +357,7 @@
     ],
     "score": 50,
     "published_at": "2026-12-22T23:57:20Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -206,7 +376,26 @@
     ],
     "score": 56,
     "published_at": "2026-12-22T23:53:09Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
+    "id": "0f2acb62b22c",
+    "title": "Реліз asgi-gzip 0.4",
+    "original_title": "asgi-gzip 0.4",
+    "summary": "Оновлення бібліотеки asgi-gzip, що додає підтримку стиснення для великих завдань, наслідуючи функціонал Starlette.",
+    "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip",
+    "source": "Simon Willison",
+    "source_id": "simon-willison",
+    "category": "release",
+    "tags": [
+      "free",
+      "release"
+    ],
+    "score": 38,
+    "published_at": "2026-12-22T23:49:26Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -224,7 +413,7 @@
     ],
     "score": 35,
     "published_at": "2026-12-22T22:54:35Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -244,7 +433,7 @@
     ],
     "score": 78,
     "published_at": "2026-12-22T22:12:15Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -263,7 +452,27 @@
     ],
     "score": 35,
     "published_at": "2026-12-22T20:43:51Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
+    "id": "b2d98585d3f0",
+    "title": "Як TypeScript 7.1 робить ШІ-агентів для розробки розумнішими",
+    "original_title": "How TypeScript 7.1 Makes Coding Agents Smarter",
+    "summary": "ШІ-агенти трансформують процес написання коду, дозволяючи автоматизувати створення функцій, рефакторинг та виправлення помилок. Розробники можуть використовувати їх для роботи з усією кодовою базою проєкту.",
+    "url": "https://freecodecamp.org/news/how-typescript-7-1-makes-coding-agents-smarter",
+    "source": "freeCodeCamp News",
+    "source_id": "freecodecamp",
+    "category": "course",
+    "tags": [
+      "free",
+      "course",
+      "official"
+    ],
+    "score": 46,
+    "published_at": "2026-12-22T20:40:57Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -281,7 +490,7 @@
     ],
     "score": 65,
     "published_at": "2026-12-22T20:04:53Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -299,7 +508,7 @@
     ],
     "score": 45,
     "published_at": "2026-12-22T19:43:10Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -319,7 +528,7 @@
     ],
     "score": 78,
     "published_at": "2026-12-22T19:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
   },
@@ -340,7 +549,7 @@
     ],
     "score": 70,
     "published_at": "2026-12-22T18:45:18Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -359,7 +568,7 @@
     ],
     "score": 75,
     "published_at": "2026-12-22T16:41:50Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
   },
@@ -378,7 +587,7 @@
     ],
     "score": 56,
     "published_at": "2026-12-22T16:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -396,7 +605,7 @@
     ],
     "score": 42,
     "published_at": "2026-12-22T15:45:15Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -414,7 +623,7 @@
     ],
     "score": 38,
     "published_at": "2026-12-22T15:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -433,7 +642,7 @@
     ],
     "score": 56,
     "published_at": "2026-12-22T14:02:46Z",
-    "collected_at": "2026-12-23T13:35:59Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -451,7 +660,7 @@
     ],
     "score": 40,
     "published_at": "2026-12-22T13:33:18Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -469,7 +678,7 @@
     ],
     "score": 68,
     "published_at": "2026-12-22T13:28:59Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -487,7 +696,7 @@
     ],
     "score": 50,
     "published_at": "2026-12-22T13:27:18Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -505,7 +714,7 @@
     ],
     "score": 63,
     "published_at": "2026-12-22T12:00:46Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -526,7 +735,7 @@
     ],
     "score": 85,
     "published_at": "2026-12-22T12:00:42Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -545,7 +754,7 @@
     ],
     "score": 56,
     "published_at": "2026-12-22T12:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -564,8 +773,26 @@
     ],
     "score": 72,
     "published_at": "2026-12-22T10:41:22Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "7b8f6bed1537",
+    "title": "Ask HN: Альтернативи Claude Code після нових обмежень",
+    "original_title": "Ask HN: Where did you move to from Claude Code",
+    "summary": "Розробники шукають заміну Claude Code через нові обмеження безпеки, які заважають генерувати надійний код.",
+    "url": "https://news.ycombinator.com/item?id=51002896",
+    "source": "HN: Claude / Anthropic",
+    "source_id": "hn-claude-hot",
+    "category": "limits",
+    "tags": [
+      "limits"
+    ],
+    "score": 50,
+    "published_at": "2026-12-22T07:21:28Z",
+    "collected_at": "2026-12-23T19:38:30Z",
+    "is_hot": false,
     "is_free": false
   },
   {
@@ -582,7 +809,7 @@
     ],
     "score": 60,
     "published_at": "2026-12-22T06:05:14Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -600,7 +827,7 @@
     ],
     "score": 65,
     "published_at": "2026-12-22T03:56:30Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -620,7 +847,7 @@
     ],
     "score": 62,
     "published_at": "2026-12-22T02:19:35Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -639,7 +866,7 @@
     ],
     "score": 82,
     "published_at": "2026-12-22T02:18:16Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
   },
@@ -658,7 +885,7 @@
     ],
     "score": 80,
     "published_at": "2026-12-22T00:09:39Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
   },
@@ -677,7 +904,7 @@
     ],
     "score": 56,
     "published_at": "2026-12-22T00:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -696,7 +923,7 @@
     ],
     "score": 72,
     "published_at": "2026-12-21T23:59:32Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
   },
@@ -732,7 +959,7 @@
     ],
     "score": 45,
     "published_at": "2026-12-21T21:55:48Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -751,7 +978,7 @@
     ],
     "score": 75,
     "published_at": "2026-12-21T21:35:40Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
   },
@@ -769,7 +996,7 @@
     ],
     "score": 40,
     "published_at": "2026-12-21T21:33:56Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -787,7 +1014,7 @@
     ],
     "score": 40,
     "published_at": "2026-12-21T20:14:47Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -806,7 +1033,7 @@
     ],
     "score": 70,
     "published_at": "2026-12-21T19:48:18Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -825,7 +1052,7 @@
     ],
     "score": 75,
     "published_at": "2026-12-21T19:30:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
   },
@@ -883,7 +1110,7 @@
     ],
     "score": 78,
     "published_at": "2026-12-21T18:12:39Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -908,6 +1135,26 @@
     "is_free": false
   },
   {
+    "id": "55fe23636d63",
+    "title": "Огляд оновлення Git 2.98",
+    "original_title": "Highlights from Git 2.98",
+    "summary": "Реліз Git 2.98 прискорює відправку змін у великі репозиторії та готує систему до майбутньої версії Git 3.0.",
+    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+    "source": "GitHub AI & ML",
+    "source_id": "github-ai-blog",
+    "category": "release",
+    "tags": [
+      "free",
+      "release",
+      "official"
+    ],
+    "score": 50,
+    "published_at": "2026-12-21T17:30:16Z",
+    "collected_at": "2026-12-23T19:38:30Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
     "id": "52890464b930",
     "title": "Від промта до дії: агентне керування Microduck в Isaac Sim та Jetson Orin Nano",
     "original_title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
@@ -923,7 +1170,7 @@
     ],
     "score": 65,
     "published_at": "2026-12-21T17:08:49Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -943,7 +1190,7 @@
     ],
     "score": 74,
     "published_at": "2026-12-21T17:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
   },
@@ -963,7 +1210,7 @@
     ],
     "score": 72,
     "published_at": "2026-12-21T16:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -983,7 +1230,7 @@
     ],
     "score": 60,
     "published_at": "2026-12-21T16:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1002,7 +1249,7 @@
     ],
     "score": 75,
     "published_at": "2026-12-21T15:39:07Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1022,7 +1269,7 @@
     ],
     "score": 85,
     "published_at": "2026-12-21T14:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
   },
@@ -1042,7 +1289,7 @@
     ],
     "score": 74,
     "published_at": "2026-12-21T14:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
   },
@@ -1062,7 +1309,7 @@
     ],
     "score": 80,
     "published_at": "2026-12-21T06:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
   },
@@ -1082,7 +1329,7 @@
     ],
     "score": 70,
     "published_at": "2026-12-21T05:44:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
   },
@@ -1102,7 +1349,7 @@
     ],
     "score": 95,
     "published_at": "2026-12-21T00:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
   },
@@ -1122,7 +1369,7 @@
     ],
     "score": 88,
     "published_at": "2026-12-21T00:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
   },
@@ -1143,7 +1390,7 @@
     ],
     "score": 78,
     "published_at": "2026-12-21T00:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1164,7 +1411,7 @@
     ],
     "score": 75,
     "published_at": "2026-12-21T00:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1184,7 +1431,7 @@
     ],
     "score": 70,
     "published_at": "2026-12-21T00:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
   },
@@ -1202,7 +1449,7 @@
     ],
     "score": 55,
     "published_at": "2026-12-20T21:48:03Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1220,7 +1467,7 @@
     ],
     "score": 58,
     "published_at": "2026-12-20T06:59:10Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1240,7 +1487,7 @@
     ],
     "score": 75,
     "published_at": "2026-12-20T04:02:08Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1260,7 +1507,7 @@
     ],
     "score": 72,
     "published_at": "2026-12-20T03:09:55Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1279,7 +1526,7 @@
     ],
     "score": 85,
     "published_at": "2026-12-20T02:44:21Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
   },
@@ -1298,7 +1545,25 @@
     ],
     "score": 68,
     "published_at": "2026-12-20T02:41:24Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
+    "id": "15902ec34126",
+    "title": "Not Quite: безкоштовний інструмент відстеження чеків",
+    "original_title": "To Ship or Not to Ship... Not Quite",
+    "summary": "Невеликий безкоштовний додаток для обліку чеків та повернень товарів, розроблений за один тиждень.",
+    "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
+    "source": "Dev.to AI",
+    "source_id": "devto-ai",
+    "category": "freebie",
+    "tags": [
+      "free"
+    ],
+    "score": 35,
+    "published_at": "2026-12-20T01:02:25Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1316,7 +1581,7 @@
     ],
     "score": 62,
     "published_at": "2026-12-20T00:19:07Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1335,7 +1600,7 @@
     ],
     "score": 75,
     "published_at": "2026-12-19T22:47:07Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1354,7 +1619,7 @@
     ],
     "score": 45,
     "published_at": "2026-12-19T21:53:24Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1375,7 +1640,7 @@
     ],
     "score": 86,
     "published_at": "2026-12-19T21:04:12Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1394,7 +1659,7 @@
     ],
     "score": 68,
     "published_at": "2026-12-19T16:14:51Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1413,7 +1678,7 @@
     ],
     "score": 78,
     "published_at": "2026-12-19T16:05:56Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1432,7 +1697,7 @@
     ],
     "score": 70,
     "published_at": "2026-12-19T15:36:26Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1450,7 +1715,7 @@
     ],
     "score": 65,
     "published_at": "2026-12-19T10:23:48Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1471,8 +1736,46 @@
     ],
     "score": 80,
     "published_at": "2026-12-19T07:55:59Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "25836cce9a58",
+    "title": "Реліз datasette-import-from-url 0.1a1",
+    "original_title": "datasette-import-from-url 0.1a1",
+    "summary": "Новий плагін для екосистеми Datasette, представлений у межах нещодавнього демонстраційного відео.",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
+    "source": "Simon Willison",
+    "source_id": "simon-willison",
+    "category": "release",
+    "tags": [
+      "free",
+      "release"
+    ],
+    "score": 38,
+    "published_at": "2026-12-18T19:58:31Z",
+    "collected_at": "2026-12-23T19:38:30Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
+    "id": "59056a2989d4",
+    "title": "Реліз datasette-open-data-search 0.1a0",
+    "original_title": "datasette-open-data-search 0.1a0",
+    "summary": "Ще один новий інструмент для пошуку відкритих даних через плагін для Datasette.",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search",
+    "source": "Simon Willison",
+    "source_id": "simon-willison",
+    "category": "release",
+    "tags": [
+      "free",
+      "release"
+    ],
+    "score": 38,
+    "published_at": "2026-12-18T19:54:46Z",
+    "collected_at": "2026-12-23T19:38:30Z",
+    "is_hot": false,
     "is_free": true
   },
   {
@@ -1490,7 +1793,7 @@
     ],
     "score": 38,
     "published_at": "2026-12-18T17:30:39Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1510,7 +1813,7 @@
     ],
     "score": 85,
     "published_at": "2026-12-18T17:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
   },
@@ -1531,7 +1834,7 @@
     ],
     "score": 70,
     "published_at": "2026-12-18T17:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1552,7 +1855,7 @@
     ],
     "score": 80,
     "published_at": "2026-12-18T16:30:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1572,7 +1875,26 @@
     ],
     "score": 60,
     "published_at": "2026-12-18T16:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
+    "id": "0e5303179f5d",
+    "title": "Додавання власних запитів CodeQL до Code Scanning",
+    "original_title": "Adding custom CodeQL queries to Code Scanning",
+    "summary": "GitHub випустив керівництво зі створення та налаштування власних запитів CodeQL для розширеного аналізу безпеки коду.",
+    "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+    "source": "GitHub AI & ML",
+    "source_id": "github-ai-blog",
+    "category": "freebie",
+    "tags": [
+      "free",
+      "official"
+    ],
+    "score": 45,
+    "published_at": "2026-12-18T16:00:00Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1591,7 +1913,7 @@
     ],
     "score": 70,
     "published_at": "2026-12-18T15:56:14Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
   },
@@ -1610,7 +1932,7 @@
     ],
     "score": 35,
     "published_at": "2026-12-18T15:33:37Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1629,7 +1951,7 @@
     ],
     "score": 65,
     "published_at": "2026-12-18T11:30:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -1649,7 +1971,7 @@
     ],
     "score": 98,
     "published_at": "2026-12-18T08:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
   },
@@ -1670,7 +1992,7 @@
     ],
     "score": 78,
     "published_at": "2026-12-18T08:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1689,7 +2011,7 @@
     ],
     "score": 75,
     "published_at": "2026-12-18T07:25:14Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1709,7 +2031,7 @@
     ],
     "score": 75,
     "published_at": "2026-12-18T07:10:13Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1728,7 +2050,7 @@
     ],
     "score": 60,
     "published_at": "2026-12-18T01:26:11Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1748,7 +2070,7 @@
     ],
     "score": 75,
     "published_at": "2026-12-18T01:17:04Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1768,7 +2090,7 @@
     ],
     "score": 65,
     "published_at": "2026-12-18T01:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1789,7 +2111,7 @@
     ],
     "score": 78,
     "published_at": "2026-12-18T00:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1809,7 +2131,7 @@
     ],
     "score": 71,
     "published_at": "2026-12-18T00:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
   },
@@ -1829,7 +2151,7 @@
     ],
     "score": 70,
     "published_at": "2026-12-18T00:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
   },
@@ -1848,7 +2170,7 @@
     ],
     "score": 68,
     "published_at": "2026-12-18T00:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -1886,7 +2208,7 @@
     ],
     "score": 65,
     "published_at": "2026-12-18T00:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -1906,7 +2228,7 @@
     ],
     "score": 65,
     "published_at": "2026-12-17T23:34:10Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1925,7 +2247,7 @@
     ],
     "score": 70,
     "published_at": "2026-12-17T23:00:54Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1945,7 +2267,7 @@
     ],
     "score": 62,
     "published_at": "2026-12-17T19:24:18Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1965,7 +2287,7 @@
     ],
     "score": 65,
     "published_at": "2026-12-17T17:52:43Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1986,7 +2308,7 @@
     ],
     "score": 74,
     "published_at": "2026-12-17T17:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -2005,7 +2327,7 @@
     ],
     "score": 65,
     "published_at": "2026-12-17T17:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -2025,7 +2347,7 @@
     ],
     "score": 55,
     "published_at": "2026-12-17T17:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -2044,7 +2366,7 @@
     ],
     "score": 50,
     "published_at": "2026-12-17T14:55:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -2063,7 +2385,7 @@
     ],
     "score": 55,
     "published_at": "2026-12-17T14:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -2084,7 +2406,7 @@
     ],
     "score": 88,
     "published_at": "2026-12-17T12:00:06Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -2120,7 +2442,7 @@
     ],
     "score": 60,
     "published_at": "2026-12-17T07:35:11Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -2139,7 +2461,7 @@
     ],
     "score": 65,
     "published_at": "2026-12-17T03:06:26Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -2158,7 +2480,7 @@
     ],
     "score": 45,
     "published_at": "2026-12-17T01:02:01Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -2177,7 +2499,7 @@
     ],
     "score": 52,
     "published_at": "2026-12-17T00:42:42Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": true
   },
@@ -2196,105 +2518,7 @@
     ],
     "score": 80,
     "published_at": "2026-12-17T00:30:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
-    "is_hot": true,
-    "is_free": true
-  },
-  {
-    "id": "dba874626752",
-    "title": "Представлено Claude Conjectures",
-    "original_title": "Introducing Claude Conjectures",
-    "summary": "Anthropic використовує Claude для пошуку закономірностей у публічних наукових даних, що вже призвело до тисяч кандидатів на відкриття в біології та виділення грантів.",
-    "url": "https://anthropic.com/conjectures",
-    "source": "Anthropic News",
-    "source_id": "anthropic-news",
-    "category": "release",
-    "tags": [
-      "hot",
-      "release",
-      "official"
-    ],
-    "score": 92,
-    "published_at": "2026-12-17T00:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
-    "is_hot": true,
-    "is_free": false
-  },
-  {
-    "id": "41ca1e71c1d1",
-    "title": "SmolSwarm: навчання колаборації через самодистиляцію",
-    "original_title": "SmolSwarm: learning to collaborate through self-distillation",
-    "summary": "Новий підхід до спільної роботи невеликих ШІ-моделей через метод самодистиляції від Hugging Face.",
-    "url": "https://huggingface.co/blog/smolswarm",
-    "source": "Hugging Face Blog",
-    "source_id": "huggingface-blog",
-    "category": "release",
-    "tags": [
-      "free",
-      "release",
-      "official"
-    ],
-    "score": 62,
-    "published_at": "2026-12-17T00:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
-    "is_hot": false,
-    "is_free": true
-  },
-  {
-    "id": "995fb32450b5",
-    "title": "Картування екосистеми оцінювання ШІ: експертність, доступ та відкритість",
-    "original_title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-    "summary": "Огляд екосистеми оцінювання моделей та відкритих наборів даних від команди Hugging Face.",
-    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-    "source": "Hugging Face Blog",
-    "source_id": "huggingface-blog",
-    "category": "release",
-    "tags": [
-      "free",
-      "release",
-      "official"
-    ],
-    "score": 60,
-    "published_at": "2026-12-17T00:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
-    "is_hot": false,
-    "is_free": true
-  },
-  {
-    "id": "1986f8ffe774",
-    "title": "Оновлення Datasette Enrichments",
-    "original_title": "Datasette Enrichments (Datasette Advent Day 16)",
-    "summary": "Новий реліз додає підтримку Datasette Agent для виконання покрокових трансформацій даних у таблицях за допомогою ШІ.",
-    "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
-    "source": "Simon Willison",
-    "source_id": "simon-willison",
-    "category": "release",
-    "tags": [
-      "free",
-      "release"
-    ],
-    "score": 40,
-    "published_at": "2026-12-16T23:54:15Z",
-    "collected_at": "2026-12-23T13:39:58Z",
-    "is_hot": false,
-    "is_free": true
-  },
-  {
-    "id": "d753bf71acad",
-    "title": "Opensky — відкрита альтернатива для OpenAI Skydive",
-    "original_title": "Opensky – Open-source alternative to OpenAI Skydive",
-    "summary": "Популярна дискусія на Hacker News про новий open-source інструмент як альтернативу проривним технологіям від OpenAI.",
-    "url": "https://github.com/saadkamal/opensky",
-    "source": "HN: Open Source Alternatives",
-    "source_id": "hn-opensource-alt",
-    "category": "freebie",
-    "tags": [
-      "hot",
-      "free"
-    ],
-    "score": 80,
-    "published_at": "2026-12-16T15:19:06Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -2333,7 +2557,7 @@
     ],
     "score": 60,
     "published_at": "2026-12-15T12:30:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
   },
@@ -2353,7 +2577,7 @@
     ],
     "score": 72,
     "published_at": "2026-12-15T03:33:04Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -2374,7 +2598,7 @@
     ],
     "score": 70,
     "published_at": "2026-12-15T00:46:47Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -2415,7 +2639,7 @@
     ],
     "score": 70,
     "published_at": "2026-12-13T01:46:46Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -2435,7 +2659,7 @@
     ],
     "score": 83,
     "published_at": "2026-12-11T15:48:58Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -2455,7 +2679,7 @@
     ],
     "score": 74,
     "published_at": "2026-12-09T20:46:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": true
   },
@@ -2475,27 +2699,9 @@
     ],
     "score": 75,
     "published_at": "2026-12-09T17:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
-  },
-  {
-    "id": "91d31429e462",
-    "title": "Семантичний пошук та API рекомендацій для фанатів аніме",
-    "original_title": "Show HN: For anime lovers – an anime semantic discovery and recommendation API",
-    "summary": "Розроблено API для пошуку аніме та манги на базі Qdrant та гібридного векторного пошуку, що індексує понад 144 тисячі тайтлів.",
-    "url": "https://aarecords.tech/",
-    "source": "HN: Free Credits",
-    "source_id": "hn-free-credits",
-    "category": "freebie",
-    "tags": [
-      "free"
-    ],
-    "score": 45,
-    "published_at": "2026-12-08T16:09:53Z",
-    "collected_at": "2026-12-23T13:39:58Z",
-    "is_hot": false,
-    "is_free": true
   },
   {
     "id": "a1fdaf3caa68",
@@ -2516,24 +2722,6 @@
     "is_free": false
   },
   {
-    "id": "1a3ae5978fa2",
-    "title": "Безпечна поштова інфраструктура для ШІ-агентів",
-    "original_title": "Show HN: Secure email infra for AI agents",
-    "summary": "Новий сервіс дозволяє автономним ШІ-агентам отримувати власні email-адреси без участі людини за доступною ціною.",
-    "url": "https://blueping.dev/",
-    "source": "HN: Free Credits",
-    "source_id": "hn-free-credits",
-    "category": "freebie",
-    "tags": [
-      "free"
-    ],
-    "score": 50,
-    "published_at": "2026-11-30T17:20:56Z",
-    "collected_at": "2026-12-23T13:39:58Z",
-    "is_hot": false,
-    "is_free": true
-  },
-  {
     "id": "abf166488748",
     "title": "Казахстан перевищив позначку в один мільйон слухачів на Coursera",
     "original_title": "Kazakhstan surpasses one million learners on Coursera",
@@ -2548,9 +2736,27 @@
     ],
     "score": 65,
     "published_at": "2026-11-24T14:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": false,
     "is_free": false
+  },
+  {
+    "id": "6a75e8b05762",
+    "title": "Aisma: редагування відео за текстовим запитом",
+    "original_title": "Show HN: Aisma – edit footage you shot from a text brief, via REST API or MCP",
+    "summary": "Сервіс Aisma дозволяє редагувати відео, використовуючи природну мову через REST API або MCP.",
+    "url": "https://aisma.ai/developers",
+    "source": "HN: Free Credits",
+    "source_id": "hn-free-credits",
+    "category": "freebie",
+    "tags": [
+      "free"
+    ],
+    "score": 45,
+    "published_at": "2026-11-24T13:07:11Z",
+    "collected_at": "2026-12-23T19:38:30Z",
+    "is_hot": false,
+    "is_free": true
   },
   {
     "id": "ab5acd1bf3b6",
@@ -2588,8 +2794,47 @@
     ],
     "score": 75,
     "published_at": "2026-11-12T14:00:00Z",
-    "collected_at": "2026-12-23T13:39:58Z",
+    "collected_at": "2026-12-23T19:38:30Z",
     "is_hot": true,
     "is_free": false
+  },
+  {
+    "id": "2671ce6ca472",
+    "title": "Show HN: Безкоштовний курс для переходу в AI-інженерію",
+    "original_title": "Show HN: A free course from engineer to AI engineer, one Git tag per episode",
+    "summary": "Практичний курс, що допомагає розробникам стати AI-інженерами з прикладами коду для кожного уроку.",
+    "url": "https://github.com/AiFirstDevelopment/engineer-to-ai-engineer",
+    "source": "HN: Free Courses",
+    "source_id": "hn-free-courses",
+    "category": "course",
+    "tags": [
+      "hot",
+      "free",
+      "course"
+    ],
+    "score": 76,
+    "published_at": "2026-11-12T13:15:53Z",
+    "collected_at": "2026-12-23T19:38:30Z",
+    "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "c9c077b193ad",
+    "title": "Своєрідний бекенд для невеликих груп на Cloudflare Free Tier",
+    "original_title": "A self-hosted small-group back end on a Cloudflare free tier",
+    "summary": "Приклад побудови та розгортання власних сервісів з використанням безкоштовних тарифних планів Cloudflare.",
+    "url": "https://github.com/davidliuus666/qingjiaowei-selfhost",
+    "source": "HN: Free Tier & Limits",
+    "source_id": "hn-free-tier",
+    "category": "limits",
+    "tags": [
+      "free",
+      "limits"
+    ],
+    "score": 60,
+    "published_at": "2026-11-03T22:33:27Z",
+    "collected_at": "2026-12-23T19:38:30Z",
+    "is_hot": false,
+    "is_free": true
   }
 ]
