@@ -1,0 +1,123 @@
+name: Update AI Radar
+
+on:
+  schedule:
+    # Runs every 2 hours on GitHub servers (even when your PC is off)
+    - cron: '0 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Тестовий запуск без запису файлів і без надсилання в Telegram'
+        type: boolean
+        required: false
+        default: false
+      seed_sent:
+        description: 'Позначити поточні знахідки як вже надіслані (без спаму в Telegram)'
+        type: boolean
+        required: false
+        default: false
+      max_tg:
+        description: 'Максимум повідомлень у Telegram за цей запуск'
+        type: string
+        required: false
+        default: '5'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-radar-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Collect and publish updates
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install collector dependencies
+        run: |
+          if [ -s collector/requirements.txt ]; then
+            pip install -r collector/requirements.txt
+          else
+            echo "No extra Python dependencies to install."
+          fi
+
+      - name: Run collector
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
+          MIN_TELEGRAM_SCORE: ${{ secrets.MIN_TELEGRAM_SCORE }}
+          SKIP_INITIAL_TELEGRAM: ${{ secrets.SKIP_INITIAL_TELEGRAM }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+          INPUT_SEED_SENT: ${{ inputs.seed_sent }}
+          INPUT_MAX_TG: ${{ inputs.max_tg }}
+        run: |
+          set -euo pipefail
+          args=()
+          if [ "$INPUT_DRY_RUN" = "true" ]; then
+            args+=(--dry-run)
+          fi
+          if [ "$INPUT_SEED_SENT" = "true" ]; then
+            args+=(--seed-sent)
+          fi
+          if [ -n "$INPUT_MAX_TG" ]; then
+            if [[ ! "$INPUT_MAX_TG" =~ ^[0-9]+$ ]]; then
+              echo "::error::Invalid max_tg input: expected a non-negative integer."
+              exit 1
+            fi
+            args+=(--max-tg "$INPUT_MAX_TG")
+          fi
+          python collector/collect.py "${args[@]}"
+
+      - name: Commit and push updated data
+        if: ${{ !inputs.dry_run }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          files=(web/data/items.json web/data/meta.json data/sent_ids.json)
+          staged_any=false
+          for file in "${files[@]}"; do
+            if [ -e "$file" ]; then
+              git add -- "$file"
+              staged_any=true
+            fi
+          done
+
+          if [ "$staged_any" = "true" ]; then
+            if ! git diff --cached --quiet; then
+              git commit -m "chore(data): update AI Radar feed"
+              branch="${GITHUB_REF_NAME:-main}"
+              pushed=false
+              for attempt in 1 2 3; do
+                if git push origin "HEAD:${branch}"; then
+                  pushed=true
+                  break
+                fi
+                echo "Push attempt ${attempt} rejected; rebasing on origin/${branch}..."
+                git pull --rebase --autostash origin "${branch}"
+              done
+              if [ "$pushed" != "true" ]; then
+                echo "::error::Failed to push updated data after 3 attempts."
+                exit 1
+              fi
+            else
+              echo "No changes to commit."
+            fi
+          else
+            echo "No tracked output files found."
+          fi

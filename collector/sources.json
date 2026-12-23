@@ -1,0 +1,278 @@
+[
+  {
+    "id": "openai-news",
+    "name": "OpenAI News",
+    "type": "rss",
+    "url": "https://openai.com/news/rss.xml",
+    "default_category": "release",
+    "official": true,
+    "max_items": 15
+  },
+  {
+    "id": "deepmind-blog",
+    "name": "Google DeepMind",
+    "type": "rss",
+    "url": "https://deepmind.google/blog/rss.xml",
+    "default_category": "release",
+    "official": true,
+    "max_items": 12
+  },
+  {
+    "id": "google-ai-blog",
+    "name": "Google AI Blog",
+    "type": "rss",
+    "url": "https://blog.google/technology/ai/rss/",
+    "default_category": "release",
+    "official": true,
+    "max_items": 12
+  },
+  {
+    "id": "google-cloud-ai",
+    "name": "Google Cloud AI",
+    "type": "rss",
+    "url": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+    "default_category": "release",
+    "official": true,
+    "max_items": 8
+  },
+  {
+    "id": "anthropic-news",
+    "name": "Anthropic News",
+    "type": "rss",
+    "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+    "default_category": "release",
+    "official": true,
+    "max_items": 12
+  },
+  {
+    "id": "mistral-news",
+    "name": "Mistral AI",
+    "type": "rss",
+    "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_mistral.xml",
+    "default_category": "release",
+    "official": true,
+    "max_items": 10
+  },
+  {
+    "id": "huggingface-blog",
+    "name": "Hugging Face Blog",
+    "type": "rss",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "default_category": "release",
+    "official": true,
+    "max_items": 15
+  },
+  {
+    "id": "azure-ai-blog",
+    "name": "Microsoft Azure AI",
+    "type": "rss",
+    "url": "https://azure.microsoft.com/en-us/blog/category/ai-machine-learning/feed/",
+    "default_category": "release",
+    "official": true,
+    "max_items": 10
+  },
+  {
+    "id": "github-ai-blog",
+    "name": "GitHub AI & ML",
+    "type": "rss",
+    "url": "https://github.blog/ai-and-ml/feed/",
+    "default_category": "release",
+    "official": true,
+    "max_items": 10
+  },
+  {
+    "id": "claude-code-releases",
+    "name": "Claude Code Releases",
+    "type": "rss",
+    "url": "https://github.com/anthropics/claude-code/releases.atom",
+    "default_category": "release",
+    "official": true,
+    "max_items": 2
+  },
+  {
+    "id": "ollama-releases",
+    "name": "Ollama Releases",
+    "type": "rss",
+    "url": "https://github.com/ollama/ollama/releases.atom",
+    "default_category": "release",
+    "official": true,
+    "max_items": 2
+  },
+  {
+    "id": "llamacpp-releases",
+    "name": "llama.cpp Releases",
+    "type": "rss",
+    "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
+    "default_category": "release",
+    "official": true,
+    "max_items": 2
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "type": "rss",
+    "url": "https://simonwillison.net/atom/everything/",
+    "default_category": "release",
+    "official": false,
+    "max_items": 15,
+    "filter_keywords": ["gpt", "claude", "opus", "sonnet", "gemini", "llama", "deepseek", "qwen", "mistral", "llm", "openai", "anthropic", "release", "free", "limit", "quota", "credits", "open weights", "model", "ai", "codex", "agent"]
+  },
+  {
+    "id": "techcrunch-ai",
+    "name": "TechCrunch AI",
+    "type": "rss",
+    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "default_category": "release",
+    "official": false,
+    "max_items": 12
+  },
+  {
+    "id": "the-verge-ai",
+    "name": "The Verge AI",
+    "type": "rss",
+    "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+    "default_category": "release",
+    "official": false,
+    "max_items": 10
+  },
+  {
+    "id": "hn-gpt-hot",
+    "name": "HN: GPT / OpenAI",
+    "type": "hn",
+    "url": "https://hn.algolia.com/api/v1/search?query=GPT&tags=story&restrictSearchableAttributes=title&hitsPerPage=15",
+    "default_category": "release",
+    "official": false,
+    "max_items": 8,
+    "hn_recent_days": 21,
+    "min_points": 25
+  },
+  {
+    "id": "hn-claude-hot",
+    "name": "HN: Claude / Anthropic",
+    "type": "hn",
+    "url": "https://hn.algolia.com/api/v1/search?query=Claude&tags=story&restrictSearchableAttributes=title&hitsPerPage=15",
+    "default_category": "release",
+    "official": false,
+    "max_items": 8,
+    "hn_recent_days": 21,
+    "min_points": 25
+  },
+  {
+    "id": "hn-deepseek-open",
+    "name": "HN: DeepSeek",
+    "type": "hn",
+    "url": "https://hn.algolia.com/api/v1/search_by_date?query=DeepSeek&tags=story&restrictSearchableAttributes=title&hitsPerPage=12",
+    "default_category": "release",
+    "official": false,
+    "max_items": 6,
+    "min_points": 10
+  },
+  {
+    "id": "hn-free-credits",
+    "name": "HN: Free Credits",
+    "type": "hn",
+    "url": "https://hn.algolia.com/api/v1/search_by_date?query=%22free%20credits%22&tags=story&hitsPerPage=15",
+    "default_category": "limits",
+    "official": false,
+    "max_items": 8,
+    "filter_keywords": ["ai", "llm", "api", "token", "gpu", "cloud", "model", "gpt", "claude", "gemini", "openai", "anthropic", "agent", "credit", "promo", "tier"]
+  },
+  {
+    "id": "hn-free-tier",
+    "name": "HN: Free Tier & Limits",
+    "type": "hn",
+    "url": "https://hn.algolia.com/api/v1/search_by_date?query=%22free%20tier%22&tags=story&restrictSearchableAttributes=title&hitsPerPage=15",
+    "default_category": "limits",
+    "official": false,
+    "max_items": 8,
+    "filter_keywords": ["ai", "llm", "api", "cloud", "oracle", "google", "aws", "azure", "gpt", "claude", "gemini", "openai", "model", "gpu", "free tier", "limit", "quota"]
+  },
+  {
+    "id": "hn-limit-reset",
+    "name": "HN: Limit Resets & Quotas",
+    "type": "hn",
+    "url": "https://hn.algolia.com/api/v1/search_by_date?query=limit%20reset&tags=story&hitsPerPage=15",
+    "default_category": "limits",
+    "official": false,
+    "max_items": 6,
+    "filter_keywords": ["limit reset", "reset limit", "usage limit", "rate limit", "quota", "free credit", "free tier", "bonus usage", "extra usage"]
+  },
+  {
+    "id": "devto-free",
+    "name": "Dev.to Free & Promos",
+    "type": "devto",
+    "url": "https://dev.to/api/articles?tag=free&per_page=15",
+    "default_category": "limits",
+    "official": false,
+    "max_items": 8,
+    "filter_keywords": ["ai", "llm", "api", "gpt", "claude", "gemini", "deepseek", "kimi", "qwen", "openai", "anthropic", "course", "certif", "credits", "quota", "limit", "open source", "cloud", "gpu", "tier"]
+  },
+  {
+    "id": "devto-ai",
+    "name": "Dev.to AI",
+    "type": "devto",
+    "url": "https://dev.to/api/articles?tag=ai&per_page=15&top=7",
+    "default_category": "release",
+    "official": false,
+    "max_items": 8,
+    "filter_keywords": ["free", "release", "launch", "open source", "course", "cert", "api", "credit", "limit", "tier", "gpt", "claude", "gemini", "llama", "deepseek", "mistral", "qwen", "model", "opus"]
+  },
+  {
+    "id": "freecodecamp",
+    "name": "freeCodeCamp News",
+    "type": "rss",
+    "url": "https://www.freecodecamp.org/news/rss/",
+    "default_category": "course",
+    "official": true,
+    "max_items": 10,
+    "filter_keywords": ["ai", "llm", "python", "machine learning", "course", "certif", "free", "deep learning", "agent", "gemini", "claude", "gpt", "openai", "cloud", "aws", "oracle", "google", "rag"]
+  },
+  {
+    "id": "class-central",
+    "name": "Class Central Report",
+    "type": "rss",
+    "url": "https://www.classcentral.com/report/feed/",
+    "default_category": "course",
+    "official": false,
+    "max_items": 10,
+    "filter_keywords": ["free", "course", "certif", "ai", "ml", "google", "oracle", "microsoft", "aws", "coursera", "deeplearning", "bootcamp", "class"]
+  },
+  {
+    "id": "coursera-blog",
+    "name": "Coursera Blog",
+    "type": "rss",
+    "url": "https://blog.coursera.org/feed/",
+    "default_category": "course",
+    "official": true,
+    "max_items": 8
+  },
+  {
+    "id": "hn-free-courses",
+    "name": "HN: Free Courses",
+    "type": "hn",
+    "url": "https://hn.algolia.com/api/v1/search_by_date?query=%22free%20course%22&tags=story&restrictSearchableAttributes=title&hitsPerPage=12",
+    "default_category": "course",
+    "official": false,
+    "max_items": 8,
+    "filter_keywords": ["ai", "llm", "ml", "claude", "gpt", "gemini", "python", "data", "cloud", "engineer", "oracle", "google", "aws", "microsoft", "deeplearning", "course"]
+  },
+  {
+    "id": "hn-free-ai",
+    "name": "HN: Free AI Tools",
+    "type": "hn",
+    "url": "https://hn.algolia.com/api/v1/search_by_date?query=free%20AI&tags=story&restrictSearchableAttributes=title&hitsPerPage=15",
+    "default_category": "freebie",
+    "official": false,
+    "max_items": 8,
+    "filter_keywords": ["free", "open source", "tool", "api", "course", "credit", "tier", "model", "studio", "alternative", "local", "unlimited"]
+  },
+  {
+    "id": "hn-opensource-alt",
+    "name": "HN: Open Source Alternatives",
+    "type": "hn",
+    "url": "https://hn.algolia.com/api/v1/search_by_date?query=%22open%20source%20alternative%22&tags=story&restrictSearchableAttributes=title&hitsPerPage=12",
+    "default_category": "freebie",
+    "official": false,
+    "max_items": 8
+  }
+]

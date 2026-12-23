@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Radar — Моніторинг релізів, лімітів та AI-ресурсів</title>
+  <meta name="description" content="Релізи моделей, скидання лімітів, безкоштовні курси та халява — в одному місці.">
+
+  <!-- Declare both color schemes; dark is default until user overrides -->
+  <meta name="color-scheme" content="light dark">
+  <script>
+  try {
+    var saved = localStorage.getItem("ai-radar-theme");
+    var meta = document.querySelector('meta[name="color-scheme"]');
+    if (meta) meta.content = saved === "light" || saved === "dark" ? saved : "dark";
+  } catch (e) {
+    var fallbackMeta = document.querySelector('meta[name="color-scheme"]');
+    if (fallbackMeta) fallbackMeta.content = "dark";
+  }
+  </script>
+
+  <meta name="theme-color" content="#080a0f">
+
+  <!-- OpenGraph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:title" content="AI Radar — Моніторинг релізів, лімітів та AI-ресурсів">
+  <meta property="og:description" content="Релізи моделей, скидання лімітів, безкоштовні курси та халява — в одному місці.">
+  <meta property="og:image" content="./assets/og-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI Radar">
+  <meta name="twitter:description" content="Релізи моделей, скидання лімітів, безкоштовні курси та халява — в одному місці.">
+  <meta name="twitter:image" content="./assets/og-preview.png">
+
+  <link rel="icon" type="image/png" href="./assets/icon.png">
+  <link rel="apple-touch-icon" href="./assets/icon.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+  <a href="#feed-heading" class="skip-link visually-hidden">Перейти до стрічки новин</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <a href="./" class="brand" id="brand-link">
+          <span class="brand-mark" aria-hidden="true">
+            <img
+              id="brand-icon-img"
+              class="brand-icon-img"
+              src="./assets/icon.png"
+              alt=""
+              width="38"
+              height="38"
+              loading="eager"
+              decoding="async"
+              hidden
+            >
+            <svg id="brand-icon-fallback" class="brand-icon-svg" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <rect width="36" height="36" rx="10" fill="url(#radar-bg)" />
+              <circle cx="18" cy="18" r="11" stroke="currentColor" stroke-opacity="0.28" stroke-width="1.5" />
+              <circle cx="18" cy="18" r="6.5" stroke="currentColor" stroke-opacity="0.48" stroke-width="1.5" />
+              <path d="M18 18L26.2 10.2" stroke="url(#radar-sweep)" stroke-width="2" stroke-linecap="round" />
+              <circle cx="18" cy="18" r="2.2" fill="#34d399" />
+              <circle cx="24" cy="12" r="1.8" fill="#22d3ee" />
+              <defs>
+                <linearGradient id="radar-bg" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#0f172a" />
+                  <stop offset="1" stop-color="#0b1d26" />
+                </linearGradient>
+                <linearGradient id="radar-sweep" x1="18" y1="18" x2="26.2" y2="10.2" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#34d399" />
+                  <stop offset="1" stop-color="#22d3ee" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-title" id="site-title">AI Radar</span>
+            <span class="brand-kicker">RADAR FEED</span>
+          </span>
+        </a>
+
+        <button
+          type="button"
+          class="status-pill"
+          id="status-pill-btn"
+          aria-label="Відкрити статус джерел"
+        >
+          <span class="status-dot" id="status-dot" aria-hidden="true"></span>
+          <span class="status-text" id="status-text">Завантаження даних…</span>
+        </button>
+      </div>
+
+      <div class="header-actions">
+        <a
+          href="#"
+          class="btn btn-primary btn-telegram"
+          id="telegram-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          hidden
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m22 2-7 20-4-9-9-4Z" />
+            <path d="M22 2 11 13" />
+          </svg>
+          <span>Telegram-канал</span>
+        </a>
+
+        <button
+          type="button"
+          class="btn btn-primary btn-telegram"
+          id="telegram-setup-btn"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m22 2-7 20-4-9-9-4Z" />
+            <path d="M22 2 11 13" />
+          </svg>
+          <span>Telegram-бот</span>
+        </button>
+
+        <button
+          type="button"
+          class="btn btn-secondary"
+          id="sources-btn"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+          </svg>
+          <span class="btn-label-sources">Статус джерел</span>
+        </button>
+
+        <button
+          type="button"
+          class="btn btn-icon"
+          id="theme-toggle"
+          title="Перемкнути тему"
+        >
+          <span class="theme-branch theme-branch-to-light">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <span class="visually-hidden">Увімкнути світлу тему</span>
+          </span>
+          <span class="theme-branch theme-branch-to-dark">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+            <span class="visually-hidden">Увімкнути темну тему</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <h1 id="hero-heading" class="hero-title">
+          Пульс <span class="gradient-text">AI-екосистеми</span> у реальному часі
+        </h1>
+        <p class="hero-tagline" id="site-tagline">
+          Релізи моделей, скидання лімітів, безкоштовні курси та халява — в одному місці.
+        </p>
+      </div>
+
+      <div class="stats-grid" role="group" aria-label="Швидка фільтрація за категоріями">
+        <button type="button" class="stat-card" data-category-card="all" aria-pressed="true">
+          <span class="stat-head">
+            <span class="stat-label">Всього</span>
+            <span class="stat-icon" aria-hidden="true">📡</span>
+          </span>
+          <span class="stat-value" id="stat-all">—</span>
+          <span class="stat-sub" id="stat-all-sub">усі новини</span>
+        </button>
+
+        <button type="button" class="stat-card stat-release" data-category-card="release" aria-pressed="false">
+          <span class="stat-head">
+            <span class="stat-label">Релізи</span>
+            <span class="stat-icon" aria-hidden="true">🚀</span>
+          </span>
+          <span class="stat-value" id="stat-release">—</span>
+          <span class="stat-sub">моделі та API</span>
+        </button>
+
+        <button type="button" class="stat-card stat-limits" data-category-card="limits" aria-pressed="false">
+          <span class="stat-head">
+            <span class="stat-label">Ліміти і промо</span>
+            <span class="stat-icon" aria-hidden="true">⚡</span>
+          </span>
+          <span class="stat-value" id="stat-limits">—</span>
+          <span class="stat-sub">квоти та знижки</span>
+        </button>
+
+        <button type="button" class="stat-card stat-course" data-category-card="course" aria-pressed="false">
+          <span class="stat-head">
+            <span class="stat-label">Курси</span>
+            <span class="stat-icon" aria-hidden="true">🎓</span>
+          </span>
+          <span class="stat-value" id="stat-course">—</span>
+          <span class="stat-sub">навчання та гайди</span>
+        </button>
+
+        <button type="button" class="stat-card stat-freebie" data-category-card="freebie" aria-pressed="false">
+          <span class="stat-head">
+            <span class="stat-label">Халява</span>
+            <span class="stat-icon" aria-hidden="true">🎁</span>
+          </span>
+          <span class="stat-value" id="stat-freebie">—</span>
+          <span class="stat-sub">кредити та доступи</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="toolbar-shell" aria-label="Пошук та фільтри">
+      <div class="toolbar-inner">
+        <div class="toolbar-controls-row">
+          <div class="search-field">
+            <label for="search-input" class="visually-hidden">Пошук по новинах</label>
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input
+              type="search"
+              id="search-input"
+              class="search-input"
+              placeholder="Пошук за назвою, тегом, джерелом…"
+              autocomplete="off"
+              spellcheck="false"
+            >
+            <kbd class="search-kbd" id="search-kbd" aria-hidden="true">/</kbd>
+            <button
+              type="button"
+              class="search-clear"
+              id="search-clear"
+              aria-label="Очистити пошук"
+              hidden
+            >
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 6 6 18M6 6l12 12" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="sort-field">
+            <label for="sort-select" class="sort-label">Сортування</label>
+            <select id="sort-select" class="sort-select">
+              <option value="newest">Найновіші</option>
+              <option value="score">Найважливіші (рейтинг)</option>
+            </select>
+          </div>
+        </div>
+
+        <nav aria-label="Категорії та швидкі фільтри" class="filter-nav">
+          <div
+            role="toolbar"
+            focusgroup="toolbar wrap"
+            aria-label="Фільтри стрічки"
+            aria-controls="news-grid"
+            class="filter-toolbar"
+            id="filter-toolbar"
+          >
+            <div role="group" aria-label="Категорії" class="pill-group">
+              <button type="button" class="pill" data-category="all" aria-pressed="true">
+                <span>Усі</span>
+                <span class="pill-count" id="count-all">0</span>
+              </button>
+              <button type="button" class="pill pill-release" data-category="release" aria-pressed="false">
+                <span aria-hidden="true">🚀</span>
+                <span>Релізи</span>
+                <span class="pill-count" id="count-release">0</span>
+              </button>
+              <button type="button" class="pill pill-limits" data-category="limits" aria-pressed="false">
+                <span aria-hidden="true">⚡</span>
+                <span>Ліміти і промо</span>
+                <span class="pill-count" id="count-limits">0</span>
+              </button>
+              <button type="button" class="pill pill-course" data-category="course" aria-pressed="false">
+                <span aria-hidden="true">🎓</span>
+                <span>Безкоштовні курси</span>
+                <span class="pill-count" id="count-course">0</span>
+              </button>
+              <button type="button" class="pill pill-freebie" data-category="freebie" aria-pressed="false">
+                <span aria-hidden="true">🎁</span>
+                <span>Халява</span>
+                <span class="pill-count" id="count-freebie">0</span>
+              </button>
+            </div>
+
+            <span role="separator" aria-orientation="vertical" class="toolbar-sep"></span>
+
+            <div role="group" aria-label="Додаткові фільтри" class="pill-group">
+              <button type="button" class="pill chip-hot" id="toggle-hot" data-toggle="hot" aria-pressed="false">
+                <span aria-hidden="true">🔥</span>
+                <span>Тільки гарячі</span>
+              </button>
+              <button type="button" class="pill chip-free" id="toggle-free" data-toggle="free" aria-pressed="false">
+                <span aria-hidden="true">🆓</span>
+                <span>Безкоштовно</span>
+              </button>
+              <button type="button" class="pill chip-saved" id="toggle-saved" data-toggle="saved" aria-pressed="false">
+                <span aria-hidden="true">🔖</span>
+                <span>Збережені</span>
+                <span class="pill-count" id="count-saved">0</span>
+              </button>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </section>
+
+    <section class="feed-section" aria-labelledby="feed-heading">
+      <div class="feed-meta-row">
+        <h2 id="feed-heading" class="feed-heading" tabindex="-1">Стрічка оновлень</h2>
+        <div class="feed-summary-group">
+          <span class="feed-count" id="feed-count">Завантаження…</span>
+          <button type="button" class="btn-link" id="reset-filters-btn" hidden>
+            Скинути фільтри
+          </button>
+        </div>
+      </div>
+
+      <div id="news-grid" class="news-grid" aria-busy="true">
+        <!-- Populated by app.js -->
+      </div>
+
+      <div id="state-container" class="state-container" hidden></div>
+
+      <div class="load-more-wrap" id="load-more-wrap" hidden>
+        <button type="button" class="btn btn-secondary btn-load-more" id="load-more-btn">
+          Показати ще
+        </button>
+        <p class="load-more-hint" id="load-more-hint"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p class="footer-brand">
+          <strong id="footer-title">AI Radar</strong>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <span id="footer-meta">Автоматичний агрегатор AI-новин</span>
+        </p>
+        <p class="footer-note" id="footer-ai-note" hidden></p>
+      </div>
+      <div class="footer-links">
+        <button type="button" class="btn-link" id="footer-sources-btn">Статус джерел</button>
+        <a
+          href="#"
+          class="btn-link"
+          id="footer-repo-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          hidden
+        >
+          Репозиторій GitHub
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sources Health Dialog -->
+  <dialog id="sources-dialog" class="modal-dialog" closedby="any" aria-labelledby="sources-dialog-title">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <h1 id="sources-dialog-title" class="modal-title">Статус джерел</h1>
+          <p class="modal-subtitle" id="sources-dialog-subtitle">Огляд останніх перевірок</p>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="btn btn-icon modal-close" aria-label="Закрити вікно статусу джерел" autofocus>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </form>
+      </div>
+
+      <div class="modal-body">
+        <div class="sources-summary" id="sources-summary"></div>
+        <div class="sources-list-wrap" id="sources-list-wrap"></div>
+      </div>
+
+      <div class="modal-footer">
+        <form method="dialog">
+          <button type="submit" class="btn btn-secondary">Закрити</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Telegram Bot Setup Dialog -->
+  <dialog id="telegram-dialog" class="modal-dialog" closedby="any" aria-labelledby="telegram-dialog-title">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <h1 id="telegram-dialog-title" class="modal-title">Підключення Telegram-бота</h1>
+          <p class="modal-subtitle">Отримуйте гарячі релізи та халяву прямо в Telegram</p>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="btn btn-icon modal-close" aria-label="Закрити інструкцію Telegram" autofocus>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </form>
+      </div>
+
+      <div class="modal-body">
+        <ol class="setup-steps">
+          <li>
+            <span class="step-num" aria-hidden="true">1</span>
+            <div>
+              <strong>Створіть бота через @BotFather</strong>
+              <p>Відправте команду <code>/newbot</code>, оберіть ім’я та скопіюйте отриманий токен, а потім додайте бота адміністратором у ваш канал.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num" aria-hidden="true">2</span>
+            <div>
+              <strong>Додайте секрети у GitHub Actions</strong>
+              <p>У налаштуваннях репозиторію створіть змінні <code>TELEGRAM_BOT_TOKEN</code> та <code>TELEGRAM_CHAT_ID</code> (або передайте їх локально через <code>.env</code>).</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num" aria-hidden="true">3</span>
+            <div>
+              <strong>Вкажіть посилання у <code>web/config.json</code></strong>
+              <p>Заповніть поле <code>telegram_url</code> адресою вашого каналу — кнопка у шапці автоматично перетвориться на пряме посилання.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="setup-callout" id="telegram-readme-callout">
+          <span aria-hidden="true">📘</span>
+          <span id="telegram-readme-text">Детальна інструкція з налаштування міститься у файлі <code>README.md</code> проєкту.</span>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <a
+          href="#"
+          class="btn btn-primary"
+          id="telegram-readme-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          hidden
+        >
+          Відкрити README
+        </a>
+        <form method="dialog">
+          <button type="submit" class="btn btn-secondary">Зрозуміло</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Live region for screen reader announcements -->
+  <p id="live-status" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></p>
+
+  <!-- Visual toast container -->
+  <div id="toast-region" class="toast-region" aria-hidden="true"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

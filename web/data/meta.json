@@ -1,0 +1,218 @@
+{
+  "updated_at": "2026-12-23T12:42:29Z",
+  "total_items": 150,
+  "sources_checked": 29,
+  "sources_ok": 29,
+  "sources": [
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "deepmind-blog",
+      "name": "Google DeepMind",
+      "ok": true,
+      "count": 12,
+      "error": null
+    },
+    {
+      "id": "google-ai-blog",
+      "name": "Google AI Blog",
+      "ok": true,
+      "count": 12,
+      "error": null
+    },
+    {
+      "id": "google-cloud-ai",
+      "name": "Google Cloud AI",
+      "ok": true,
+      "count": 8,
+      "error": null
+    },
+    {
+      "id": "anthropic-news",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 12,
+      "error": null
+    },
+    {
+      "id": "mistral-news",
+      "name": "Mistral AI",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "huggingface-blog",
+      "name": "Hugging Face Blog",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "azure-ai-blog",
+      "name": "Microsoft Azure AI",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "github-ai-blog",
+      "name": "GitHub AI & ML",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "claude-code-releases",
+      "name": "Claude Code Releases",
+      "ok": true,
+      "count": 2,
+      "error": null
+    },
+    {
+      "id": "ollama-releases",
+      "name": "Ollama Releases",
+      "ok": true,
+      "count": 2,
+      "error": null
+    },
+    {
+      "id": "llamacpp-releases",
+      "name": "llama.cpp Releases",
+      "ok": true,
+      "count": 2,
+      "error": null
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "ok": true,
+      "count": 12,
+      "error": null
+    },
+    {
+      "id": "the-verge-ai",
+      "name": "The Verge AI",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "hn-gpt-hot",
+      "name": "HN: GPT / OpenAI",
+      "ok": true,
+      "count": 8,
+      "error": null
+    },
+    {
+      "id": "hn-claude-hot",
+      "name": "HN: Claude / Anthropic",
+      "ok": true,
+      "count": 8,
+      "error": null
+    },
+    {
+      "id": "hn-deepseek-open",
+      "name": "HN: DeepSeek",
+      "ok": true,
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": "hn-free-credits",
+      "name": "HN: Free Credits",
+      "ok": true,
+      "count": 8,
+      "error": null
+    },
+    {
+      "id": "hn-free-tier",
+      "name": "HN: Free Tier & Limits",
+      "ok": true,
+      "count": 8,
+      "error": null
+    },
+    {
+      "id": "hn-limit-reset",
+      "name": "HN: Limit Resets & Quotas",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "devto-free",
+      "name": "Dev.to Free & Promos",
+      "ok": true,
+      "count": 7,
+      "error": null
+    },
+    {
+      "id": "devto-ai",
+      "name": "Dev.to AI",
+      "ok": true,
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": "freecodecamp",
+      "name": "freeCodeCamp News",
+      "ok": true,
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": "class-central",
+      "name": "Class Central Report",
+      "ok": true,
+      "count": 9,
+      "error": null
+    },
+    {
+      "id": "coursera-blog",
+      "name": "Coursera Blog",
+      "ok": true,
+      "count": 8,
+      "error": null
+    },
+    {
+      "id": "hn-free-courses",
+      "name": "HN: Free Courses",
+      "ok": true,
+      "count": 8,
+      "error": null
+    },
+    {
+      "id": "hn-free-ai",
+      "name": "HN: Free AI Tools",
+      "ok": true,
+      "count": 8,
+      "error": null
+    },
+    {
+      "id": "hn-opensource-alt",
+      "name": "HN: Open Source Alternatives",
+      "ok": true,
+      "count": 8,
+      "error": null
+    }
+  ],
+  "ai_summarized": 0,
+  "categories": {
+    "release": 105,
+    "limits": 15,
+    "course": 15,
+    "freebie": 15
+  }
+}

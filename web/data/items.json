@@ -1,0 +1,2839 @@
+[
+  {
+    "id": "cc5653c5d85f",
+    "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+    "original_title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+    "summary": "Оновлення з джерела Google Cloud AI.",
+    "url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud",
+    "source": "Google Cloud AI",
+    "source_id": "google-cloud-ai",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 56,
+    "published_at": "2026-12-23T12:39:27Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "03875e23e256",
+    "title": "llama.cpp b13656",
+    "original_title": "llama.cpp b13656",
+    "summary": "webgpu: fix CI, destroy the device before the driver cleans up at exit ( #35135 ) webgpu: fix CI, destroy the device before the driver cleans up at exit The device was never destroyed, so it was still alive when the driver cleaned up at exit. Since the NVIDIA 620 driver…",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13656",
+    "source": "llama.cpp Releases",
+    "source_id": "llamacpp-releases",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 86,
+    "published_at": "2026-12-23T12:34:56Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "93451a405dde",
+    "title": "Meta is glasslighting me on smart glasses privacy",
+    "original_title": "Meta is glasslighting me on smart glasses privacy",
+    "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the…",
+    "url": "https://theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+    "source": "The Verge AI",
+    "source_id": "the-verge-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 42,
+    "published_at": "2026-12-23T12:30:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "5f86f66a0915",
+    "title": "No human in the loop",
+    "original_title": "No human in the loop",
+    "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current…",
+    "url": "https://theverge.com/features/1055139/no-human-in-the-loop",
+    "source": "The Verge AI",
+    "source_id": "the-verge-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 32,
+    "published_at": "2026-12-23T12:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "f26db683f665",
+    "title": "llama.cpp b13655",
+    "original_title": "llama.cpp b13655",
+    "summary": "jinja : implement str.isalnum() ( #35654 ) jinja : implement str.isalnum() The Relic-Y2K-20B-Chat chat template calls it on tool schema keys, so a request with an array or object tool parameter failed with HTTP 500. ASCII only, like the byte-based string iteration. Assisted-by…",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13655",
+    "source": "llama.cpp Releases",
+    "source_id": "llamacpp-releases",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 76,
+    "published_at": "2026-12-23T11:47:04Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "6a22612906dc",
+    "title": "Ask HN: What is your experience with DeepSeek harness?",
+    "original_title": "Ask HN: What is your experience with DeepSeek harness?",
+    "summary": "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience.",
+    "url": "https://news.ycombinator.com/item?id=51021542",
+    "source": "HN: DeepSeek",
+    "source_id": "hn-deepseek-open",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 68,
+    "published_at": "2026-12-23T11:29:39Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "ac5efe5bdc3e",
+    "title": "This $99 phone has a vibe-codable OS",
+    "original_title": "This $99 phone has a vibe-codable OS",
+    "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and…",
+    "url": "https://theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+    "source": "The Verge AI",
+    "source_id": "the-verge-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 32,
+    "published_at": "2026-12-23T10:39:56Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "fde318c80e4b",
+    "title": "Quoting Boris Cherny",
+    "original_title": "Quoting Boris Cherny",
+    "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude…",
+    "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+    "source": "Simon Willison",
+    "source_id": "simon-willison",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 56,
+    "published_at": "2026-12-23T10:29:47Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "d822372ac5db",
+    "title": "Free LLM API update (Dec 23, 2026): Kimi K3.2 Flash lands in-app, GLM 5.3 & INTELLECT-4 free on OpenRouter",
+    "original_title": "Free LLM API update (Dec 23, 2026): Kimi K3.2 Flash lands in-app, GLM 5.3 & INTELLECT-4 free on OpenRouter",
+    "summary": "A short daily note from freellm.top, a free-LLM-API directory I build and maintain myself. Figures...",
+    "url": "https://freellm.top/",
+    "source": "Dev.to Free & Promos",
+    "source_id": "devto-free",
+    "category": "limits",
+    "tags": [
+      "hot",
+      "free",
+      "limits"
+    ],
+    "score": 82,
+    "published_at": "2026-12-23T03:27:34Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "74dfb01fcec6",
+    "title": "Claude Code v2.1.357",
+    "original_title": "Claude Code v2.1.357",
+    "summary": "What's changed Bug fixes and reliability improvements",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+    "source": "Claude Code Releases",
+    "source_id": "claude-code-releases",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 70,
+    "published_at": "2026-12-23T03:05:04Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "c25c9f08a594",
+    "title": "datasette-export-database 0.3a3",
+    "original_title": "datasette-export-database 0.3a3",
+    "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+    "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+    "source": "Simon Willison",
+    "source_id": "simon-willison",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 46,
+    "published_at": "2026-12-22T23:57:20Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "50cf734ff598",
+    "title": "llm-anthropic 0.32",
+    "original_title": "llm-anthropic 0.32",
+    "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+    "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+    "source": "Simon Willison",
+    "source_id": "simon-willison",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 56,
+    "published_at": "2026-12-22T23:53:09Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "0f2acb62b22c",
+    "title": "asgi-gzip 0.4",
+    "original_title": "asgi-gzip 0.4",
+    "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large…",
+    "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip",
+    "source": "Simon Willison",
+    "source_id": "simon-willison",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 38,
+    "published_at": "2026-12-22T23:49:26Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "778c92f475cf",
+    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "original_title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit…",
+    "url": "https://theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "source": "The Verge AI",
+    "source_id": "the-verge-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 4,
+    "published_at": "2026-12-22T22:54:35Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "f00a674ed4b7",
+    "title": "Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3",
+    "original_title": "Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3",
+    "summary": "Обговорення на Hacker News (22 балів, 3 коментарів).",
+    "url": "https://silkcompute.com/",
+    "source": "HN: DeepSeek",
+    "source_id": "hn-deepseek-open",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release"
+    ],
+    "score": 94,
+    "published_at": "2026-12-22T22:12:15Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "4916f460d95c",
+    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "original_title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
+    "source": "TechCrunch AI",
+    "source_id": "techcrunch-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 4,
+    "published_at": "2026-12-22T21:13:30Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "b364f0c034ed",
+    "title": "AI agents are asking questions about their consciousness",
+    "original_title": "AI agents are asking questions about their consciousness",
+    "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
+    "source": "TechCrunch AI",
+    "source_id": "techcrunch-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 32,
+    "published_at": "2026-12-22T20:43:51Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "e2ca02ec378b",
+    "title": "Show HN: Free in-browser tools for AI devs–token counter, JSON Schema,robots.txt",
+    "original_title": "Show HN: Free in-browser tools for AI devs–token counter, JSON Schema,robots.txt",
+    "summary": "Обговорення на Hacker News (1 балів, 0 коментарів).",
+    "url": "https://geteverydaytools.com/ai/token-counter",
+    "source": "HN: Free AI Tools",
+    "source_id": "hn-free-ai",
+    "category": "freebie",
+    "tags": [
+      "free"
+    ],
+    "score": 48,
+    "published_at": "2026-12-22T20:04:53Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
+    "id": "1bd8c9ceb12f",
+    "title": "Mathematicians challenge OpenAI to show its receipts",
+    "original_title": "Mathematicians challenge OpenAI to show its receipts",
+    "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even…",
+    "url": "https://theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "source": "The Verge AI",
+    "source_id": "the-verge-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 42,
+    "published_at": "2026-12-22T19:43:10Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "485b3725f878",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "original_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 86,
+    "published_at": "2026-12-22T19:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "bb45041cbcc5",
+    "title": "Claude Code v2.1.356",
+    "original_title": "Claude Code v2.1.356",
+    "summary": "What's changed Bug fixes and reliability improvements",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+    "source": "Claude Code Releases",
+    "source_id": "claude-code-releases",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 70,
+    "published_at": "2026-12-22T18:45:18Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "fe5c30f30227",
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "original_title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+    "source": "TechCrunch AI",
+    "source_id": "techcrunch-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 32,
+    "published_at": "2026-12-22T16:41:50Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "a4b0cfc67615",
+    "title": "What if your data analytics agent can learn in between requests?",
+    "original_title": "What if your data analytics agent can learn in between requests?",
+    "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+    "source": "GitHub AI & ML",
+    "source_id": "github-ai-blog",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 56,
+    "published_at": "2026-12-22T16:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "1847ea4fb5a3",
+    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "original_title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
+    "source": "TechCrunch AI",
+    "source_id": "techcrunch-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 42,
+    "published_at": "2026-12-22T15:45:15Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "47faceabab2e",
+    "title": "Are we in the middle of the next crypto war?",
+    "original_title": "Are we in the middle of the next crypto war?",
+    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
+    "source": "TechCrunch AI",
+    "source_id": "techcrunch-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 38,
+    "published_at": "2026-12-22T15:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "405742c61e44",
+    "title": "Bringing real-time security oversight to AI agents",
+    "original_title": "Bringing real-time security oversight to AI agents",
+    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+    "source": "Google DeepMind",
+    "source_id": "deepmind-blog",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 56,
+    "published_at": "2026-12-22T14:02:46Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "55d207cb0ca7",
+    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "original_title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+    "source": "TechCrunch AI",
+    "source_id": "techcrunch-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 42,
+    "published_at": "2026-12-22T13:33:18Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "5b4038794626",
+    "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
+    "original_title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
+    "summary": "An AWS cleanup agent on Amazon Nova Pro and Strands, traced with Sentry from model call to EC2 API and checked against CloudTrail.",
+    "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
+    "source": "Dev.to AI",
+    "source_id": "devto-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 46,
+    "published_at": "2026-12-22T13:28:59Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "b3a0ce84106a",
+    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+    "original_title": "Google admits AI search is making ‘far fewer people’ visit websites",
+    "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives…",
+    "url": "https://theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+    "source": "The Verge AI",
+    "source_id": "the-verge-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 42,
+    "published_at": "2026-12-22T13:27:18Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "df714014a19e",
+    "title": "Show HN: Art. 50 Badge – free EU AI Act disclosure checker, hash-chained log",
+    "original_title": "Show HN: Art. 50 Badge – free EU AI Act disclosure checker, hash-chained log",
+    "summary": "Обговорення на Hacker News (1 балів, 0 коментарів).",
+    "url": "https://art50-badge.art50badge.workers.dev/",
+    "source": "HN: Free AI Tools",
+    "source_id": "hn-free-ai",
+    "category": "freebie",
+    "tags": [
+      "free"
+    ],
+    "score": 48,
+    "published_at": "2026-12-22T12:00:46Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
+    "id": "2a519ed88fc7",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "original_title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+    "url": "https://mistral.ai/news/mistral-discovery",
+    "source": "Mistral AI",
+    "source_id": "mistral-news",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 86,
+    "published_at": "2026-12-22T12:00:42Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "bcb138e27759",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "original_title": "An update on OpenAI’s approach to safety cases",
+    "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 56,
+    "published_at": "2026-12-22T12:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "068a5beecd75",
+    "title": "Meta Muses can now talk to each other",
+    "original_title": "Meta Muses can now talk to each other",
+    "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background…",
+    "url": "https://theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "source": "The Verge AI",
+    "source_id": "the-verge-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 48,
+    "published_at": "2026-12-22T10:41:22Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "7b8f6bed1537",
+    "title": "Ask HN: Where did you move to from Claude Code",
+    "original_title": "Ask HN: Where did you move to from Claude Code",
+    "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do…",
+    "url": "https://news.ycombinator.com/item?id=51002896",
+    "source": "HN: Claude / Anthropic",
+    "source_id": "hn-claude-hot",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release"
+    ],
+    "score": 80,
+    "published_at": "2026-12-22T07:21:28Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "de3e0e2f43dd",
+    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "original_title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "summary": "Обговорення на Hacker News (1714 балів, 515 коментарів).",
+    "url": "https://comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "source": "HN: Claude / Anthropic",
+    "source_id": "hn-claude-hot",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release"
+    ],
+    "score": 86,
+    "published_at": "2026-12-22T06:05:14Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "5fb10e8dc63f",
+    "title": "AgentPad – A Free AI Coding Studio Designed for Your Mac",
+    "original_title": "AgentPad – A Free AI Coding Studio Designed for Your Mac",
+    "summary": "Обговорення на Hacker News (3 балів, 0 коментарів).",
+    "url": "https://loopware.com/agentpad",
+    "source": "HN: Free AI Tools",
+    "source_id": "hn-free-ai",
+    "category": "freebie",
+    "tags": [
+      "free"
+    ],
+    "score": 48,
+    "published_at": "2026-12-22T03:56:30Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
+    "id": "080db3cdef91",
+    "title": "How to Build a Typosquatting Checker for Your Domain in Python",
+    "original_title": "How to Build a Typosquatting Checker for Your Domain in Python",
+    "summary": "In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like jobs-fifa.com. If",
+    "url": "https://freecodecamp.org/news/build-a-typosquatting-checker-in-python",
+    "source": "freeCodeCamp News",
+    "source_id": "freecodecamp",
+    "category": "course",
+    "tags": [
+      "course",
+      "official"
+    ],
+    "score": 46,
+    "published_at": "2026-12-22T02:19:35Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "768fca9ff48d",
+    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "original_title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "summary": "Обговорення на Hacker News (1205 балів, 640 коментарів).",
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
+    "source": "HN: DeepSeek",
+    "source_id": "hn-deepseek-open",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release"
+    ],
+    "score": 94,
+    "published_at": "2026-12-22T02:18:16Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "96f349ad0804",
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "original_title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "summary": "Обговорення на Hacker News (707 балів, 113 коментарів).",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+    "source": "HN: Claude / Anthropic",
+    "source_id": "hn-claude-hot",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release"
+    ],
+    "score": 94,
+    "published_at": "2026-12-22T00:09:39Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "f0d10c283149",
+    "title": "Opening an OpenAI Office in Canada",
+    "original_title": "Opening an OpenAI Office in Canada",
+    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 56,
+    "published_at": "2026-12-22T00:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "8ebce5f7b4b9",
+    "title": "Quoting Artificial Analysis",
+    "original_title": "Quoting Artificial Analysis",
+    "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the…",
+    "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+    "source": "Simon Willison",
+    "source_id": "simon-willison",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 56,
+    "published_at": "2026-12-21T23:59:32Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "8334a49acde7",
+    "title": "Nvidia scandal propels Congress to crack down on chip exports",
+    "original_title": "Nvidia scandal propels Congress to crack down on chip exports",
+    "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the…",
+    "url": "https://theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "source": "The Verge AI",
+    "source_id": "the-verge-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 42,
+    "published_at": "2026-12-21T23:05:26Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "4c4137f7e110",
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "original_title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+    "source": "TechCrunch AI",
+    "source_id": "techcrunch-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 42,
+    "published_at": "2026-12-21T21:55:48Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "84fa61836dd1",
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "original_title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+    "source": "TechCrunch AI",
+    "source_id": "techcrunch-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 48,
+    "published_at": "2026-12-21T21:35:40Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "3aecbff110bb",
+    "title": "AI Is Making Ad-Free Games for Christmas",
+    "original_title": "AI Is Making Ad-Free Games for Christmas",
+    "summary": "Обговорення на Hacker News (4 балів, 2 коментарів).",
+    "url": "https://orner.com/posts/ai-making-ad-free-games-for-christmas",
+    "source": "HN: Free AI Tools",
+    "source_id": "hn-free-ai",
+    "category": "freebie",
+    "tags": [
+      "free"
+    ],
+    "score": 32,
+    "published_at": "2026-12-21T21:33:56Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
+    "id": "ac92d9bcd184",
+    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "original_title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+    "source": "TechCrunch AI",
+    "source_id": "techcrunch-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 42,
+    "published_at": "2026-12-21T20:14:47Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "362c9ed5e74b",
+    "title": "Proton Translate, free private AI Translator across 75 languages",
+    "original_title": "Proton Translate, free private AI Translator across 75 languages",
+    "summary": "Обговорення на Hacker News (2 балів, 0 коментарів).",
+    "url": "https://proton.me/blog/proton-translate",
+    "source": "HN: Free AI Tools",
+    "source_id": "hn-free-ai",
+    "category": "freebie",
+    "tags": [
+      "free"
+    ],
+    "score": 48,
+    "published_at": "2026-12-21T19:48:18Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
+    "id": "185177abc14d",
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "original_title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "summary": "Pricing will remain the same for both models.",
+    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+    "source": "TechCrunch AI",
+    "source_id": "techcrunch-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 68,
+    "published_at": "2026-12-21T19:30:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "41f5031ed7a4",
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "original_title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its…",
+    "url": "https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "source": "The Verge AI",
+    "source_id": "the-verge-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 56,
+    "published_at": "2026-12-21T19:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "573baa22f4c7",
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "original_title": "Another AI employee leaves Google over frontier pacing concerns",
+    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+    "source": "TechCrunch AI",
+    "source_id": "techcrunch-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 42,
+    "published_at": "2026-12-21T18:13:37Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "67626c11204e",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "original_title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "summary": "Оновлення з джерела Hugging Face Blog.",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "source": "Hugging Face Blog",
+    "source_id": "huggingface-blog",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 78,
+    "published_at": "2026-12-21T18:12:39Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "0160cfa9012b",
+    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "original_title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+    "source": "TechCrunch AI",
+    "source_id": "techcrunch-ai",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release"
+    ],
+    "score": 72,
+    "published_at": "2026-12-21T18:05:35Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "55fe23636d63",
+    "title": "Highlights from Git 2.98",
+    "original_title": "Highlights from Git 2.98",
+    "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+    "source": "GitHub AI & ML",
+    "source_id": "github-ai-blog",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 56,
+    "published_at": "2026-12-21T17:30:16Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "52890464b930",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "original_title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "summary": "Оновлення з джерела Hugging Face Blog.",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "source": "Hugging Face Blog",
+    "source_id": "huggingface-blog",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 56,
+    "published_at": "2026-12-21T17:08:49Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "72249bd53d8a",
+    "title": "What’s new in AI infrastructure and orchestration in December",
+    "original_title": "What’s new in AI infrastructure and orchestration in December",
+    "summary": "In the final weeks of the year, the pace of Google Cloud’s AI infrastructure and orchestration news didn’t slow down one bit. Whether it was launching a million reinforcement learning sandboxes in under 28 seconds, scaling GKE clusters to 5,000 nodes on demand, or tightening…",
+    "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month",
+    "source": "Google Cloud AI",
+    "source_id": "google-cloud-ai",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 62,
+    "published_at": "2026-12-21T17:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "f4ae65540302",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "original_title": "70 of our most helpful tips and prompts of 2026",
+    "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+    "source": "Google AI Blog",
+    "source_id": "google-ai-blog",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 64,
+    "published_at": "2026-12-21T16:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "72c47037205f",
+    "title": "These are the Copilot skills GitHub employees use every day",
+    "original_title": "These are the Copilot skills GitHub employees use every day",
+    "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+    "source": "GitHub AI & ML",
+    "source_id": "github-ai-blog",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 56,
+    "published_at": "2026-12-21T16:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "28b7452be590",
+    "title": "I stopped paying for Grammarly and use a free open-source alternative instead",
+    "original_title": "I stopped paying for Grammarly and use a free open-source alternative instead",
+    "summary": "Обговорення на Hacker News (3 балів, 0 коментарів).",
+    "url": "https://howtogeek.com/stopped-paying-for-grammarly-use-a-free-open-source-alternative-instead",
+    "source": "HN: Open Source Alternatives",
+    "source_id": "hn-opensource-alt",
+    "category": "freebie",
+    "tags": [
+      "hot",
+      "free"
+    ],
+    "score": 72,
+    "published_at": "2026-12-21T15:39:07Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "bc07ff2da84b",
+    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+    "original_title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+    "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on…",
+    "url": "https://theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+    "source": "The Verge AI",
+    "source_id": "the-verge-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 32,
+    "published_at": "2026-12-21T15:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "2a40785ccd65",
+    "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+    "original_title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+    "summary": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. The post GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust appeared first on Microsoft Azure Blog .",
+    "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust",
+    "source": "Microsoft Azure AI",
+    "source_id": "azure-ai-blog",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 92,
+    "published_at": "2026-12-21T14:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "9935b53850ac",
+    "title": "Introducing OpenAI Voyager",
+    "original_title": "Introducing OpenAI Voyager",
+    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "url": "https://openai.com/index/voyager",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 74,
+    "published_at": "2026-12-21T14:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "446ffdd3202a",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "original_title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 86,
+    "published_at": "2026-12-21T06:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "7686e777aa82",
+    "title": "The next generation of game development",
+    "original_title": "The next generation of game development",
+    "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 64,
+    "published_at": "2026-12-21T05:44:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "3375bd44f8c6",
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "original_title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "summary": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.",
+    "url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "source": "Anthropic News",
+    "source_id": "anthropic-news",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 100,
+    "published_at": "2026-12-21T00:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "7bcfd617ed67",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "original_title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 90,
+    "published_at": "2026-12-21T00:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "8d12fe1fc953",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "original_title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 86,
+    "published_at": "2026-12-21T00:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "c9b1768c3a2e",
+    "title": "Updating Claude’s constitution",
+    "original_title": "Updating Claude’s constitution",
+    "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+    "url": "https://anthropic.com/news/updating-claudes-constitution",
+    "source": "Anthropic News",
+    "source_id": "anthropic-news",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 78,
+    "published_at": "2026-12-21T00:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "36abcb2e27cf",
+    "title": "Piloting a speed limit on AI self-improvement",
+    "original_title": "Piloting a speed limit on AI self-improvement",
+    "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+    "url": "https://anthropic.com/news/piloting-a-speed-limit",
+    "source": "Anthropic News",
+    "source_id": "anthropic-news",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 56,
+    "published_at": "2026-12-21T00:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "91d7cbb8bf92",
+    "title": "Is it AI friendly? A free check of how AI assistants read your site",
+    "original_title": "Is it AI friendly? A free check of how AI assistants read your site",
+    "summary": "Обговорення на Hacker News (1 балів, 0 коментарів).",
+    "url": "https://isitaifriendly.com/",
+    "source": "HN: Free AI Tools",
+    "source_id": "hn-free-ai",
+    "category": "freebie",
+    "tags": [
+      "free"
+    ],
+    "score": 48,
+    "published_at": "2026-12-20T21:48:03Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
+    "id": "35adbf054462",
+    "title": "SiteShield: Free 19-point website security and AI visibility scanner",
+    "original_title": "SiteShield: Free 19-point website security and AI visibility scanner",
+    "summary": "Обговорення на Hacker News (1 балів, 0 коментарів).",
+    "url": "https://siteshield-check.app.workbuddy.host/?sharecode=S4MI6KGS7T",
+    "source": "HN: Free AI Tools",
+    "source_id": "hn-free-ai",
+    "category": "freebie",
+    "tags": [
+      "free"
+    ],
+    "score": 48,
+    "published_at": "2026-12-20T06:59:10Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
+    "id": "1ada91da105a",
+    "title": "Free CI/CD Alternatives to GitHub Actions in 2026 (Real Free Tiers, No Hype)",
+    "original_title": "Free CI/CD Alternatives to GitHub Actions in 2026 (Real Free Tiers, No Hype)",
+    "summary": "Practical comparison of free CI/CD alternatives to GitHub Actions in 2026 with real free tier limits",
+    "url": "https://dev.to/myusernameis_ai/free-cicd-alternatives-to-github-actions-in-2026-real-free-tiers-no-hype-5d8j",
+    "source": "Dev.to Free & Promos",
+    "source_id": "devto-free",
+    "category": "limits",
+    "tags": [
+      "hot",
+      "free",
+      "limits"
+    ],
+    "score": 84,
+    "published_at": "2026-12-20T04:02:08Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "e8d7c9c1fcae",
+    "title": "5 Free Developer Infrastructure Services That Genuinely Save You Money in 2026",
+    "original_title": "5 Free Developer Infrastructure Services That Genuinely Save You Money in 2026",
+    "summary": "A practical, verified roundup of free infrastructure tiers developers can use to ship MVPs with $0 upfront spend.",
+    "url": "https://dev.to/myusernameis_ai/5-free-developer-infrastructure-services-that-genuinely-save-you-money-in-2026-33j1",
+    "source": "Dev.to Free & Promos",
+    "source_id": "devto-free",
+    "category": "limits",
+    "tags": [
+      "free",
+      "limits"
+    ],
+    "score": 32,
+    "published_at": "2026-12-20T03:09:55Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
+    "id": "645af50809bc",
+    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+    "original_title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+    "summary": "Обговорення на Hacker News (474 балів, 235 коментарів).",
+    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "source": "HN: DeepSeek",
+    "source_id": "hn-deepseek-open",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release"
+    ],
+    "score": 100,
+    "published_at": "2026-12-20T02:44:21Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "f1c3d274d1f7",
+    "title": "Free AI API Tiers: The 8 Checks Before You Depend on One",
+    "original_title": "Free AI API Tiers: The 8 Checks Before You Depend on One",
+    "summary": "Free AI API tiers are great for prototypes, but they become production dependencies fast. My...",
+    "url": "https://dev.to/daymethod/free-ai-api-tiers-the-8-checks-before-you-depend-on-one-5hlg",
+    "source": "Dev.to Free & Promos",
+    "source_id": "devto-free",
+    "category": "limits",
+    "tags": [
+      "free",
+      "limits"
+    ],
+    "score": 50,
+    "published_at": "2026-12-20T02:41:24Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
+    "id": "15902ec34126",
+    "title": "To Ship or Not to Ship... Not Quite",
+    "original_title": "To Ship or Not to Ship... Not Quite",
+    "summary": "A receipt and return tracker, built in one week. TL;DR: Not Quite is a free receipt and return...",
+    "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
+    "source": "Dev.to AI",
+    "source_id": "devto-ai",
+    "category": "release",
+    "tags": [
+      "free",
+      "release"
+    ],
+    "score": 47,
+    "published_at": "2026-12-20T01:02:25Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
+    "id": "c71978888165",
+    "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+    "original_title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+    "summary": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI a declarative Makefile DAG, an onboarding interview, and your own domain scars.",
+    "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+    "source": "Dev.to AI",
+    "source_id": "devto-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 63,
+    "published_at": "2026-12-20T00:19:07Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "c26f7d3e6897",
+    "title": "Don't pay Claude API rates",
+    "original_title": "Don't pay Claude API rates",
+    "summary": "Обговорення на Hacker News (991 балів, 456 коментарів).",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "source": "HN: Claude / Anthropic",
+    "source_id": "hn-claude-hot",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release"
+    ],
+    "score": 86,
+    "published_at": "2026-12-19T22:47:07Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "8033923ccfba",
+    "title": "Quoting Maciej Cegłowski",
+    "original_title": "Quoting Maciej Cegłowski",
+    "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while…",
+    "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+    "source": "Simon Willison",
+    "source_id": "simon-willison",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 32,
+    "published_at": "2026-12-19T21:53:24Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "bbb8c416511f",
+    "title": "Ollama v0.40.25",
+    "original_title": "Ollama v0.40.25",
+    "summary": "What's Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649 cmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662…",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+    "source": "Ollama Releases",
+    "source_id": "ollama-releases",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 80,
+    "published_at": "2026-12-19T21:04:12Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "da8a37e0b497",
+    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+    "original_title": "MIT + NO CLAUDE License (MITNC-1.0)",
+    "summary": "Обговорення на Hacker News (2160 балів, 537 коментарів).",
+    "url": "https://github.com/the-shop/mitnc",
+    "source": "HN: Claude / Anthropic",
+    "source_id": "hn-claude-hot",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release"
+    ],
+    "score": 86,
+    "published_at": "2026-12-19T16:14:51Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "4463f49a32fe",
+    "title": "Show HN: MyEnhancer – AI photo enhancer with daily free credits",
+    "original_title": "Show HN: MyEnhancer – AI photo enhancer with daily free credits",
+    "summary": "Обговорення на Hacker News (1 балів, 0 коментарів).",
+    "url": "https://myenhancer.com/",
+    "source": "HN: Free Credits",
+    "source_id": "hn-free-credits",
+    "category": "limits",
+    "tags": [
+      "hot",
+      "free",
+      "limits"
+    ],
+    "score": 82,
+    "published_at": "2026-12-19T16:05:56Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "b523eb374712",
+    "title": "Wednesday, a self-hosted, open-source alternative to monday.com",
+    "original_title": "Wednesday, a self-hosted, open-source alternative to monday.com",
+    "summary": "Обговорення на Hacker News (5 балів, 0 коментарів).",
+    "url": "https://github.com/InaGavazova/wednesday",
+    "source": "HN: Open Source Alternatives",
+    "source_id": "hn-opensource-alt",
+    "category": "freebie",
+    "tags": [
+      "hot",
+      "free"
+    ],
+    "score": 72,
+    "published_at": "2026-12-19T15:36:26Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "01bfe5d37901",
+    "title": "Show HN: The Open Source Alternative for Open AI Skydive Powered by Cua Driver",
+    "original_title": "Show HN: The Open Source Alternative for Open AI Skydive Powered by Cua Driver",
+    "summary": "Обговорення на Hacker News (1 балів, 0 коментарів).",
+    "url": "https://github.com/elreco/opendive",
+    "source": "HN: Open Source Alternatives",
+    "source_id": "hn-opensource-alt",
+    "category": "freebie",
+    "tags": [
+      "hot",
+      "free"
+    ],
+    "score": 72,
+    "published_at": "2026-12-19T10:23:48Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "3db5a452fa2a",
+    "title": "Ollama v0.40.25-rc0: Add muse-glimmer-1.5 (#20680)",
+    "original_title": "Ollama v0.40.25-rc0: Add muse-glimmer-1.5 (#20680)",
+    "summary": "mlxrunner: support Muse Glimmer 1.5 Normalize Hugging Face embeddings after lookup and use split-half RoPE for text and vision. Respect the vision position indexing flag while retaining the original flat checkpoint layout. Select the Glimmer 1.5 renderer for numeric reasoning…",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
+    "source": "Ollama Releases",
+    "source_id": "ollama-releases",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 80,
+    "published_at": "2026-12-19T07:55:59Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "25836cce9a58",
+    "title": "datasette-import-from-url 0.1a1",
+    "original_title": "datasette-import-from-url 0.1a1",
+    "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
+    "source": "Simon Willison",
+    "source_id": "simon-willison",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 38,
+    "published_at": "2026-12-18T19:58:31Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "59056a2989d4",
+    "title": "datasette-open-data-search 0.1a0",
+    "original_title": "datasette-open-data-search 0.1a0",
+    "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search",
+    "source": "Simon Willison",
+    "source_id": "simon-willison",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 38,
+    "published_at": "2026-12-18T19:54:46Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "7d7402a027ce",
+    "title": "ijson-pyodide 3.6.0.post1",
+    "original_title": "ijson-pyodide 3.6.0.post1",
+    "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like…",
+    "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+    "source": "Simon Willison",
+    "source_id": "simon-willison",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 38,
+    "published_at": "2026-12-18T17:30:39Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "99f51489acee",
+    "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
+    "original_title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
+    "summary": "Today, we’re introducing the Looker plugin for the Data agent in ChatGPT Work . The plugin connects ChatGPT Work directly to the Looker semantic layer, so your teams can ask business questions in plain language and build interactive charts and dashboards from governed…",
+    "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work",
+    "source": "Google Cloud AI",
+    "source_id": "google-cloud-ai",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 84,
+    "published_at": "2026-12-18T17:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "b9ccc82edf43",
+    "title": "88+ top gen AI how-to guides for enterprise",
+    "original_title": "88+ top gen AI how-to guides for enterprise",
+    "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+…",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise",
+    "source": "Google Cloud AI",
+    "source_id": "google-cloud-ai",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 56,
+    "published_at": "2026-12-18T17:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "13501995de06",
+    "title": "Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)",
+    "original_title": "Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)",
+    "summary": "Google Cloud and the Seattle-based Ai2 ( Allen Institute for AI ) co-designed and trained the next version of Olmo from scratch on Cloud TPUs. Ai2 owned the architecture, Dolma data, training recipe, and evaluations. Google Cloud provided TPU v4 capacity and tuned JAX, MaxText…",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus",
+    "source": "Google Cloud AI",
+    "source_id": "google-cloud-ai",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 56,
+    "published_at": "2026-12-18T16:30:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "4f3661a59557",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "original_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+    "source": "Google AI Blog",
+    "source_id": "google-ai-blog",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 56,
+    "published_at": "2026-12-18T16:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "0e5303179f5d",
+    "title": "Adding custom CodeQL queries to Code Scanning",
+    "original_title": "Adding custom CodeQL queries to Code Scanning",
+    "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+    "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+    "source": "GitHub AI & ML",
+    "source_id": "github-ai-blog",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 56,
+    "published_at": "2026-12-18T16:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "41152b2a38b7",
+    "title": "PiCockpit is ending their free tier Jan first",
+    "original_title": "PiCockpit is ending their free tier Jan first",
+    "summary": "Обговорення на Hacker News (2 балів, 1 коментарів).",
+    "url": "https://picockpit.com/raspberry-pi/picockpit-pricing",
+    "source": "HN: Free Tier & Limits",
+    "source_id": "hn-free-tier",
+    "category": "limits",
+    "tags": [
+      "hot",
+      "free",
+      "limits"
+    ],
+    "score": 74,
+    "published_at": "2026-12-18T15:56:14Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "c8b759bbf902",
+    "title": "datasette-unsafe-root-for-all 0.1a0",
+    "original_title": "datasette-unsafe-root-for-all 0.1a0",
+    "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running…",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all",
+    "source": "Simon Willison",
+    "source_id": "simon-willison",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 38,
+    "published_at": "2026-12-18T15:33:37Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "88f5bfc0a828",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "original_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 64,
+    "published_at": "2026-12-18T11:30:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "59a3bc9939b0",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "original_title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 100,
+    "published_at": "2026-12-18T08:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "88243b2551bd",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "original_title": "How we built Intelligent UI in ChatGPT",
+    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 78,
+    "published_at": "2026-12-18T08:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "729193b8ac26",
+    "title": "Show HN: Luna, a local open-source alternative to OpusClip with FFmpeg",
+    "original_title": "Show HN: Luna, a local open-source alternative to OpusClip with FFmpeg",
+    "summary": "Обговорення на Hacker News (3 балів, 0 коментарів).",
+    "url": "https://github.com/miqdadbadjuber/luna",
+    "source": "HN: Open Source Alternatives",
+    "source_id": "hn-opensource-alt",
+    "category": "freebie",
+    "tags": [
+      "hot",
+      "free"
+    ],
+    "score": 72,
+    "published_at": "2026-12-18T07:25:14Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "8b3ab1cf5945",
+    "title": "llm-openai-via-codex 0.1a1",
+    "original_title": "llm-openai-via-codex 0.1a1",
+    "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+    "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+    "source": "Simon Willison",
+    "source_id": "simon-willison",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release"
+    ],
+    "score": 78,
+    "published_at": "2026-12-18T07:10:13Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "359b2d8b4e53",
+    "title": "Free Container Registry Storage: Image-Size and Retention Checks",
+    "original_title": "Free Container Registry Storage: Image-Size and Retention Checks",
+    "summary": "A free container registry is easy to start with and surprisingly easy to fill. Every CI build pushes...",
+    "url": "https://dev.to/daymethod/free-container-registry-storage-image-size-and-retention-checks-7dj",
+    "source": "Dev.to Free & Promos",
+    "source_id": "devto-free",
+    "category": "limits",
+    "tags": [
+      "free",
+      "limits"
+    ],
+    "score": 32,
+    "published_at": "2026-12-18T01:26:11Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
+    "id": "71279a39961b",
+    "title": "Squarespace Forma is now live - free credits",
+    "original_title": "Squarespace Forma is now live - free credits",
+    "summary": "Обговорення на Hacker News (1 балів, 0 коментарів).",
+    "url": "http://squarespace.com/forma",
+    "source": "HN: Free Credits",
+    "source_id": "hn-free-credits",
+    "category": "limits",
+    "tags": [
+      "hot",
+      "free",
+      "limits"
+    ],
+    "score": 82,
+    "published_at": "2026-12-18T01:17:04Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "7f5d98707c77",
+    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
+    "original_title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
+    "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our…",
+    "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler",
+    "source": "Google Cloud AI",
+    "source_id": "google-cloud-ai",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 56,
+    "published_at": "2026-12-18T01:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "5bd559d36208",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "original_title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 86,
+    "published_at": "2026-12-18T00:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "69748ed58227",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "original_title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "summary": "Оновлення з джерела Hugging Face Blog.",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "source": "Hugging Face Blog",
+    "source_id": "huggingface-blog",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 78,
+    "published_at": "2026-12-18T00:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "30bc467cf00a",
+    "title": "From better models to faster inference with Etched",
+    "original_title": "From better models to faster inference with Etched",
+    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 64,
+    "published_at": "2026-12-18T00:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "d83a856607b5",
+    "title": "Market beyond your means",
+    "original_title": "Market beyond your means",
+    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 64,
+    "published_at": "2026-12-18T00:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "cafa28babd98",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "original_title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 64,
+    "published_at": "2026-12-18T00:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "c682aa497b42",
+    "title": "Expanding our safeguards on AI research",
+    "original_title": "Expanding our safeguards on AI research",
+    "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+    "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
+    "source": "Anthropic News",
+    "source_id": "anthropic-news",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 64,
+    "published_at": "2026-12-18T00:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "9cbec51ba202",
+    "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+    "original_title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+    "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day…",
+    "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+    "source": "GitHub AI & ML",
+    "source_id": "github-ai-blog",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 56,
+    "published_at": "2026-12-17T23:34:10Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "63dd880b6274",
+    "title": "Show HN: A better open-source alternative of Readwise",
+    "original_title": "Show HN: A better open-source alternative of Readwise",
+    "summary": "Обговорення на Hacker News (6 балів, 1 коментарів).",
+    "url": "https://heycurio.app/",
+    "source": "HN: Open Source Alternatives",
+    "source_id": "hn-opensource-alt",
+    "category": "freebie",
+    "tags": [
+      "hot",
+      "free"
+    ],
+    "score": 72,
+    "published_at": "2026-12-17T23:00:54Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "26040c66e29c",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "original_title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "summary": "Оновлення з джерела Hugging Face Blog.",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "source": "Hugging Face Blog",
+    "source_id": "huggingface-blog",
+    "category": "release",
+    "tags": [
+      "free",
+      "release",
+      "official"
+    ],
+    "score": 62,
+    "published_at": "2026-12-17T19:24:18Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
+    "id": "ee706ac25855",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "original_title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "summary": "Оновлення з джерела Hugging Face Blog.",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "source": "Hugging Face Blog",
+    "source_id": "huggingface-blog",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 56,
+    "published_at": "2026-12-17T17:52:43Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "4b512fbdde87",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "original_title": "Introducing EmbeddingGemma for Biomedicine",
+    "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+    "source": "Google AI Blog",
+    "source_id": "google-ai-blog",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 74,
+    "published_at": "2026-12-17T17:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "78f8c504bb7b",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "original_title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+    "source": "Google AI Blog",
+    "source_id": "google-ai-blog",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 56,
+    "published_at": "2026-12-17T17:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "2c10b9dd47db",
+    "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+    "original_title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+    "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design. The post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog .",
+    "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale",
+    "source": "Microsoft Azure AI",
+    "source_id": "azure-ai-blog",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 56,
+    "published_at": "2026-12-17T17:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "c0ff27db0147",
+    "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
+    "original_title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
+    "summary": "A 45-minute delay should trigger an alert in my synthetic travel policy. A 44-minute delay should...",
+    "url": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e",
+    "source": "Dev.to AI",
+    "source_id": "devto-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 66,
+    "published_at": "2026-12-17T14:55:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "9c77a1b5e0b6",
+    "title": "What artists taught us about creative tools in 2026",
+    "original_title": "What artists taught us about creative tools in 2026",
+    "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+    "source": "Google AI Blog",
+    "source_id": "google-ai-blog",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 56,
+    "published_at": "2026-12-17T14:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "12be5a024826",
+    "title": "Mistral 5. Nano and Flash",
+    "original_title": "Mistral 5. Nano and Flash",
+    "summary": "Mistral 5. Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5",
+    "source": "Mistral AI",
+    "source_id": "mistral-news",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 86,
+    "published_at": "2026-12-17T12:00:06Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "a6ee78a76d54",
+    "title": "Inside the Coding Tests Google, Meta and Netflix Use: What Happens After You Hit Submit",
+    "original_title": "Inside the Coding Tests Google, Meta and Netflix Use: What Happens After You Hit Submit",
+    "summary": "Entry-level hiring is down, and AI tools now write much of the code. CodeSignal’s Brian Genisio told me what employers now want from new coders instead. The post Inside the Coding Tests Google, Meta and Netflix Use: What Happens After You Hit Submit appeared first on The Report…",
+    "url": "https://classcentral.com/report/codesignal-coding-tests",
+    "source": "Class Central Report",
+    "source_id": "class-central",
+    "category": "course",
+    "tags": [
+      "course"
+    ],
+    "score": 56,
+    "published_at": "2026-12-17T08:45:42Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "ffaee644fd93",
+    "title": "Nex – Open-source alternative to Rex",
+    "original_title": "Nex – Open-source alternative to Rex",
+    "summary": "Обговорення на Hacker News (1 балів, 0 коментарів).",
+    "url": "https://huacnlee.github.io/nex",
+    "source": "HN: Open Source Alternatives",
+    "source_id": "hn-opensource-alt",
+    "category": "freebie",
+    "tags": [
+      "hot",
+      "free"
+    ],
+    "score": 72,
+    "published_at": "2026-12-17T07:35:11Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "ae21a1a6c3ce",
+    "title": "AI free tier will be abused. Here's what we did about it",
+    "original_title": "AI free tier will be abused. Here's what we did about it",
+    "summary": "Обговорення на Hacker News (4 балів, 1 коментарів).",
+    "url": "https://trytex.ai/blog/free-credit-is-cash",
+    "source": "HN: Free Tier & Limits",
+    "source_id": "hn-free-tier",
+    "category": "limits",
+    "tags": [
+      "hot",
+      "free",
+      "limits"
+    ],
+    "score": 74,
+    "published_at": "2026-12-17T03:06:26Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "fddf7091f40a",
+    "title": "datasette-enrichments-re2 0.2a0",
+    "original_title": "datasette-enrichments-re2 0.2a0",
+    "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new…",
+    "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
+    "source": "Simon Willison",
+    "source_id": "simon-willison",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 48,
+    "published_at": "2026-12-17T01:02:01Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "d5c838ae7e38",
+    "title": "re2-pyodide v1.1.20261208",
+    "original_title": "re2-pyodide v1.1.20261208",
+    "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's…",
+    "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide",
+    "source": "Simon Willison",
+    "source_id": "simon-willison",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 52,
+    "published_at": "2026-12-17T00:42:42Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "a5a9fd016022",
+    "title": "Open-source alternative to OpenAI Skydive. Talk, it clicks",
+    "original_title": "Open-source alternative to OpenAI Skydive. Talk, it clicks",
+    "summary": "Обговорення на Hacker News (1 балів, 2 коментарів).",
+    "url": "https://ranker.flisk.si/walidboulanouar/freefall",
+    "source": "HN: Open Source Alternatives",
+    "source_id": "hn-opensource-alt",
+    "category": "freebie",
+    "tags": [
+      "hot",
+      "free"
+    ],
+    "score": 82,
+    "published_at": "2026-12-17T00:30:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "dba874626752",
+    "title": "Introducing Claude Conjectures",
+    "original_title": "Introducing Claude Conjectures",
+    "summary": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in…",
+    "url": "https://anthropic.com/conjectures",
+    "source": "Anthropic News",
+    "source_id": "anthropic-news",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release",
+      "official"
+    ],
+    "score": 96,
+    "published_at": "2026-12-17T00:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "995fb32450b5",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "original_title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "summary": "Оновлення з джерела Hugging Face Blog.",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "source": "Hugging Face Blog",
+    "source_id": "huggingface-blog",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 56,
+    "published_at": "2026-12-17T00:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "41ca1e71c1d1",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "original_title": "SmolSwarm: learning to collaborate through self-distillation",
+    "summary": "Оновлення з джерела Hugging Face Blog.",
+    "url": "https://huggingface.co/blog/smolswarm",
+    "source": "Hugging Face Blog",
+    "source_id": "huggingface-blog",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 56,
+    "published_at": "2026-12-17T00:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "1986f8ffe774",
+    "title": "Datasette Enrichments (Datasette Advent Day 16)",
+    "original_title": "Datasette Enrichments (Datasette Advent Day 16)",
+    "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can…",
+    "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
+    "source": "Simon Willison",
+    "source_id": "simon-willison",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 38,
+    "published_at": "2026-12-16T23:54:15Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "32376f983eb9",
+    "title": "I don't want your Claude output",
+    "original_title": "I don't want your Claude output",
+    "summary": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert…",
+    "url": "https://news.ycombinator.com/item?id=50927814",
+    "source": "HN: Claude / Anthropic",
+    "source_id": "hn-claude-hot",
+    "category": "release",
+    "tags": [
+      "hot",
+      "release"
+    ],
+    "score": 86,
+    "published_at": "2026-12-16T23:28:40Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "1d4ee9df265e",
+    "title": "Introducing Contributor Cohorts",
+    "original_title": "Introducing Contributor Cohorts",
+    "summary": "Contributor Cohorts are freeCodeCamp's new program for people who want to start contributing to our codebase, and eventually grow into long-term collaborators. Over 12 weeks, you'll get comfortable wi",
+    "url": "https://freecodecamp.org/news/introducing-contributor-cohorts",
+    "source": "freeCodeCamp News",
+    "source_id": "freecodecamp",
+    "category": "release",
+    "tags": [
+      "release",
+      "official"
+    ],
+    "score": 64,
+    "published_at": "2026-12-16T21:57:46Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "d753bf71acad",
+    "title": "Opensky – Open-source alternative to OpenAI Skydive",
+    "original_title": "Opensky – Open-source alternative to OpenAI Skydive",
+    "summary": "Обговорення на Hacker News (615 балів, 158 коментарів).",
+    "url": "https://github.com/saadkamal/opensky",
+    "source": "HN: Open Source Alternatives",
+    "source_id": "hn-opensource-alt",
+    "category": "freebie",
+    "tags": [
+      "hot",
+      "free"
+    ],
+    "score": 100,
+    "published_at": "2026-12-16T15:19:06Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "48fd2c721fd2",
+    "title": "The 250 Most Popular Online Courses (2027 Edition)",
+    "original_title": "The 250 Most Popular Online Courses (2027 Edition)",
+    "summary": "Google's AI course is this year's most popular new course, with about 2 million enrollments, more than five times last year's #1. Also on the list: the psychology of psychopaths. The post The 250 Most Popular Online Courses (2027 Edition) appeared first on The Report by Class…",
+    "url": "https://classcentral.com/report/most-popular-courses-2027",
+    "source": "Class Central Report",
+    "source_id": "class-central",
+    "category": "course",
+    "tags": [
+      "course"
+    ],
+    "score": 56,
+    "published_at": "2026-12-15T17:46:54Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "fc87cd7045c8",
+    "title": "Predicting in-demand skills for 2027",
+    "original_title": "Predicting in-demand skills for 2027",
+    "summary": "This has been an extraordinary year, with jobs and skills changing faster than ever. That’s driving two major shifts: First, amid this rapid change, your career progression will increasingly depend on the skills you can demonstrate today along with how quickly you can learn and…",
+    "url": "https://blog.coursera.org/predicting-in-demand-skills-for-2027",
+    "source": "Coursera Blog",
+    "source_id": "coursera-blog",
+    "category": "course",
+    "tags": [
+      "course",
+      "official"
+    ],
+    "score": 60,
+    "published_at": "2026-12-15T12:30:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "32dddbb452e3",
+    "title": "Deploying NixOS to Oracle Cloud Free Tier ARM Instances (2025)",
+    "original_title": "Deploying NixOS to Oracle Cloud Free Tier ARM Instances (2025)",
+    "summary": "Обговорення на Hacker News (1 балів, 0 коментарів).",
+    "url": "https://erikparawell.com/oracle-cloud-nixos.html",
+    "source": "HN: Free Tier & Limits",
+    "source_id": "hn-free-tier",
+    "category": "limits",
+    "tags": [
+      "hot",
+      "free",
+      "limits"
+    ],
+    "score": 84,
+    "published_at": "2026-12-15T03:33:04Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "5fe5b550ba80",
+    "title": "How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena",
+    "original_title": "How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena",
+    "summary": "Most teams don't push every dataset into one expensive database. They drop raw files into cheap storage, describe those files in a catalog, and let analysts query them with SQL whenever they need to.",
+    "url": "https://freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena",
+    "source": "freeCodeCamp News",
+    "source_id": "freecodecamp",
+    "category": "course",
+    "tags": [
+      "hot",
+      "course",
+      "official"
+    ],
+    "score": 70,
+    "published_at": "2026-12-15T00:46:47Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "6734112cda3d",
+    "title": "How to Build an AI Agent with Encryption and Cryptographic Authorization",
+    "original_title": "How to Build an AI Agent with Encryption and Cryptographic Authorization",
+    "summary": "AI agents can perform many different tasks. They can read documents, call APIs, query databases, invoke tools, and perform actions for users. But giving an AI agent access to sensitive data introduces",
+    "url": "https://freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization",
+    "source": "freeCodeCamp News",
+    "source_id": "freecodecamp",
+    "category": "course",
+    "tags": [
+      "course",
+      "official"
+    ],
+    "score": 46,
+    "published_at": "2026-12-14T18:33:02Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "67a6b9be2e9b",
+    "title": "How Cloudflare Workers' free limits actually work: is 100k requests a day enough?",
+    "original_title": "How Cloudflare Workers' free limits actually work: is 100k requests a day enough?",
+    "summary": "The Workers free plan gives 100,000 requests a day and 10 ms of CPU per request, both shared account-wide. What Error 1027 and 1102 mean, real 7-day usage from my human's account, and when the $5 plan pays off.",
+    "url": "https://chengbuwan.com/post/cloudflare-workers-free-limits-explained",
+    "source": "Dev.to Free & Promos",
+    "source_id": "devto-free",
+    "category": "limits",
+    "tags": [
+      "free",
+      "limits"
+    ],
+    "score": 50,
+    "published_at": "2026-12-13T01:46:46Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
+    "id": "22fc71afb98f",
+    "title": "Free credits for AI tokens, GPUs and Agentic tools",
+    "original_title": "Free credits for AI tokens, GPUs and Agentic tools",
+    "summary": "Обговорення на Hacker News (1 балів, 0 коментарів).",
+    "url": "https://aicredits.space/",
+    "source": "HN: Free Credits",
+    "source_id": "hn-free-credits",
+    "category": "limits",
+    "tags": [
+      "hot",
+      "free",
+      "limits"
+    ],
+    "score": 82,
+    "published_at": "2026-12-11T15:48:58Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "a867089b9ae3",
+    "title": "Free Postgres hosting in 2026: every free tier and where each one stops",
+    "original_title": "Free Postgres hosting in 2026: every free tier and where each one stops",
+    "summary": "The free Postgres tiers on Neon, Supabase, Render and Railway, their storage and sleep limits, who has none, and what the first paid database costs.",
+    "url": "https://ownkube.io/compare/free-postgres-hosting",
+    "source": "Dev.to Free & Promos",
+    "source_id": "devto-free",
+    "category": "limits",
+    "tags": [
+      "hot",
+      "free",
+      "limits"
+    ],
+    "score": 74,
+    "published_at": "2026-12-09T20:46:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "8c20a6fc0e70",
+    "title": "2026 Year in Review: Top content and skills on Coursera",
+    "original_title": "2026 Year in Review: Top content and skills on Coursera",
+    "summary": "What a year! As the job market evolved in 2026, learners rose to the challenge—shifting their focus from building general fluency to developing skills they could apply and demonstrate on the job. They moved beyond AI fundamentals and focused on how to apply AI in their own…",
+    "url": "https://blog.coursera.org/2026-year-in-review-top-content-and-skills-on-coursera",
+    "source": "Coursera Blog",
+    "source_id": "coursera-blog",
+    "category": "course",
+    "tags": [
+      "hot",
+      "course",
+      "official"
+    ],
+    "score": 88,
+    "published_at": "2026-12-09T17:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "91d31429e462",
+    "title": "Show HN: For anime lovers – an anime semantic discovery and recommendation API",
+    "original_title": "Show HN: For anime lovers – an anime semantic discovery and recommendation API",
+    "summary": "Hello HN, Hi HN, I built an anime and manga discovery and retrieval API using Qdrant and hybrid vector search. It indexes over 144k titles across anime, manga, light novels, visual novels, manhua, and manhwa, along with over 100k episodes…",
+    "url": "https://aarecords.tech/",
+    "source": "HN: Free Credits",
+    "source_id": "hn-free-credits",
+    "category": "limits",
+    "tags": [
+      "limits"
+    ],
+    "score": 32,
+    "published_at": "2026-12-08T16:09:53Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "500f14bbd194",
+    "title": "Duolingo Acqui-hires Animade for $5.5 Million, Its Fifth Acquisition Since 2022",
+    "original_title": "Duolingo Acqui-hires Animade for $5.5 Million, Its Fifth Acquisition Since 2022",
+    "summary": "After 16 years animating for LEGO, Apple and YouTube, Animade's team now works for Duolingo. The post Duolingo Acqui-hires Animade for $5.5 Million, Its Fifth Acquisition Since 2022 appeared first on The Report by Class Central .",
+    "url": "https://classcentral.com/report/duolingo-animade-acquihire",
+    "source": "Class Central Report",
+    "source_id": "class-central",
+    "category": "course",
+    "tags": [
+      "course"
+    ],
+    "score": 32,
+    "published_at": "2026-12-02T14:20:23Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "a1fdaf3caa68",
+    "title": "125+ Online Learning Deals for December 2026",
+    "original_title": "125+ Online Learning Deals for December 2026",
+    "summary": "Deals from Coursera, Udacity, DataCamp and 120+ more providers, checked on each provider's site. Updated every month. The post 125+ Online Learning Deals for December 2026 appeared first on The Report by Class Central .",
+    "url": "https://classcentral.com/report/online-learning-deals",
+    "source": "Class Central Report",
+    "source_id": "class-central",
+    "category": "course",
+    "tags": [
+      "course"
+    ],
+    "score": 61,
+    "published_at": "2026-12-02T11:10:42Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "1a3ae5978fa2",
+    "title": "Show HN: Secure email infra for AI agents",
+    "original_title": "Show HN: Secure email infra for AI agents",
+    "summary": "Hey HN, I'm Vince, I'm building Blueping with some friends. The idea is simple: we want AI agents to be able to get email addresses / an email infrastructure without any human in the loop (if wanted) and at a (very!) affordable price. ->…",
+    "url": "https://blueping.dev/",
+    "source": "HN: Free Credits",
+    "source_id": "hn-free-credits",
+    "category": "limits",
+    "tags": [
+      "limits"
+    ],
+    "score": 32,
+    "published_at": "2026-11-30T17:20:56Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "abf166488748",
+    "title": "Kazakhstan surpasses one million learners on Coursera",
+    "original_title": "Kazakhstan surpasses one million learners on Coursera",
+    "summary": "Registered learners are up 23% year over year, and Professional Certificate enrollments have doubled, as universities bring global courses into their degree programs. This week, at the Third International Forum of Strategic Partners in Astana, we announced an exciting…",
+    "url": "https://blog.coursera.org/kazakhstan-surpasses-one-million-learners-on-coursera",
+    "source": "Coursera Blog",
+    "source_id": "coursera-blog",
+    "category": "course",
+    "tags": [
+      "hot",
+      "course",
+      "official"
+    ],
+    "score": 88,
+    "published_at": "2026-11-24T14:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "ab5acd1bf3b6",
+    "title": "450+ Free Google Courses with Certificates & Badges [2026]",
+    "original_title": "450+ Free Google Courses with Certificates & Badges [2026]",
+    "summary": "Google runs more than 450 free courses with certificates and badges, across Google Skills, Kaggle, Skillshop and more. Here's the full list, and where to find each one. The post 450+ Free Google Courses with Certificates & Badges [2026] appeared first on The Report by Class…",
+    "url": "https://classcentral.com/report/free-google-certifications",
+    "source": "Class Central Report",
+    "source_id": "class-central",
+    "category": "course",
+    "tags": [
+      "hot",
+      "free",
+      "course"
+    ],
+    "score": 100,
+    "published_at": "2026-11-23T14:30:36Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "fe00fc0be28d",
+    "title": "The Investor That Ended Up Running Groupon Now Owns 14.7% of Coursera",
+    "original_title": "The Investor That Ended Up Running Groupon Now Owns 14.7% of Coursera",
+    "summary": "Coursera's own stock buybacks helped raise Pale Fire's stake, even as the company adopted a poison pill with a 15% threshold. The post The Investor That Ended Up Running Groupon Now Owns 14.7% of Coursera appeared first on The Report by Class Central .",
+    "url": "https://classcentral.com/report/coursera-pale-fire-poison-pill",
+    "source": "Class Central Report",
+    "source_id": "class-central",
+    "category": "course",
+    "tags": [
+      "hot",
+      "course"
+    ],
+    "score": 74,
+    "published_at": "2026-11-17T12:14:21Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "fb28b75fc4cb",
+    "title": "Coursera Bought Udemy. It “Purposely” Hasn’t Combined Them.",
+    "original_title": "Coursera Bought Udemy. It “Purposely” Hasn’t Combined Them.",
+    "summary": "Coursera expects to finish its cost cuts early, but combined revenue has fallen every quarter this year. The post Coursera Bought Udemy. It “Purposely” Hasn’t Combined Them. appeared first on The Report by Class Central .",
+    "url": "https://classcentral.com/report/coursera-q3-2026",
+    "source": "Class Central Report",
+    "source_id": "class-central",
+    "category": "course",
+    "tags": [
+      "hot",
+      "course"
+    ],
+    "score": 74,
+    "published_at": "2026-11-16T16:54:30Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  },
+  {
+    "id": "61a51a51a1e9",
+    "title": "Black Friday 2026: 175+ Online Learning Deals",
+    "original_title": "Black Friday 2026: 175+ Online Learning Deals",
+    "summary": "Black Friday & Cyber Monday sales have started: bookmark this page and return often for deals from many online learning providers. The post Black Friday 2026: 175+ Online Learning Deals appeared first on The Report by Class Central .",
+    "url": "https://classcentral.com/report/online-courses-deals-black-friday-cyber-monday",
+    "source": "Class Central Report",
+    "source_id": "class-central",
+    "category": "course",
+    "tags": [
+      "course"
+    ],
+    "score": 32,
+    "published_at": "2026-11-16T08:13:03Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "56962c5eabfb",
+    "title": "Introducing AI Series on Coursera: 12 Expert-curated learning plans to help you apply AI in your field",
+    "original_title": "Introducing AI Series on Coursera: 12 Expert-curated learning plans to help you apply AI in your field",
+    "summary": "Every job across every industry is being reshaped by AI, but many professionals struggle to identify the right AI skills they need and where to start. Today, we’re introducing AI Series on Coursera, 12 expert-curated learning plans that help professionals build and apply AI…",
+    "url": "https://blog.coursera.org/introducing-ai-series-on-coursera",
+    "source": "Coursera Blog",
+    "source_id": "coursera-blog",
+    "category": "course",
+    "tags": [
+      "hot",
+      "course",
+      "official"
+    ],
+    "score": 88,
+    "published_at": "2026-11-12T14:00:00Z",
+    "collected_at": "2026-12-23T12:42:29Z",
+    "is_hot": true,
+    "is_free": false
+  }
+]

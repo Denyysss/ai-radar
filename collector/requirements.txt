@@ -1,0 +1,3 @@
+# AI Radar collector uses only Python 3.10+ standard library modules.
+# No third-party packages are required (fast, zero-dependency GitHub Actions runs).
+# Optional local tooling can be added below if needed in the future.
