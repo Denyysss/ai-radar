@@ -319,6 +319,226 @@
     }
   }
 
+  let tgWebApp = null;
+  let urlSyncTimer = null;
+
+  /* Telegram Mini App integration (activates only with non-empty initData) */
+  function getSavedThemePreference() {
+    try {
+      const saved = localStorage.getItem(STORAGE_KEYS.theme);
+      return saved === 'light' || saved === 'dark' ? saved : null;
+    } catch {
+      return null;
+    }
+  }
+
+  function syncTelegramChrome(scheme = getRenderedScheme()) {
+    if (!tgWebApp) return;
+    // Matches --bg-canvas-light / --bg-canvas-dark in styles.css
+    const surface = scheme === 'light' ? '#f4f6f9' : '#07090e';
+    try {
+      if (typeof tgWebApp.setHeaderColor === 'function') {
+        tgWebApp.setHeaderColor(surface);
+      }
+    } catch {
+      // Unsupported Bot API version
+    }
+    try {
+      if (typeof tgWebApp.setBackgroundColor === 'function') {
+        tgWebApp.setBackgroundColor(surface);
+      }
+    } catch {
+      // Unsupported Bot API version
+    }
+    try {
+      if (typeof tgWebApp.setBottomBarColor === 'function') {
+        tgWebApp.setBottomBarColor(surface);
+      }
+    } catch {
+      // Optional Bot API 7.10+
+    }
+  }
+
+  function initTelegramMiniApp() {
+    const tg = window.Telegram?.WebApp;
+    if (!(tg && typeof tg.initData === 'string' && tg.initData.length > 0)) {
+      return;
+    }
+
+    tgWebApp = tg;
+    document.documentElement.classList.add('is-telegram-webapp');
+
+    try {
+      if (typeof tg.ready === 'function') tg.ready();
+    } catch {
+      // Ignore bridge error
+    }
+
+    try {
+      if (typeof tg.expand === 'function') tg.expand();
+    } catch {
+      // Ignore bridge error
+    }
+
+    if (!getSavedThemePreference() && (tg.colorScheme === 'light' || tg.colorScheme === 'dark')) {
+      const schemeMeta = getSchemeMeta();
+      if (schemeMeta) schemeMeta.content = tg.colorScheme;
+    }
+
+    syncTelegramChrome();
+
+    if (typeof tg.onEvent === 'function') {
+      try {
+        tg.onEvent('themeChanged', () => {
+          if (!getSavedThemePreference() && (tg.colorScheme === 'light' || tg.colorScheme === 'dark')) {
+            const schemeMeta = getSchemeMeta();
+            if (schemeMeta) schemeMeta.content = tg.colorScheme;
+          }
+          syncThemeColorMeta();
+        });
+      } catch {
+        // Ignore unsupported event subscription
+      }
+    }
+  }
+
+  function hapticSelect() {
+    if (!tgWebApp) return;
+    try {
+      tgWebApp.HapticFeedback?.selectionChanged?.();
+    } catch {
+      // Ignore unsupported haptic feedback
+    }
+  }
+
+  function hapticImpact(style = 'light') {
+    if (!tgWebApp) return;
+    try {
+      tgWebApp.HapticFeedback?.impactOccurred?.(style);
+    } catch {
+      // Ignore unsupported haptic feedback
+    }
+  }
+
+  function openExternalLink(event, rawHref) {
+    if (!tgWebApp) return;
+    const href = safeUrl(rawHref);
+    if (!href) return;
+    if (event && (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0)) {
+      return;
+    }
+    try {
+      const host = new URL(href).hostname.replace(/^www\./, '').toLowerCase();
+      if ((host === 't.me' || host === 'telegram.me') && typeof tgWebApp.openTelegramLink === 'function') {
+        tgWebApp.openTelegramLink(href);
+        if (event) event.preventDefault();
+        return;
+      }
+      if (typeof tgWebApp.openLink === 'function') {
+        tgWebApp.openLink(href);
+        if (event) event.preventDefault();
+      }
+    } catch {
+      // Fall back to default anchor behavior if Telegram bridge rejects the call
+    }
+  }
+
+  /* URL query-param deep linking */
+  function isTruthyQueryFlag(raw) {
+    if (typeof raw !== 'string') return false;
+    const normalized = raw.trim().toLowerCase();
+    return normalized === '1' || normalized === 'true';
+  }
+
+  function applyFiltersFromUrl() {
+    let params;
+    try {
+      params = new URLSearchParams(window.location.search);
+    } catch {
+      return;
+    }
+
+    const rawCategory = (params.get('category') || '').trim().toLowerCase();
+    if (rawCategory && Object.hasOwn(CATEGORY_META, rawCategory)) {
+      state.category = rawCategory;
+    }
+
+    if (isTruthyQueryFlag(params.get('free'))) {
+      state.onlyFree = true;
+    }
+
+    if (isTruthyQueryFlag(params.get('hot'))) {
+      state.onlyHot = true;
+    }
+
+    if (isTruthyQueryFlag(params.get('saved'))) {
+      state.onlySaved = true;
+    }
+
+    const rawQuery = params.get('q');
+    if (typeof rawQuery === 'string' && rawQuery.length > 0) {
+      state.query = rawQuery.slice(0, 200);
+      dom.searchInput.value = state.query;
+    }
+
+    const rawSort = (params.get('sort') || '').trim().toLowerCase();
+    if (rawSort === 'score' || rawSort === 'newest') {
+      state.sort = rawSort;
+      dom.sortSelect.value = rawSort;
+    }
+  }
+
+  function updateFilterUrl() {
+    if (urlSyncTimer) {
+      clearTimeout(urlSyncTimer);
+      urlSyncTimer = null;
+    }
+    if (window.location.protocol === 'file:') return;
+    try {
+      const url = new URL(window.location.href);
+      const params = url.searchParams;
+
+      if (state.category !== 'all' && Object.hasOwn(CATEGORY_META, state.category)) {
+        params.set('category', state.category);
+      } else {
+        params.delete('category');
+      }
+
+      if (state.onlyHot) params.set('hot', '1');
+      else params.delete('hot');
+
+      if (state.onlyFree) params.set('free', '1');
+      else params.delete('free');
+
+      if (state.onlySaved) params.set('saved', '1');
+      else params.delete('saved');
+
+      const trimmedQuery = state.query.trim();
+      if (trimmedQuery) params.set('q', trimmedQuery);
+      else params.delete('q');
+
+      if (state.sort === 'score') params.set('sort', 'score');
+      else params.delete('sort');
+
+      const nextSearch = params.toString();
+      const nextUrl = `${url.pathname}${nextSearch ? `?${nextSearch}` : ''}${url.hash}`;
+      const currentUrl = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+      if (nextUrl !== currentUrl) {
+        window.history.replaceState(null, '', nextUrl);
+      }
+    } catch {
+      // Ignore history restrictions in sandboxed webviews or file://
+    }
+  }
+
+  function scheduleFilterUrlUpdate(delayMs = 250) {
+    if (urlSyncTimer) clearTimeout(urlSyncTimer);
+    urlSyncTimer = setTimeout(() => {
+      urlSyncTimer = null;
+      updateFilterUrl();
+    }, delayMs);
+  }
+
   /* Theme management synced with <meta name="color-scheme"> */
   function getSchemeMeta() {
     return document.querySelector('meta[name="color-scheme"]');
@@ -332,9 +552,12 @@
   }
 
   function syncThemeColorMeta() {
+    const scheme = getRenderedScheme();
     const themeColorMeta = document.querySelector('meta[name="theme-color"]');
-    if (!themeColorMeta) return;
-    themeColorMeta.content = getRenderedScheme() === 'light' ? '#f4f6f9' : '#080a0f';
+    if (themeColorMeta) {
+      themeColorMeta.content = scheme === 'light' ? '#f4f6f9' : '#080a0f';
+    }
+    syncTelegramChrome(scheme);
   }
 
   function toggleTheme() {
@@ -722,7 +945,7 @@
       if (state.bookmarks.has(item.id)) savedCount += 1;
     }
 
-    const dash = state.loadError ? '—' : null;
+    const dash = state.loadError || state.loading ? '—' : null;
     dom.statAll.textContent = dash ?? String(counts.all);
     dom.statRelease.textContent = dash ?? String(counts.release);
     dom.statLimits.textContent = dash ?? String(counts.limits);
@@ -846,6 +1069,7 @@
           target: '_blank',
           rel: 'noopener noreferrer',
           text: item.title,
+          onClick: (event) => openExternalLink(event, href),
         })
       : el('span', { text: item.title });
 
@@ -968,6 +1192,7 @@
           href,
           target: '_blank',
           rel: 'noopener noreferrer',
+          onClick: (event) => openExternalLink(event, href),
         },
           'Відкрити',
           el('span', { className: 'visually-hidden', text: `: ${item.title}` }),
@@ -1009,6 +1234,7 @@
     if (added) state.bookmarks.add(item.id);
     else state.bookmarks.delete(item.id);
     saveBookmarks();
+    hapticImpact('light');
 
     if (btnEl) {
       btnEl.setAttribute('aria-pressed', String(added));
@@ -1171,7 +1397,9 @@
     state.onlySaved = false;
     state.visibleCount = PAGE_SIZE;
     dom.searchInput.value = '';
+    hapticSelect();
     updateCounts();
+    updateFilterUrl();
     renderFeed({ announceCount: true });
   }
 
@@ -1273,6 +1501,9 @@
     dom.statusPillBtn.addEventListener('click', openSourcesDialog);
     dom.footerSourcesBtn.addEventListener('click', openSourcesDialog);
     dom.telegramSetupBtn.addEventListener('click', openTelegramDialog);
+    dom.telegramLink.addEventListener('click', (event) => openExternalLink(event, dom.telegramLink.getAttribute('href')));
+    dom.footerRepoLink.addEventListener('click', (event) => openExternalLink(event, dom.footerRepoLink.getAttribute('href')));
+    dom.telegramReadmeLink.addEventListener('click', (event) => openExternalLink(event, dom.telegramReadmeLink.getAttribute('href')));
     dom.resetFiltersBtn.addEventListener('click', resetFilters);
 
     // Sync color scheme changes across tabs
@@ -1280,7 +1511,10 @@
       if (event.key === STORAGE_KEYS.theme) {
         const meta = getSchemeMeta();
         if (!meta) return;
-        meta.content = event.newValue === 'light' || event.newValue === 'dark' ? event.newValue : 'dark';
+        const tgFallback = tgWebApp && (tgWebApp.colorScheme === 'light' || tgWebApp.colorScheme === 'dark')
+          ? tgWebApp.colorScheme
+          : 'dark';
+        meta.content = event.newValue === 'light' || event.newValue === 'dark' ? event.newValue : tgFallback;
         syncThemeColorMeta();
       } else if (event.key === STORAGE_KEYS.bookmarks) {
         state.bookmarks = loadBookmarks();
@@ -1291,13 +1525,16 @@
 
     // Category buttons (both hero stats cards and toolbar pills)
     const selectCategory = (cat) => {
-      if (state.category === cat && cat !== 'all') {
+      const normalized = cat && (cat === 'all' || Object.hasOwn(CATEGORY_META, cat)) ? cat : 'all';
+      if (state.category === normalized && normalized !== 'all') {
         state.category = 'all';
       } else {
-        state.category = cat;
+        state.category = normalized;
       }
       state.visibleCount = PAGE_SIZE;
+      hapticSelect();
       updateCounts();
+      updateFilterUrl();
       renderFeed({ announceCount: true });
     };
 
@@ -1312,19 +1549,25 @@
     dom.toggleHot.addEventListener('click', () => {
       state.onlyHot = !state.onlyHot;
       state.visibleCount = PAGE_SIZE;
+      hapticSelect();
       updateCounts();
+      updateFilterUrl();
       renderFeed({ announceCount: true });
     });
     dom.toggleFree.addEventListener('click', () => {
       state.onlyFree = !state.onlyFree;
       state.visibleCount = PAGE_SIZE;
+      hapticSelect();
       updateCounts();
+      updateFilterUrl();
       renderFeed({ announceCount: true });
     });
     dom.toggleSaved.addEventListener('click', () => {
       state.onlySaved = !state.onlySaved;
       state.visibleCount = PAGE_SIZE;
+      hapticSelect();
       updateCounts();
+      updateFilterUrl();
       renderFeed({ announceCount: true });
     });
 
@@ -1333,6 +1576,7 @@
       state.query = dom.searchInput.value;
       state.visibleCount = PAGE_SIZE;
       updateCounts();
+      scheduleFilterUrlUpdate();
       renderFeed({ announceCount: true });
     });
 
@@ -1341,6 +1585,7 @@
       dom.searchInput.value = '';
       state.visibleCount = PAGE_SIZE;
       updateCounts();
+      updateFilterUrl();
       renderFeed({ announceCount: true });
       dom.searchInput.focus();
     });
@@ -1349,6 +1594,7 @@
     dom.sortSelect.addEventListener('change', () => {
       state.sort = dom.sortSelect.value === 'score' ? 'score' : 'newest';
       state.visibleCount = PAGE_SIZE;
+      updateFilterUrl();
       renderFeed({ announceCount: true });
     });
 
@@ -1381,6 +1627,7 @@
         dom.searchInput.value = '';
         state.visibleCount = PAGE_SIZE;
         updateCounts();
+        updateFilterUrl();
         renderFeed({ announceCount: true });
       }
     });
@@ -1401,8 +1648,11 @@
   }
 
   /* Boot */
+  initTelegramMiniApp();
   initBrandLogo();
   syncThemeColorMeta();
+  applyFiltersFromUrl();
+  updateCounts();
   setupDialogBehaviors();
   setupToolbarKeyboardFallback();
   bindEvents();

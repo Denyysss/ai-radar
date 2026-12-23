@@ -57,6 +57,11 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID }}
+          TELEGRAM_TOPIC_RELEASE: ${{ secrets.TELEGRAM_TOPIC_RELEASE }}
+          TELEGRAM_TOPIC_LIMITS: ${{ secrets.TELEGRAM_TOPIC_LIMITS }}
+          TELEGRAM_TOPIC_COURSE: ${{ secrets.TELEGRAM_TOPIC_COURSE }}
+          TELEGRAM_TOPIC_FREEBIE: ${{ secrets.TELEGRAM_TOPIC_FREEBIE }}
+          SITE_URL: 'https://denyysss.github.io/ai-radar/'
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
           MIN_TELEGRAM_SCORE: ${{ secrets.MIN_TELEGRAM_SCORE }}

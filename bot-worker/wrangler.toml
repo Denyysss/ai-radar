@@ -1,0 +1,19 @@
+name = "ai-radar-bot"
+main = "worker.js"
+compatibility_date = "2026-10-01"
+
+[vars]
+DATA_URL = "https://denyysss.github.io/ai-radar/data/items.json"
+MINI_APP_URL = "https://denyysss.github.io/ai-radar/"
+# Optional comma-separated allowlist of Telegram chat IDs:
+# ALLOWED_CHAT_IDS = "123456789,-1001234567890"
+# Optional bot username (without @) to ignore /cmd@other_bot in groups:
+# BOT_USERNAME = "ai_radar_ua_news_bot"
+
+# Secrets (NEVER commit real values here — set via Wrangler CLI):
+#   npx wrangler secret put TELEGRAM_BOT_TOKEN
+#   npx wrangler secret put WEBHOOK_SECRET
+#
+# Deploy:
+#   cd bot-worker
+#   npx wrangler deploy

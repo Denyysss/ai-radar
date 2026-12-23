@@ -60,6 +60,20 @@ CATEGORY_EMOJI = {
     "freebie": "🎁",
 }
 
+CATEGORY_HASHTAGS = {
+    "release": "#релізи",
+    "limits": "#ліміти",
+    "course": "#курси",
+    "freebie": "#халява",
+}
+
+TOPIC_ENV_VARS = {
+    "release": "TELEGRAM_TOPIC_RELEASE",
+    "limits": "TELEGRAM_TOPIC_LIMITS",
+    "course": "TELEGRAM_TOPIC_COURSE",
+    "freebie": "TELEGRAM_TOPIC_FREEBIE",
+}
+
 TRACKING_PARAMS = {
     "fbclid",
     "gclid",
@@ -956,8 +970,58 @@ def load_json_file(path: Path, default: Any) -> Any:
         return default
 
 
+def _clean_thread_id(value: str | int | None) -> str | None:
+    if value is None or isinstance(value, bool):
+        return None
+    text = str(value).strip()
+    if not text or not re.fullmatch(r"[0-9]+", text):
+        return None
+    num = int(text)
+    return str(num) if num > 0 else None
+
+
+def resolve_thread_id(
+    category: str,
+    default_thread_id: str | None = None,
+    topic_map: dict[str, str] | None = None,
+) -> str | None:
+    if topic_map:
+        cat_key = str(category or "").strip().lower()
+        resolved = _clean_thread_id(topic_map.get(cat_key))
+        if resolved is not None:
+            return resolved
+    return _clean_thread_id(default_thread_id)
+
+
+def _build_site_filter_url(site_url: str | None, category: str | None = None) -> str:
+    raw = str(site_url or "").strip()
+    if not raw or len(raw) > 2048 or any(ch.isspace() for ch in raw):
+        return ""
+    if not raw.startswith(("https://", "http://")):
+        return ""
+    try:
+        parsed = urllib.parse.urlsplit(raw)
+    except ValueError:
+        return ""
+    if parsed.scheme not in ("http", "https") or not parsed.netloc:
+        return ""
+    cat = str(category or "").strip().lower()
+    if cat in ALLOWED_CATEGORIES:
+        pairs = [
+            (k, v)
+            for k, v in urllib.parse.parse_qsl(parsed.query, keep_blank_values=False)
+            if k.lower() != "category"
+        ]
+        pairs.append(("category", cat))
+        query = urllib.parse.urlencode(pairs)
+        candidate = urllib.parse.urlunsplit((parsed.scheme, parsed.netloc, parsed.path, query, parsed.fragment))
+        return candidate if len(candidate) <= 2048 else raw
+    return raw
+
+
 def format_telegram_message(item: dict[str, Any]) -> str:
-    emoji = CATEGORY_EMOJI.get(item.get("category", "release"), "🚀")
+    category = str(item.get("category") or "release").strip().lower()
+    emoji = CATEGORY_EMOJI.get(category, "🚀")
     title = html.escape(truncate_text(str(item.get("title") or ""), 256), quote=False)
     summary = html.escape(truncate_text(str(item.get("summary") or ""), 320), quote=False)
     source = html.escape(truncate_text(str(item.get("source") or "AI Radar"), 80), quote=False)
@@ -969,6 +1033,13 @@ def format_telegram_message(item: dict[str, Any]) -> str:
         badges.append("🆓 Безкоштовно")
     badge_line = (" · ".join(badges) + "\n") if badges else ""
 
+    hashtags: list[str] = [CATEGORY_HASHTAGS.get(category, "#релізи")]
+    if item.get("is_free"):
+        hashtags.append("#безкоштовно")
+    if item.get("is_hot"):
+        hashtags.append("#гаряче")
+    hashtag_line = html.escape(" ".join(hashtags), quote=False)
+
     lines = [
         f"{emoji} <b>{title}</b>",
     ]
@@ -977,6 +1048,7 @@ def format_telegram_message(item: dict[str, Any]) -> str:
     if summary:
         lines.append(summary)
     lines.append(f"📌 Джерело: <i>{source}</i>")
+    lines.append(hashtag_line)
     return "\n\n".join(lines[:1] + [x for x in lines[1:] if x])
 
 
@@ -984,6 +1056,7 @@ def build_telegram_payload(
     item: dict[str, Any],
     chat_id: str,
     thread_id: str | None = None,
+    site_url: str | None = None,
 ) -> dict[str, Any]:
     payload: dict[str, Any] = {
         "chat_id": chat_id,
@@ -991,21 +1064,23 @@ def build_telegram_payload(
         "parse_mode": "HTML",
         "link_preview_options": {"is_disabled": False},
     }
+    buttons: list[dict[str, str]] = []
     url = str(item.get("url") or "").strip()
     if len(url) <= 2048 and url.startswith(("https://", "http://")):
         try:
             parsed_url = urllib.parse.urlsplit(url)
             if parsed_url.scheme in ("http", "https") and parsed_url.netloc:
-                payload["reply_markup"] = {
-                    "inline_keyboard": [[{"text": "Відкрити джерело", "url": url}]]
-                }
+                buttons.append({"text": "Відкрити джерело", "url": url})
         except ValueError:
             pass
-    if thread_id:
-        try:
-            payload["message_thread_id"] = int(thread_id)
-        except ValueError:
-            pass
+    filter_url = _build_site_filter_url(site_url, item.get("category"))
+    if filter_url:
+        buttons.append({"text": "Усі фільтри", "url": filter_url})
+    if buttons:
+        payload["reply_markup"] = {"inline_keyboard": [buttons]}
+    clean_thread = _clean_thread_id(thread_id)
+    if clean_thread is not None:
+        payload["message_thread_id"] = int(clean_thread)
     return payload
 
 
@@ -1014,9 +1089,10 @@ def send_telegram_alert(
     bot_token: str,
     chat_id: str,
     thread_id: str | None = None,
+    site_url: str | None = None,
 ) -> tuple[bool, str | None]:
     endpoint = f"https://api.telegram.org/bot{bot_token}/sendMessage"
-    payload = build_telegram_payload(item, chat_id, thread_id)
+    payload = build_telegram_payload(item, chat_id, thread_id, site_url=site_url)
     req = urllib.request.Request(
         endpoint,
         data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
@@ -1106,6 +1182,11 @@ def main(argv: list[str] | None = None) -> int:
     tg_token = (os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip()
     tg_chat_id = (os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
     tg_thread_id = (os.environ.get("TELEGRAM_THREAD_ID") or "").strip() or None
+    tg_topic_map = {
+        cat: (os.environ.get(env_name) or "").strip()
+        for cat, env_name in TOPIC_ENV_VARS.items()
+    }
+    site_url = (os.environ.get("SITE_URL") or "").strip()
 
     collected_at = utc_now_iso()
     sources = load_json_file(SOURCES_PATH, [])
@@ -1197,7 +1278,9 @@ def main(argv: list[str] | None = None) -> int:
     if dry_run:
         print(f"[dry-run] Would notify {len(to_send)} / {len(candidates)} eligible items (min_score={min_tg_score}, max_tg={max_tg}).")
         for it in to_send:
-            print(f"  -> [{it['score']}] ({it['category']}) {it['title']} | {it['url']}")
+            item_thread_id = resolve_thread_id(str(it.get("category") or ""), tg_thread_id, tg_topic_map)
+            topic_info = f" [topic={item_thread_id}]" if item_thread_id else ""
+            print(f"  -> [{it['score']}] ({it['category']}){topic_info} {it['title']} | {it['url']}")
         return 0
 
     if not tg_token or not tg_chat_id:
@@ -1206,7 +1289,8 @@ def main(argv: list[str] | None = None) -> int:
 
     sent_now = 0
     for it in to_send:
-        ok, err = send_telegram_alert(it, tg_token, tg_chat_id, tg_thread_id)
+        item_thread_id = resolve_thread_id(str(it.get("category") or ""), tg_thread_id, tg_topic_map)
+        ok, err = send_telegram_alert(it, tg_token, tg_chat_id, item_thread_id, site_url=site_url)
         if ok:
             sent_ids.append(it["id"])
             sent_set.add(it["id"])

@@ -1992,6 +1992,13 @@ dialog.modal-dialog::backdrop {
 
   .sort-select {
     flex: 1 1 auto;
+    min-inline-size: 0;
+    max-inline-size: 100%;
+  }
+
+  .state-code {
+    max-inline-size: 100%;
+    overflow-wrap: anywhere;
   }
 
   .toast-region {
@@ -2035,6 +2042,133 @@ dialog.modal-dialog::backdrop {
   .gradient-text {
     background: none;
     color: CanvasText;
+  }
+}
+
+/* Telegram Mini App integration & safe-area layout */
+.is-telegram-webapp {
+  scroll-padding-block-start: calc(1rem + env(safe-area-inset-top, 0px));
+  scroll-padding-block-end: calc(1.25rem + env(safe-area-inset-bottom, 0px));
+}
+
+.is-telegram-webapp .container {
+  padding-inline-start: max(var(--gutter), env(safe-area-inset-left, 0px));
+  padding-inline-end: max(var(--gutter), env(safe-area-inset-right, 0px));
+}
+
+.is-telegram-webapp .site-header {
+  padding-block-start: env(safe-area-inset-top, 0px);
+}
+
+.is-telegram-webapp .site-footer {
+  padding-block-end: calc(1.25rem + env(safe-area-inset-bottom, 0px));
+}
+
+.is-telegram-webapp .toast-region {
+  inset-block-end: calc(1.25rem + env(safe-area-inset-bottom, 0px));
+}
+
+.is-telegram-webapp dialog.modal-dialog {
+  max-block-size: calc(100dvh - 1.5rem - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+}
+
+@media (max-width: 640px) {
+  .is-telegram-webapp .header-inner {
+    padding-block: 0.5rem;
+    gap: 0.45rem 0.6rem;
+  }
+
+  .is-telegram-webapp .status-pill {
+    min-block-size: 1.95rem;
+    padding-block: 0.2rem;
+    font-size: 0.72rem;
+  }
+
+  .is-telegram-webapp .main-content {
+    padding-block: 0.75rem calc(1.75rem + env(safe-area-inset-bottom, 0px));
+  }
+
+  .is-telegram-webapp .hero {
+    gap: 0.65rem;
+    margin-block-end: 0.85rem;
+  }
+
+  .is-telegram-webapp .hero-title {
+    font-size: clamp(1.22rem, 5vw, 1.5rem);
+  }
+
+  .is-telegram-webapp .hero-tagline {
+    margin-block-start: 0.2rem;
+    font-size: 0.83rem;
+    line-height: 1.38;
+  }
+
+  .is-telegram-webapp .stats-grid {
+    gap: 0.4rem;
+  }
+
+  .is-telegram-webapp .stat-card {
+    padding: 0.42rem 0.62rem;
+    min-block-size: 3.1rem;
+    gap: 0.1rem;
+  }
+
+  .is-telegram-webapp .stat-card[data-category-card="all"] {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    min-block-size: 2.5rem;
+    gap: 0.5rem;
+  }
+
+  .is-telegram-webapp .stat-card[data-category-card="all"] .stat-head {
+    inline-size: auto;
+  }
+
+  .is-telegram-webapp .stat-label {
+    font-size: 0.76rem;
+  }
+
+  .is-telegram-webapp .stat-value {
+    font-size: 1.15rem;
+  }
+
+  .is-telegram-webapp .stat-sub {
+    display: none;
+  }
+
+  .is-telegram-webapp .toolbar-shell {
+    margin-block-end: 0.9rem;
+  }
+
+  .is-telegram-webapp .toolbar-inner {
+    padding: 0.55rem;
+    gap: 0.5rem;
+  }
+
+  .is-telegram-webapp .toolbar-controls-row {
+    gap: 0.45rem;
+  }
+
+  .is-telegram-webapp .filter-toolbar {
+    gap: 0.35rem;
+  }
+
+  .is-telegram-webapp .pill-group {
+    gap: 0.32rem;
+  }
+
+  .is-telegram-webapp .pill {
+    padding-inline: 0.62rem;
+    font-size: 0.79rem;
+  }
+
+  .is-telegram-webapp .feed-meta-row {
+    margin-block-end: 0.75rem;
+  }
+
+  .is-telegram-webapp .news-grid {
+    gap: 0.75rem;
   }
 }
 

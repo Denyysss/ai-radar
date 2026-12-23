@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import sys
 import unittest
 from pathlib import Path
@@ -194,6 +195,137 @@ class TestTelegramAndErrorHandling(unittest.TestCase):
         btn = payload["reply_markup"]["inline_keyboard"][0][0]
         self.assertEqual(btn["text"], "Відкрити джерело")
         self.assertEqual(btn["url"], item["url"])
+        self.assertEqual(len(payload["reply_markup"]["inline_keyboard"][0]), 1)
+        self.assertTrue(payload["text"].endswith("#ліміти #безкоштовно #гаряче"))
+
+    def test_telegram_hashtags_for_categories_and_flags(self) -> None:
+        cases = [
+            ("release", False, True, "#релізи #гаряче"),
+            ("limits", True, False, "#ліміти #безкоштовно"),
+            ("course", True, True, "#курси #безкоштовно #гаряче"),
+            ("freebie", False, False, "#халява"),
+            ("unknown", False, True, "#релізи #гаряче"),
+        ]
+        for category, is_free, is_hot, expected in cases:
+            with self.subTest(category=category, is_free=is_free, is_hot=is_hot):
+                msg = collect.format_telegram_message(
+                    {
+                        "title": "Test Title",
+                        "summary": "Test summary.",
+                        "source": "AI Radar",
+                        "category": category,
+                        "is_free": is_free,
+                        "is_hot": is_hot,
+                    }
+                )
+                self.assertEqual(msg.splitlines()[-1], expected)
+
+    def test_resolve_thread_id_routing_and_validation(self) -> None:
+        topic_map = {
+            "release": " 101 ",
+            "limits": "abc",
+            "course": "0",
+            "freebie": "",
+        }
+        self.assertEqual(collect.resolve_thread_id("release", "7", topic_map), "101")
+        self.assertEqual(collect.resolve_thread_id("RELEASE", "7", topic_map), "101")
+        self.assertEqual(collect.resolve_thread_id("limits", "7", topic_map), "7")
+        self.assertEqual(collect.resolve_thread_id("course", " 9 ", topic_map), "9")
+        self.assertEqual(collect.resolve_thread_id("freebie", "7", topic_map), "7")
+        self.assertIsNone(collect.resolve_thread_id("limits", "invalid", topic_map))
+        self.assertIsNone(collect.resolve_thread_id("limits", "-5", topic_map))
+        self.assertIsNone(collect.resolve_thread_id("limits", "12.5", topic_map))
+        self.assertIsNone(collect.resolve_thread_id("limits", None, {}))
+
+        payload_invalid = collect.build_telegram_payload(
+            {"title": "T", "summary": "S", "url": "https://example.com", "category": "release"},
+            "@my_channel",
+            thread_id="0",
+        )
+        self.assertNotIn("message_thread_id", payload_invalid)
+
+    def test_telegram_site_url_button_optional_and_validated(self) -> None:
+        item = {
+            "title": "New Course",
+            "summary": "Learn AI.",
+            "url": "https://example.com/course",
+            "source": "Oracle",
+            "category": "course",
+            "is_hot": False,
+            "is_free": True,
+        }
+        payload_with_site = collect.build_telegram_payload(
+            item, "@my_channel", site_url="https://denyysss.github.io/ai-radar/"
+        )
+        row = payload_with_site["reply_markup"]["inline_keyboard"][0]
+        self.assertEqual(len(row), 2)
+        self.assertEqual(row[1]["text"], "Усі фільтри")
+        self.assertEqual(row[1]["url"], "https://denyysss.github.io/ai-radar/?category=course")
+
+        payload_existing_query = collect.build_telegram_payload(
+            item, "@my_channel", site_url="https://example.com/radar?lang=uk&category=release"
+        )
+        self.assertEqual(
+            payload_existing_query["reply_markup"]["inline_keyboard"][0][1]["url"],
+            "https://example.com/radar?lang=uk&category=course",
+        )
+
+        unknown_item = dict(item, category="other")
+        payload_unknown_cat = collect.build_telegram_payload(
+            unknown_item, "@my_channel", site_url="https://denyysss.github.io/ai-radar/"
+        )
+        self.assertEqual(
+            payload_unknown_cat["reply_markup"]["inline_keyboard"][0][1]["url"],
+            "https://denyysss.github.io/ai-radar/",
+        )
+
+        for bad_url in ("", "   ", "javascript:alert(1)", "ftp://example.com/x", "https://bad url.com/"):
+            with self.subTest(bad_url=bad_url):
+                payload_no_site = collect.build_telegram_payload(item, "@my_channel", site_url=bad_url)
+                self.assertEqual(len(payload_no_site["reply_markup"]["inline_keyboard"][0]), 1)
+
+    def test_main_routes_topic_and_site_url_from_env(self) -> None:
+        item = {
+            "id": "abc123def456",
+            "title": "Oracle AI Free Course",
+            "original_title": "Oracle AI Free Course",
+            "summary": "Free certificate.",
+            "url": "https://example.com/oracle",
+            "source": "Oracle",
+            "source_id": "oracle",
+            "category": "course",
+            "tags": ["course", "free", "hot"],
+            "score": 85,
+            "published_at": "2026-12-23T10:00:00Z",
+            "collected_at": "2026-12-23T10:00:00Z",
+            "is_hot": True,
+            "is_free": True,
+        }
+        env = {
+            "TELEGRAM_BOT_TOKEN": "123:TEST",
+            "TELEGRAM_CHAT_ID": "-1001234567890",
+            "TELEGRAM_THREAD_ID": "7",
+            "TELEGRAM_TOPIC_COURSE": "42",
+            "SITE_URL": "https://denyysss.github.io/ai-radar/",
+            "DRY_RUN": "false",
+        }
+        fake_sources = [{"id": "oracle", "name": "Oracle", "enabled": True}]
+        with (
+            mock.patch.dict(os.environ, env, clear=True),
+            mock.patch.object(collect, "load_json_file", side_effect=[fake_sources, [], []]),
+            mock.patch.object(collect, "fetch_source", return_value=({"id": "oracle", "name": "Oracle", "ok": True, "count": 1, "error": None}, [item])),
+            mock.patch.object(collect, "atomic_write_json"),
+            mock.patch.object(collect, "send_telegram_alert", return_value=(True, None)) as send_mock,
+        ):
+            rc = collect.main(["--no-ai", "--min-score", "50", "--max-tg", "5"])
+        self.assertEqual(rc, 0)
+        send_mock.assert_called_once_with(
+            item,
+            "123:TEST",
+            "-1001234567890",
+            "42",
+            site_url="https://denyysss.github.io/ai-radar/",
+        )
 
     def test_fetch_source_isolates_errors(self) -> None:
         source = {"id": "broken", "name": "Broken Feed", "type": "rss", "url": "https://invalid.local/rss.xml"}

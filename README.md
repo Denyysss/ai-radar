@@ -162,3 +162,39 @@ python collector\collect.py --dry-run --no-ai
   - зайдіть у вкладку **Actions** і переконайтеся, що `Deploy GitHub Pages` завершився зеленою галочкою (після `Update AI Radar` він запускається через `workflow_run`);
   - оновіть сторінку без кешу (`Ctrl+Shift+R`) — браузер або CDN можуть кілька хвилин тримати стару копію `items.json`.
 - **GitHub зупинив розклад Actions через 60 днів неактивності:** на публічних репозиторіях GitHub автоматично призупиняє `schedule`-тригери, якщо 60 днів не було активності. Зайдіть у **`Actions → Update AI Radar`** і натисніть кнопку **`Enable workflow`** (або зробіть будь-який ручний запуск / коміт).
+
+---
+
+## Команди бота (`/free`, `/courses`, `/limits`…), Mini App і Telegram Topics
+
+### 1. Telegram Mini App (працює одразу)
+Сайт адаптовано як **Telegram Mini App** з підтримкою теми Telegram, safe-area під мобільні, haptic feedback і deep-links (`?category=course`, `?free=1`, `?hot=1`, `?q=claude`).  
+Кнопка **«AI Radar»** біля поля вводу чату з ботом налаштовується командою:
+
+```powershell
+$env:TELEGRAM_BOT_TOKEN="<ваш-токен>"
+python bot-worker\setup_bot.py --menu-only
+```
+
+### 2. Миттєві команди в боті (`/free`, `/releases`, `/limits`, `/courses`, `/freebies`, `/hot`, `/top`, `/latest`, `/find`, `/stats`)
+Оскільки GitHub Actions запускається раз на 2 години, для **миттєвих відповідей (< 1 сек, 24/7 без ПК)** передбачено безкоштовний **Cloudflare Worker** у папці `bot-worker/`:
+
+```powershell
+cd bot-worker
+npx wrangler login
+npx wrangler secret put TELEGRAM_BOT_TOKEN
+npx wrangler secret put WEBHOOK_SECRET   # придумайте довгий випадковий рядок
+npx wrangler deploy
+```
+
+Після деплою `wrangler` виведе URL виду `https://ai-radar-bot.<sub-domain>.workers.dev`. Прив’яжіть webhook, меню команд і кнопку Mini App:
+
+```powershell
+$env:TELEGRAM_BOT_TOKEN="<ваш-токен>"
+$env:WEBHOOK_SECRET="<той-самий-секрет>"
+python bot-worker\setup_bot.py --webhook-url "https://ai-radar-bot.<sub-domain>.workers.dev/webhook"
+```
+
+### 3. Окремі вкладки в супергрупі (Telegram Topics) та хештеги
+- У каналі кожен пост автоматично отримує клікабельні хештеги (`#релізи`, `#ліміти`, `#курси`, `#халява`, `#безкоштовно`, `#гаряче`) і кнопку **«Усі фільтри»** з переходом одразу на відповідну категорію на сайті.
+- Якщо додати бота в **супергрупу з увімкненими темами (Topics)**, можна задати окремі GitHub Secrets: `TELEGRAM_TOPIC_RELEASE`, `TELEGRAM_TOPIC_LIMITS`, `TELEGRAM_TOPIC_COURSE`, `TELEGRAM_TOPIC_FREEBIE` — і бот розкладатиме кожну категорію у власну гілку.
