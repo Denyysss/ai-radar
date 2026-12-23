@@ -884,7 +884,60 @@ async function resolveSecret(value) {
   return '';
 }
 
+const DEFAULT_GITHUB_REPO = 'Denyysss/ai-radar';
+const DEFAULT_GITHUB_WORKFLOW = 'update-radar.yml';
+const DEFAULT_GITHUB_REF = 'main';
+
+export async function triggerGithubWorkflow(env = {}, fetchImpl = globalThis.fetch) {
+  const token = (await resolveSecret(env.GITHUB_TOKEN)).trim();
+  if (!token) {
+    console.log('[cron] GITHUB_TOKEN not configured; skipping GitHub workflow dispatch.');
+    return { ok: false, skipped: true, reason: 'GITHUB_TOKEN not configured' };
+  }
+
+  const repo = String(env.GITHUB_REPO || DEFAULT_GITHUB_REPO).trim();
+  const workflow = String(env.GITHUB_WORKFLOW || DEFAULT_GITHUB_WORKFLOW).trim();
+  const ref = String(env.GITHUB_REF || DEFAULT_GITHUB_REF).trim() || DEFAULT_GITHUB_REF;
+
+  if (!/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(repo) || !/^[A-Za-z0-9_.-]+$/.test(workflow)) {
+    return { ok: false, status: 400, reason: 'Invalid GitHub repo or workflow name' };
+  }
+
+  const endpoint = `https://api.github.com/repos/${repo}/actions/workflows/${workflow}/dispatches`;
+  try {
+    const response = await fetchImpl(endpoint, {
+      method: 'POST',
+      headers: {
+        Accept: 'application/vnd.github+json',
+        Authorization: `Bearer ${token}`,
+        'X-GitHub-Api-Version': '2022-11-28',
+        'User-Agent': 'ai-radar-bot-worker',
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({ ref }),
+    });
+    if (response.status === 204 || response.ok) {
+      console.log(`[cron] Dispatched ${repo}/${workflow}@${ref} (HTTP ${response.status}).`);
+      return { ok: true, status: response.status };
+    }
+    console.log(`[cron] Dispatch failed for ${repo}/${workflow}@${ref} (HTTP ${response.status}).`);
+    return { ok: false, status: response.status, reason: `GitHub API returned HTTP ${response.status}` };
+  } catch {
+    console.log(`[cron] Network error while dispatching ${repo}/${workflow}@${ref}.`);
+    return { ok: false, status: 0, reason: 'GitHub API network error' };
+  }
+}
+
 export default {
+  async scheduled(_event, env = {}, ctx) {
+    const task = triggerGithubWorkflow(env, globalThis.fetch);
+    if (ctx && typeof ctx.waitUntil === 'function') {
+      ctx.waitUntil(task);
+    } else {
+      await task;
+    }
+  },
+
   async fetch(request, env = {}, _ctx) {
     const url = new URL(request.url);
     const { pathname } = url;
@@ -897,6 +950,22 @@ export default {
       if (method === 'HEAD') {
         return new Response(null, { status: 200, headers: JSON_HEADERS });
       }
+    }
+
+    if (pathname === '/trigger') {
+      if (method !== 'POST') {
+        return jsonResponse({ ok: false, error: 'Method not allowed' }, 405);
+      }
+      const triggerSecret = await resolveSecret(env.WEBHOOK_SECRET);
+      if (!triggerSecret) {
+        return jsonResponse({ ok: false, error: 'WEBHOOK_SECRET required for /trigger' }, 403);
+      }
+      const provided = request.headers.get('X-Telegram-Bot-Api-Secret-Token') ?? '';
+      if (!timingSafeEqual(provided, triggerSecret)) {
+        return jsonResponse({ ok: false, error: 'Unauthorized' }, 401);
+      }
+      const result = await triggerGithubWorkflow(env, globalThis.fetch);
+      return jsonResponse(result, result.ok ? 200 : result.skipped ? 503 : 502);
     }
 
     const isWebhookPath = pathname === '/webhook' || pathname === '/';

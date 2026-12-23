@@ -14,6 +14,7 @@ import worker, {
   handleCallbackData,
   buildDeepLink,
   resetCache,
+  triggerGithubWorkflow,
 } from './worker.js';
 
 const SAMPLE_ITEMS = [
@@ -622,5 +623,64 @@ describe('worker.fetch end-to-end with mocked fetch', () => {
     );
     assert.equal(ok.status, 200);
     assert.ok(calls.some((c) => c.url.includes('/sendMessage')));
+  });
+
+  it('triggers GitHub workflow dispatch via scheduled() and protected POST /trigger', async () => {
+    const origFetch = globalThis.fetch;
+    const dispatched = [];
+    globalThis.fetch = async (url, init = {}) => {
+      dispatched.push({ url: String(url), init });
+      return new Response(null, { status: 204 });
+    };
+    try {
+      const ghEnv = {
+        ...ENV,
+        GITHUB_TOKEN: { async get() { return 'ghp_FAKE_TOKEN_123'; } },
+        GITHUB_REPO: 'Denyysss/ai-radar',
+        GITHUB_WORKFLOW: 'update-radar.yml',
+        GITHUB_REF: 'main',
+      };
+
+      const unauth = await worker.fetch(
+        new Request('https://bot.example.com/trigger', { method: 'POST' }),
+        ghEnv
+      );
+      assert.equal(unauth.status, 401);
+      assert.equal(dispatched.length, 0);
+
+      const forbidden = await worker.fetch(
+        new Request('https://bot.example.com/trigger', { method: 'POST' }),
+        { GITHUB_TOKEN: 'ghp_FAKE' }
+      );
+      assert.equal(forbidden.status, 403);
+
+      const ok = await worker.fetch(
+        new Request('https://bot.example.com/trigger', {
+          method: 'POST',
+          headers: { 'X-Telegram-Bot-Api-Secret-Token': ENV.WEBHOOK_SECRET },
+        }),
+        ghEnv
+      );
+      assert.equal(ok.status, 200);
+      assert.equal(dispatched.length, 1);
+      assert.equal(
+        dispatched[0].url,
+        'https://api.github.com/repos/Denyysss/ai-radar/actions/workflows/update-radar.yml/dispatches'
+      );
+      assert.equal(dispatched[0].init.headers.Authorization, 'Bearer ghp_FAKE_TOKEN_123');
+      assert.deepEqual(JSON.parse(dispatched[0].init.body), { ref: 'main' });
+
+      const waited = [];
+      await worker.scheduled({}, ghEnv, { waitUntil: (p) => waited.push(p) });
+      assert.equal(waited.length, 1);
+      const schedRes = await waited[0];
+      assert.equal(schedRes.ok, true);
+
+      const skipped = await triggerGithubWorkflow({}, globalThis.fetch);
+      assert.equal(skipped.ok, false);
+      assert.equal(skipped.skipped, true);
+    } finally {
+      globalThis.fetch = origFetch;
+    }
   });
 });

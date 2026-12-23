@@ -5,14 +5,23 @@ compatibility_date = "2026-10-01"
 [vars]
 DATA_URL = "https://denyysss.github.io/ai-radar/data/items.json"
 MINI_APP_URL = "https://denyysss.github.io/ai-radar/"
+GITHUB_REPO = "Denyysss/ai-radar"
+GITHUB_WORKFLOW = "update-radar.yml"
+GITHUB_REF = "main"
 # Optional comma-separated allowlist of Telegram chat IDs:
 # ALLOWED_CHAT_IDS = "123456789,-1001234567890"
 # Optional bot username (without @) to ignore /cmd@other_bot in groups:
 # BOT_USERNAME = "ai_radar_ua_news_bot"
 
-# Secrets (NEVER commit real values here — set via Wrangler CLI):
+# Reliable 24/7 Cron Trigger — dispatches GitHub Actions `update-radar.yml` every 2 hours
+# at minute :15 UTC (requires GITHUB_TOKEN secret with Actions: Read & write on Denyysss/ai-radar).
+[triggers]
+crons = ["15 */2 * * *"]
+
+# Secrets (NEVER commit real values here — set via Wrangler CLI or Cloudflare Secrets Store):
 #   npx wrangler secret put TELEGRAM_BOT_TOKEN
 #   npx wrangler secret put WEBHOOK_SECRET
+#   npx wrangler secret put GITHUB_TOKEN
 #
 # Cloudflare Secrets Store bindings (keeps dashboard settings in sync on deploy):
 [[secrets_store_secrets]]

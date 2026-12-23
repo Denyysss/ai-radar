@@ -198,3 +198,8 @@ python bot-worker\setup_bot.py --webhook-url "https://ai-radar-bot.<sub-domain>.
 ### 3. Окремі вкладки в супергрупі (Telegram Topics) та хештеги
 - У каналі кожен пост автоматично отримує клікабельні хештеги (`#релізи`, `#ліміти`, `#курси`, `#халява`, `#безкоштовно`, `#гаряче`) і кнопку **«Усі фільтри»** з переходом одразу на відповідну категорію на сайті.
 - Якщо додати бота в **супергрупу з увімкненими темами (Topics)**, можна задати окремі GitHub Secrets: `TELEGRAM_TOPIC_RELEASE`, `TELEGRAM_TOPIC_LIMITS`, `TELEGRAM_TOPIC_COURSE`, `TELEGRAM_TOPIC_FREEBIE` — і бот розкладатиме кожну категорію у власну гілку.
+
+### 4. Надійний розклад 24/7 через Cloudflare Cron Trigger
+Оскільки вбудований cron у GitHub Actions інколи затримується або пропускається на публічних репозиторіях, воркер `bot-worker` уже містить **`[triggers] crons = ["15 */2 * * *"]`** і метод `scheduled()`, який точно кожні 2 години запускає `update-radar.yml` через GitHub API (`POST /trigger` також доступний вручну з заголовком `X-Telegram-Bot-Api-Secret-Token`).
+
+Щоб увімкнути його, створіть **Fine-grained Personal Access Token** на GitHub (тільки для репозиторію `Denyysss/ai-radar`, дозвіл **`Actions: Read and write`**) і додайте його в **Cloudflare Worker `ai-radar` → Settings → Variables and Secrets** (або Secrets Store) під назвою **`GITHUB_TOKEN`**.
