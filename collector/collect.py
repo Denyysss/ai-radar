@@ -13,6 +13,7 @@ import os
 import re
 import sys
 import tempfile
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -47,6 +48,12 @@ MAX_ITEMS = _env_int("MAX_ITEMS", 150, min_val=1)
 MIN_PER_CATEGORY = 15
 MAX_SENT_IDS = 2000
 DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"
+FALLBACK_GEMINI_MODELS = (
+    "gemini-3.5-flash-lite",
+    "gemini-3.6-flash",
+    "gemini-3.1-flash-lite",
+    "gemini-3.8-flash",
+)
 GEMINI_BATCH_SIZE = 12
 MAX_GEMINI_ITEMS = 30
 
@@ -806,7 +813,11 @@ def summarize_with_gemini(
     updates: dict[str, dict[str, Any]] = {}
 
     clean_model = model.strip().removeprefix("models/") or DEFAULT_GEMINI_MODEL
-    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{urllib.parse.quote(clean_model, safe='.-')}:generateContent"
+    model_chain: list[str] = []
+    for cand_model in (clean_model, *FALLBACK_GEMINI_MODELS):
+        if cand_model and cand_model not in model_chain:
+            model_chain.append(cand_model)
+    preferred_model_idx = 0
     schema = {
         "type": "ARRAY",
         "items": {
@@ -862,18 +873,64 @@ def summarize_with_gemini(
                 "responseSchema": schema,
             },
         }
-        req = urllib.request.Request(
-            endpoint,
-            data=json.dumps(body).encode("utf-8"),
-            headers={
-                "Content-Type": "application/json",
-                "x-goog-api-key": api_key,
-            },
-            method="POST",
-        )
+        payload_bytes = json.dumps(body).encode("utf-8")
+        batch_num = (start // GEMINI_BATCH_SIZE) + 1
+        total_batches = (len(candidates) + GEMINI_BATCH_SIZE - 1) // GEMINI_BATCH_SIZE
+        raw: dict[str, Any] | None = None
+        used_model = ""
+        last_err = ""
+        auth_failed = False
+
+        # Try active preferred model first, falling back on 503/429/404 spikes
+        for offset in range(len(model_chain)):
+            m_idx = (preferred_model_idx + offset) % len(model_chain)
+            active_model = model_chain[m_idx]
+            endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{urllib.parse.quote(active_model, safe='.-')}:generateContent"
+            for attempt in range(2):
+                req = urllib.request.Request(
+                    endpoint,
+                    data=payload_bytes,
+                    headers={
+                        "Content-Type": "application/json",
+                        "x-goog-api-key": api_key,
+                    },
+                    method="POST",
+                )
+                try:
+                    with urllib.request.urlopen(req, timeout=45) as resp:
+                        raw = json.loads(resp.read(2_000_000).decode("utf-8", errors="replace"))
+                    used_model = active_model
+                    preferred_model_idx = m_idx
+                    break
+                except urllib.error.HTTPError as http_exc:
+                    last_err = sanitize_error(http_exc, [api_key])
+                    if http_exc.code in (401, 403):
+                        print(f"[warn] Gemini auth failed ({last_err}); stopping enrichment.")
+                        auth_failed = True
+                        break
+                    if http_exc.code in (404, 400):
+                        # Model unavailable or rejected request — jump immediately to next fallback model
+                        break
+                    if attempt == 0 and http_exc.code in (429, 500, 502, 503, 504):
+                        time.sleep(1.5)
+                        continue
+                    break
+                except Exception as exc:
+                    last_err = sanitize_error(exc, [api_key])
+                    if attempt == 0:
+                        time.sleep(1.5)
+                        continue
+                    break
+            if raw is not None or auth_failed:
+                break
+
+        if raw is None:
+            print(f"[warn] Gemini batch {batch_num}/{total_batches} failed ({last_err}); keeping rule-based text for this batch.")
+            if auth_failed:
+                break
+            continue
+
         try:
-            with urllib.request.urlopen(req, timeout=45) as resp:
-                raw = json.loads(resp.read(2_000_000).decode("utf-8", errors="replace"))
             candidates_raw = raw.get("candidates") or []
             if not candidates_raw or not isinstance(candidates_raw[0], dict):
                 continue
@@ -886,6 +943,7 @@ def summarize_with_gemini(
             parsed = json.loads(text_out)
             if not isinstance(parsed, list):
                 continue
+            applied_in_batch = 0
             for row in parsed:
                 if not isinstance(row, dict):
                     continue
@@ -896,9 +954,11 @@ def summarize_with_gemini(
                     dropped_ids.add(rid)
                     continue
                 updates[rid] = row
+                applied_in_batch += 1
+            print(f"[info] Gemini batch {batch_num}/{total_batches}: localized {applied_in_batch}/{len(batch)} items via {used_model}.")
         except Exception as exc:
-            print(f"[warn] Gemini enrichment batch failed ({sanitize_error(exc, [api_key])}); falling back to rule-based output.")
-            break
+            print(f"[warn] Gemini batch {batch_num}/{total_batches} parse error ({sanitize_error(exc, [api_key])}); continuing.")
+            continue
 
     enriched: list[dict[str, Any]] = []
     summarized_count = 0
