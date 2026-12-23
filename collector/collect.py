@@ -794,12 +794,13 @@ def summarize_with_gemini(
     items: list[dict[str, Any]],
     api_key: str,
     model: str = DEFAULT_GEMINI_MODEL,
+    max_items: int = MAX_GEMINI_ITEMS,
 ) -> tuple[list[dict[str, Any]], int]:
     """Optionally translate/enrich top items to crisp Ukrainian via Gemini REST API."""
     if not api_key or not items:
         return items, 0
 
-    candidates = sorted(items, key=lambda x: (x.get("score", 0), x.get("published_at", "")), reverse=True)[:MAX_GEMINI_ITEMS]
+    candidates = sorted(items, key=lambda x: (x.get("score", 0), x.get("published_at", "")), reverse=True)[:max_items]
     candidate_ids = {it["id"] for it in candidates}
     dropped_ids: set[str] = set()
     updates: dict[str, dict[str, Any]] = {}
@@ -871,7 +872,7 @@ def summarize_with_gemini(
             method="POST",
         )
         try:
-            with urllib.request.urlopen(req, timeout=30) as resp:
+            with urllib.request.urlopen(req, timeout=45) as resp:
                 raw = json.loads(resp.read(2_000_000).decode("utf-8", errors="replace"))
             candidates_raw = raw.get("candidates") or []
             if not candidates_raw or not isinstance(candidates_raw[0], dict):
@@ -1109,6 +1110,25 @@ def send_telegram_alert(
         return False, sanitize_error(exc, [bot_token])
 
 
+CYRILLIC_RE = re.compile(r"[а-яіїєґА-ЯІЇЄҐ]")
+BOILERPLATE_UK_PREFIXES = (
+    "Оновлення з джерела ",
+    "Обговорення на Hacker News",
+    "Матеріал із ",
+)
+
+
+def _needs_translation(item: dict[str, Any]) -> bool:
+    """Return True if an item's title/summary are not yet localized to Ukrainian."""
+    title = str(item.get("title") or "")
+    original = str(item.get("original_title") or title)
+    summary = str(item.get("summary") or "")
+    if title != original and (CYRILLIC_RE.search(title) or CYRILLIC_RE.search(summary)):
+        return False
+    has_real_uk_summary = bool(CYRILLIC_RE.search(summary)) and not summary.startswith(BOILERPLATE_UK_PREFIXES)
+    return not (CYRILLIC_RE.search(title) or has_real_uk_summary)
+
+
 def _is_truthy(val: str | None) -> bool:
     return (val or "").strip().lower() in ("1", "true", "yes", "on")
 
@@ -1121,8 +1141,8 @@ def merge_with_existing(new_items: list[dict[str, Any]], existing_items: list[di
     for item in new_items:
         iid = item["id"]
         prev = existing_by_id.get(iid)
-        # Preserve previous AI-translated Ukrainian title if current run didn't translate it
-        if prev and prev.get("title") != prev.get("original_title") and item.get("title") == item.get("original_title"):
+        # Preserve previous AI-translated Ukrainian title/summary if current run didn't translate it
+        if prev and (not _needs_translation(prev) or prev.get("title") != prev.get("original_title")) and _needs_translation(item):
             kept = dict(prev)
             kept["collected_at"] = item["collected_at"]
             merged.append(kept)
@@ -1169,6 +1189,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--min-score", type=int, default=None, help="Minimum score for Telegram alerts")
     parser.add_argument("--seed-sent", action="store_true", help="Mark current items as sent without notifying Telegram")
     parser.add_argument("--no-ai", action="store_true", help="Skip Gemini API enrichment")
+    parser.add_argument("--translate-existing", action="store_true", help="Backfill Ukrainian translation for existing untranslated items")
     parser.add_argument("--limit-per-source", type=int, default=None, help="Cap items parsed per source")
     args = parser.parse_args(argv)
 
@@ -1176,6 +1197,7 @@ def main(argv: list[str] | None = None) -> int:
     min_tg_score = args.min_score if args.min_score is not None else int(os.environ.get("MIN_TELEGRAM_SCORE", "55") or "55")
     max_tg = args.max_tg if args.max_tg is not None else int(os.environ.get("MAX_TELEGRAM_PER_RUN", "5") or "5")
     skip_initial_tg = _is_truthy(os.environ.get("SKIP_INITIAL_TELEGRAM")) or _is_truthy(os.environ.get("INITIAL_SEED_SKIP_TG"))
+    translate_existing = args.translate_existing or _is_truthy(os.environ.get("TRANSLATE_EXISTING"))
 
     gemini_key = "" if args.no_ai else (os.environ.get("GEMINI_API_KEY") or "").strip()
     gemini_model = (os.environ.get("GEMINI_MODEL") or DEFAULT_GEMINI_MODEL).strip() or DEFAULT_GEMINI_MODEL
@@ -1207,18 +1229,58 @@ def main(argv: list[str] | None = None) -> int:
             raw_items.extend(fetched)
 
     deduped_new = deduplicate_items(raw_items)
+    final_items = merge_with_existing(deduped_new, existing_items)
 
-    # Enrich only genuinely new items when Gemini key is present (avoid wasting quota on unchanged items)
+    loaded_sent = load_json_file(SENT_IDS_PATH, [])
+    sent_ids: list[str] = [str(x) for x in loaded_sent if isinstance(x, str)] if isinstance(loaded_sent, list) else []
+    sent_set = set(sent_ids)
+
+    # Enrich new items AND any untranslated Telegram candidates (or full backlog with --translate-existing)
     ai_summarized = 0
     if gemini_key:
-        to_enrich = [it for it in deduped_new if it["id"] not in existing_ids]
-        if to_enrich:
-            enrich_ids = {it["id"] for it in to_enrich}
-            keep_as_is = [it for it in deduped_new if it["id"] not in enrich_ids]
-            enriched, ai_summarized = summarize_with_gemini(to_enrich, gemini_key, gemini_model)
-            deduped_new = enriched + keep_as_is
+        eligible_preview = [
+            it for it in final_items
+            if it["id"] not in sent_set and int(it.get("score", 0)) >= min_tg_score
+        ]
+        eligible_preview.sort(key=lambda x: (int(x.get("score", 0)), x.get("published_at", "")), reverse=True)
+        priority_ids = {it["id"] for it in eligible_preview[: max(0, max_tg)] if _needs_translation(it)}
+        brand_new_ids = {it["id"] for it in final_items if it["id"] not in existing_ids and _needs_translation(it)}
 
-    final_items = merge_with_existing(deduped_new, existing_items)
+        max_budget = MAX_ITEMS if translate_existing else MAX_GEMINI_ITEMS
+        selected_map: dict[str, dict[str, Any]] = {}
+        # 1. Priority: upcoming Telegram alerts + genuinely new items
+        for it in final_items:
+            if it["id"] in priority_ids or it["id"] in brand_new_ids:
+                selected_map[it["id"]] = it
+        # 2. Fill remaining budget with highest-scored untranslated items
+        if len(selected_map) < max_budget:
+            untranslated_sorted = sorted(
+                [it for it in final_items if it["id"] not in selected_map and _needs_translation(it)],
+                key=lambda x: (int(x.get("score", 0)), x.get("published_at", "")),
+                reverse=True,
+            )
+            for it in untranslated_sorted:
+                if len(selected_map) >= max_budget:
+                    break
+                selected_map[it["id"]] = it
+
+        if selected_map:
+            to_enrich = list(selected_map.values())
+            enriched, ai_summarized = summarize_with_gemini(
+                to_enrich, gemini_key, gemini_model, max_items=max_budget
+            )
+            enriched_by_id = {it["id"]: it for it in enriched}
+            dropped_by_gemini = set(selected_map.keys()) - set(enriched_by_id.keys())
+            rebuilt: list[dict[str, Any]] = []
+            for it in final_items:
+                iid = it["id"]
+                if iid in dropped_by_gemini and iid not in sent_set:
+                    continue
+                rebuilt.append(enriched_by_id.get(iid, it))
+            rebuilt.sort(key=lambda x: (x.get("published_at", ""), int(x.get("score", 0))), reverse=True)
+            final_items = rebuilt
+
+    localized_total = sum(1 for it in final_items if not _needs_translation(it))
 
     categories_count = {c: 0 for c in ALLOWED_CATEGORIES}
     for it in final_items:
@@ -1232,7 +1294,7 @@ def main(argv: list[str] | None = None) -> int:
         "sources_checked": len(source_statuses),
         "sources_ok": sum(1 for s in source_statuses if s["ok"]),
         "sources": source_statuses,
-        "ai_summarized": ai_summarized,
+        "ai_summarized": localized_total if localized_total else ai_summarized,
         "categories": categories_count,
     }
 
@@ -1243,7 +1305,7 @@ def main(argv: list[str] | None = None) -> int:
         print("[dry-run] Skipping writes to web/data/items.json and web/data/meta.json.")
 
     print(f"Collected {len(raw_items)} raw -> {len(final_items)} stored items from {meta['sources_ok']}/{meta['sources_checked']} sources.")
-    print(f"Categories: {json.dumps(categories_count, ensure_ascii=False)} | AI summarized: {ai_summarized}")
+    print(f"Categories: {json.dumps(categories_count, ensure_ascii=False)} | AI summarized this run: {ai_summarized} (total UK: {localized_total})")
     failed = [s for s in source_statuses if not s["ok"]]
     if failed:
         print("Failed sources:")
@@ -1251,9 +1313,6 @@ def main(argv: list[str] | None = None) -> int:
             print(f"  - {fs['id']}: {fs['error']}")
 
     # Telegram dispatch
-    loaded_sent = load_json_file(SENT_IDS_PATH, [])
-    sent_ids: list[str] = [str(x) for x in loaded_sent if isinstance(x, str)] if isinstance(loaded_sent, list) else []
-    sent_set = set(sent_ids)
 
     if args.seed_sent or (not sent_ids and skip_initial_tg):
         new_seed_ids = [it["id"] for it in final_items if it["id"] not in sent_set]

@@ -342,6 +342,81 @@ class TestTelegramAndErrorHandling(unittest.TestCase):
         self.assertNotIn("ABC-DEF_ghi", cleaned)
         self.assertNotIn("SECRET123", cleaned)
 
+    def test_needs_translation_detection(self) -> None:
+        self.assertTrue(
+            collect._needs_translation(
+                {
+                    "title": "Introducing Claude Opus 5.6",
+                    "original_title": "Introducing Claude Opus 5.6",
+                    "summary": "Оновлення з джерела Anthropic News.",
+                }
+            )
+        )
+        self.assertFalse(
+            collect._needs_translation(
+                {
+                    "title": "Представлено Claude Opus 5.6",
+                    "original_title": "Introducing Claude Opus 5.6",
+                    "summary": "Anthropic випустила нову модель.",
+                }
+            )
+        )
+        self.assertFalse(
+            collect._needs_translation(
+                {
+                    "title": "GPT-6.2 Cyber",
+                    "original_title": "Introducing GPT-6.2 Cyber",
+                    "summary": "Нова модель безпеки від OpenAI.",
+                }
+            )
+        )
+
+    def test_main_translates_pending_telegram_candidates_even_if_existing(self) -> None:
+        existing_item = {
+            "id": "abc123def456",
+            "title": "OpenAI resets ChatGPT limits",
+            "original_title": "OpenAI resets ChatGPT limits",
+            "summary": "Monthly quotas were reset today.",
+            "url": "https://openai.com/news/reset",
+            "source": "OpenAI News",
+            "source_id": "openai-news",
+            "category": "limits",
+            "tags": ["hot", "limits", "official"],
+            "score": 95,
+            "published_at": "2026-12-23T10:00:00Z",
+            "collected_at": "2026-12-23T10:00:00Z",
+            "is_hot": True,
+            "is_free": True,
+        }
+        translated_item = dict(existing_item)
+        translated_item["title"] = "OpenAI скинула ліміти ChatGPT"
+        translated_item["summary"] = "Місячні квоти скинуто сьогодні."
+
+        def fake_load(path, default):
+            if path == collect.ITEMS_PATH:
+                return [existing_item]
+            if path == collect.SOURCES_PATH:
+                return []
+            return default
+
+        env = {
+            "GEMINI_API_KEY": "FAKE_GEMINI_KEY",
+            "TELEGRAM_BOT_TOKEN": "123:TEST",
+            "TELEGRAM_CHAT_ID": "-100123",
+        }
+        with (
+            mock.patch.dict(collect.os.environ, env, clear=True),
+            mock.patch.object(collect, "load_json_file", side_effect=fake_load),
+            mock.patch.object(collect, "summarize_with_gemini", return_value=([translated_item], 1)) as gem_mock,
+            mock.patch.object(collect, "atomic_write_json"),
+            mock.patch.object(collect, "send_telegram_alert", return_value=(True, None)) as send_mock,
+        ):
+            rc = collect.main(["--max-tg", "1"])
+        self.assertEqual(rc, 0)
+        gem_mock.assert_called_once()
+        sent_item = send_mock.call_args.args[0]
+        self.assertEqual(sent_item["title"], "OpenAI скинула ліміти ChatGPT")
+
 
 if __name__ == "__main__":
     unittest.main()

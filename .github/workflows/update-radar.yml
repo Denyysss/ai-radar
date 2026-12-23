@@ -21,6 +21,11 @@ on:
         type: string
         required: false
         default: '5'
+      translate_existing:
+        description: 'Перекласти українською всю поточну базу неперекладених новин через Gemini'
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -69,6 +74,7 @@ jobs:
           INPUT_DRY_RUN: ${{ inputs.dry_run }}
           INPUT_SEED_SENT: ${{ inputs.seed_sent }}
           INPUT_MAX_TG: ${{ inputs.max_tg }}
+          INPUT_TRANSLATE_EXISTING: ${{ inputs.translate_existing }}
         run: |
           set -euo pipefail
           args=()
@@ -77,6 +83,9 @@ jobs:
           fi
           if [ "$INPUT_SEED_SENT" = "true" ]; then
             args+=(--seed-sent)
+          fi
+          if [ "$INPUT_TRANSLATE_EXISTING" = "true" ]; then
+            args+=(--translate-existing)
           fi
           if [ -n "$INPUT_MAX_TG" ]; then
             if [[ ! "$INPUT_MAX_TG" =~ ^[0-9]+$ ]]; then
