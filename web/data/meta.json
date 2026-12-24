@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T00:53:56Z",
-  "total_items": 143,
+  "updated_at": "2026-12-24T09:14:43Z",
+  "total_items": 146,
   "sources_checked": 29,
-  "sources_ok": 27,
+  "sources_ok": 28,
   "sources": [
     {
       "id": "openai-news",
@@ -21,9 +21,9 @@
     {
       "id": "google-ai-blog",
       "name": "Google AI Blog",
-      "ok": false,
-      "count": 0,
-      "error": "The read operation timed out"
+      "ok": true,
+      "count": 12,
+      "error": null
     },
     {
       "id": "google-cloud-ai",
@@ -127,7 +127,7 @@
       "id": "hn-deepseek-open",
       "name": "HN: DeepSeek",
       "ok": true,
-      "count": 4,
+      "count": 3,
       "error": null
     },
     {
@@ -162,7 +162,7 @@
       "id": "devto-ai",
       "name": "Dev.to AI",
       "ok": true,
-      "count": 4,
+      "count": 3,
       "error": null
     },
     {
@@ -208,11 +208,11 @@
       "error": null
     }
   ],
-  "ai_summarized": 143,
+  "ai_summarized": 146,
   "categories": {
-    "release": 94,
+    "release": 96,
     "limits": 15,
     "course": 13,
-    "freebie": 21
+    "freebie": 22
   }
 }
