@@ -34,6 +34,11 @@ binding = "WEBHOOK_SECRET"
 store_id = "e1f7ed28fe384e07bd2dd9c690cc715e"
 secret_name = "WEBHOOK_SECRET"
 
+[[secrets_store_secrets]]
+binding = "GITHUB_TOKEN"
+store_id = "e1f7ed28fe384e07bd2dd9c690cc715e"
+secret_name = "GITHUB_TOKEN"
+
 # Deploy:
 #   cd bot-worker
 #   npx wrangler deploy
