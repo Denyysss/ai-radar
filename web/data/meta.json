@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T19:59:48Z",
-  "total_items": 145,
+  "updated_at": "2026-12-24T00:53:56Z",
+  "total_items": 143,
   "sources_checked": 29,
-  "sources_ok": 29,
+  "sources_ok": 27,
   "sources": [
     {
       "id": "openai-news",
@@ -14,16 +14,16 @@
     {
       "id": "deepmind-blog",
       "name": "Google DeepMind",
-      "ok": true,
-      "count": 12,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "google-ai-blog",
       "name": "Google AI Blog",
-      "ok": true,
-      "count": 12,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "The read operation timed out"
     },
     {
       "id": "google-cloud-ai",
@@ -208,11 +208,11 @@
       "error": null
     }
   ],
-  "ai_summarized": 145,
+  "ai_summarized": 143,
   "categories": {
-    "release": 95,
+    "release": 94,
     "limits": 15,
     "course": 13,
-    "freebie": 22
+    "freebie": 21
   }
 }
