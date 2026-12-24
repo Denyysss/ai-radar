@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T20:15:20Z",
+  "updated_at": "2026-12-24T22:15:17Z",
   "total_items": 148,
   "sources_checked": 29,
   "sources_ok": 29,
@@ -148,7 +148,7 @@
       "id": "hn-limit-reset",
       "name": "HN: Limit Resets & Quotas",
       "ok": true,
-      "count": 0,
+      "count": 6,
       "error": null
     },
     {
