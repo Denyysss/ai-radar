@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:15:39Z",
+  "updated_at": "2026-12-25T10:15:17Z",
   "total_items": 147,
   "sources_checked": 29,
   "sources_ok": 28,
@@ -14,9 +14,9 @@
     {
       "id": "deepmind-blog",
       "name": "Google DeepMind",
-      "ok": true,
-      "count": 12,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "google-ai-blog",
@@ -175,9 +175,9 @@
     {
       "id": "class-central",
       "name": "Class Central Report",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "count": 9,
+      "error": null
     },
     {
       "id": "coursera-blog",
