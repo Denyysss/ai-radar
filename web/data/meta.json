@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T23:16:17Z",
+  "updated_at": "2026-12-25T00:15:18Z",
   "total_items": 147,
   "sources_checked": 29,
-  "sources_ok": 28,
+  "sources_ok": 29,
   "sources": [
     {
       "id": "openai-news",
@@ -42,9 +42,9 @@
     {
       "id": "mistral-news",
       "name": "Mistral AI",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "count": 10,
+      "error": null
     },
     {
       "id": "huggingface-blog",
@@ -210,9 +210,9 @@
   ],
   "ai_summarized": 147,
   "categories": {
-    "release": 96,
+    "release": 97,
     "limits": 15,
     "course": 14,
-    "freebie": 22
+    "freebie": 21
   }
 }
