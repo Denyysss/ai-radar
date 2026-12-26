@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T08:15:38Z",
+  "updated_at": "2026-12-26T09:07:45Z",
   "total_items": 145,
   "sources_checked": 29,
-  "sources_ok": 27,
+  "sources_ok": 28,
   "sources": [
     {
       "id": "openai-news",
@@ -14,9 +14,9 @@
     {
       "id": "deepmind-blog",
       "name": "Google DeepMind",
-      "ok": false,
-      "count": 0,
-      "error": "not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "count": 12,
+      "error": null
     },
     {
       "id": "google-ai-blog",
@@ -210,9 +210,9 @@
   ],
   "ai_summarized": 145,
   "categories": {
-    "release": 101,
+    "release": 102,
     "limits": 15,
     "course": 13,
-    "freebie": 16
+    "freebie": 15
   }
 }
