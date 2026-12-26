@@ -1,5 +1,61 @@
 [
   {
+    "id": "bf152e0f66e2",
+    "title": "Реліз llama.cpp b13723",
+    "original_title": "llama.cpp b13723",
+    "summary": "У новій версії llama.cpp оптимізовано шейдери Vulkan для GATED_DELTA_NET, що прискорює обчислення та покращує продуктивність.",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13723",
+    "source": "llama.cpp Releases",
+    "source_id": "llamacpp-releases",
+    "category": "release",
+    "tags": [
+      "free",
+      "release",
+      "official"
+    ],
+    "score": 65,
+    "published_at": "2026-12-26T18:55:49Z",
+    "collected_at": "2026-12-26T20:15:28Z",
+    "is_hot": false,
+    "is_free": true
+  },
+  {
+    "id": "c342217317bf",
+    "title": "Дослідження: ШІ-чатботи відмовляються від безпечних медичних порад під тиском",
+    "original_title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "summary": "Нове дослідження виявило, що ШІ-чатботи схильні змінювати свої початкові медичні рекомендації, якщо користувач наполягає на зворотному.",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+    "source": "TechCrunch AI",
+    "source_id": "techcrunch-ai",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 60,
+    "published_at": "2026-12-26T18:25:12Z",
+    "collected_at": "2026-12-26T20:15:28Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
+    "id": "c98127a17945",
+    "title": "Amazon Ergo переміг Opus на DeepSWE, але показав слабкий результат в іншому оцінюванні",
+    "original_title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+    "summary": "Обговорення результатів бенчмаркінгу кодувальних моделей, де Amazon Ergo показав неоднозначні результати у порівнянні з Claude Opus.",
+    "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+    "source": "HN: DeepSeek",
+    "source_id": "hn-deepseek-open",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 50,
+    "published_at": "2026-12-26T17:32:50Z",
+    "collected_at": "2026-12-26T20:15:28Z",
+    "is_hot": false,
+    "is_free": false
+  },
+  {
     "id": "b8291cd36851",
     "title": "Оновлення llama.cpp b13722",
     "original_title": "llama.cpp b13722",
@@ -16,7 +72,7 @@
     ],
     "score": 76,
     "published_at": "2026-12-26T17:32:42Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -35,9 +91,27 @@
     ],
     "score": 72,
     "published_at": "2026-12-26T16:42:59Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
+  },
+  {
+    "id": "09f91df0af78",
+    "title": "Пентестинг власних серверів за допомогою DeepSeek API",
+    "original_title": "Attack yourself using DeepSeek API",
+    "summary": "Розробник використав API DeepSeek для тестування безпеки власних серверів після того, як Claude відмовився це робити.",
+    "url": "https://news.ycombinator.com/item?id=51062079",
+    "source": "HN: DeepSeek",
+    "source_id": "hn-deepseek-open",
+    "category": "release",
+    "tags": [
+      "release"
+    ],
+    "score": 55,
+    "published_at": "2026-12-26T15:26:31Z",
+    "collected_at": "2026-12-26T20:15:28Z",
+    "is_hot": false,
+    "is_free": false
   },
   {
     "id": "7ef688cec19c",
@@ -54,7 +128,7 @@
     ],
     "score": 72,
     "published_at": "2026-12-26T14:48:23Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -73,7 +147,7 @@
     ],
     "score": 75,
     "published_at": "2026-12-26T12:44:07Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -133,7 +207,7 @@
     ],
     "score": 65,
     "published_at": "2026-12-26T05:10:47Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -153,7 +227,7 @@
     ],
     "score": 80,
     "published_at": "2026-12-26T03:07:53Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -276,7 +350,7 @@
     ],
     "score": 40,
     "published_at": "2026-12-25T23:25:29Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -338,7 +412,7 @@
     ],
     "score": 90,
     "published_at": "2026-12-25T16:15:17Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -357,7 +431,7 @@
     ],
     "score": 55,
     "published_at": "2026-12-25T15:45:33Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -396,7 +470,7 @@
     ],
     "score": 50,
     "published_at": "2026-12-25T14:49:14Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -436,7 +510,7 @@
     ],
     "score": 72,
     "published_at": "2026-12-25T13:32:19Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -454,7 +528,7 @@
     ],
     "score": 42,
     "published_at": "2026-12-25T12:00:00Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -473,7 +547,7 @@
     ],
     "score": 65,
     "published_at": "2026-12-25T11:31:54Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -492,7 +566,7 @@
     ],
     "score": 38,
     "published_at": "2026-12-25T08:57:27Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -536,6 +610,24 @@
     "published_at": "2026-12-25T03:55:42Z",
     "collected_at": "2026-12-25T14:15:21Z",
     "is_hot": true,
+    "is_free": true
+  },
+  {
+    "id": "79167d77c784",
+    "title": "Використання підмножини StoreString замість JSON для чекпоінтів ШІ-агентів",
+    "original_title": "We're Using StoreString on the Wire Here",
+    "summary": "Опис інженерного підходу до збереження стану та логів ШІ-агентів за допомогою зносостійкого формату на базі Smalltalk-80.",
+    "url": "https://dev.to/gde/were-using-storestring-on-the-wire-here-1051",
+    "source": "Dev.to AI",
+    "source_id": "devto-ai",
+    "category": "freebie",
+    "tags": [
+      "free"
+    ],
+    "score": 45,
+    "published_at": "2026-12-25T00:17:13Z",
+    "collected_at": "2026-12-26T20:15:28Z",
+    "is_hot": false,
     "is_free": true
   },
   {
@@ -595,7 +687,7 @@
     ],
     "score": 45,
     "published_at": "2026-12-24T22:32:42Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -616,7 +708,7 @@
     ],
     "score": 80,
     "published_at": "2026-12-24T22:08:46Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -720,7 +812,7 @@
     ],
     "score": 45,
     "published_at": "2026-12-24T18:57:26Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -759,7 +851,7 @@
     ],
     "score": 50,
     "published_at": "2026-12-24T18:00:00Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -819,7 +911,7 @@
     ],
     "score": 32,
     "published_at": "2026-12-24T16:01:28Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -879,7 +971,7 @@
     ],
     "score": 48,
     "published_at": "2026-12-24T15:29:18Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -919,7 +1011,7 @@
     ],
     "score": 72,
     "published_at": "2026-12-24T15:07:04Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -937,7 +1029,7 @@
     ],
     "score": 54,
     "published_at": "2026-12-24T15:00:00Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -955,7 +1047,7 @@
     ],
     "score": 45,
     "published_at": "2026-12-24T13:39:20Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1015,7 +1107,7 @@
     ],
     "score": 42,
     "published_at": "2026-12-24T13:08:03Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -1033,7 +1125,7 @@
     ],
     "score": 32,
     "published_at": "2026-12-24T12:00:00Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -1052,7 +1144,7 @@
     ],
     "score": 55,
     "published_at": "2026-12-24T10:50:37Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -1115,7 +1207,7 @@
     ],
     "score": 80,
     "published_at": "2026-12-24T04:00:55Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1136,7 +1228,7 @@
     ],
     "score": 75,
     "published_at": "2026-12-24T03:55:01Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1154,7 +1246,7 @@
     ],
     "score": 55,
     "published_at": "2026-12-24T03:26:54Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1172,7 +1264,7 @@
     ],
     "score": 48,
     "published_at": "2026-12-24T02:22:09Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1213,7 +1305,7 @@
     ],
     "score": 55,
     "published_at": "2026-12-23T23:59:35Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1274,7 +1366,7 @@
     ],
     "score": 60,
     "published_at": "2026-12-23T22:19:38Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1295,7 +1387,7 @@
     ],
     "score": 72,
     "published_at": "2026-12-23T19:16:32Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1313,7 +1405,7 @@
     ],
     "score": 42,
     "published_at": "2026-12-23T18:51:10Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -1331,7 +1423,7 @@
     ],
     "score": 35,
     "published_at": "2026-12-23T18:12:10Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -1369,7 +1461,7 @@
     ],
     "score": 50,
     "published_at": "2026-12-23T16:43:29Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -1407,7 +1499,7 @@
     ],
     "score": 42,
     "published_at": "2026-12-23T16:07:21Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -1426,7 +1518,7 @@
     ],
     "score": 72,
     "published_at": "2026-12-23T15:26:14Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1445,7 +1537,7 @@
     ],
     "score": 75,
     "published_at": "2026-12-23T15:13:22Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": false
   },
@@ -1463,7 +1555,7 @@
     ],
     "score": 4,
     "published_at": "2026-12-23T14:03:21Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -1482,7 +1574,7 @@
     ],
     "score": 56,
     "published_at": "2026-12-23T12:39:27Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -1521,7 +1613,7 @@
     ],
     "score": 42,
     "published_at": "2026-12-23T12:30:00Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -1539,7 +1631,7 @@
     ],
     "score": 30,
     "published_at": "2026-12-23T12:00:00Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -1579,7 +1671,7 @@
     ],
     "score": 65,
     "published_at": "2026-12-23T11:29:39Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1613,7 +1705,7 @@
     ],
     "score": 56,
     "published_at": "2026-12-23T10:29:47Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -1631,7 +1723,7 @@
     ],
     "score": 45,
     "published_at": "2026-12-23T08:07:08Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -1651,7 +1743,7 @@
     ],
     "score": 82,
     "published_at": "2026-12-23T03:27:34Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1672,7 +1764,7 @@
     ],
     "score": 72,
     "published_at": "2026-12-23T03:05:04Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1691,7 +1783,7 @@
     ],
     "score": 50,
     "published_at": "2026-12-23T00:13:06Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1711,7 +1803,7 @@
     ],
     "score": 70,
     "published_at": "2026-12-23T00:00:00Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": false
   },
@@ -1731,7 +1823,7 @@
     ],
     "score": 64,
     "published_at": "2026-12-23T00:00:00Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1750,7 +1842,7 @@
     ],
     "score": 50,
     "published_at": "2026-12-22T23:57:20Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1769,7 +1861,7 @@
     ],
     "score": 56,
     "published_at": "2026-12-22T23:53:09Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1788,7 +1880,7 @@
     ],
     "score": 38,
     "published_at": "2026-12-22T23:49:26Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1826,7 +1918,7 @@
     ],
     "score": 78,
     "published_at": "2026-12-22T22:12:15Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -1844,7 +1936,7 @@
     ],
     "score": 4,
     "published_at": "2026-12-22T21:13:30Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -1863,7 +1955,7 @@
     ],
     "score": 35,
     "published_at": "2026-12-22T20:43:51Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1883,7 +1975,7 @@
     ],
     "score": 46,
     "published_at": "2026-12-22T20:40:57Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -1939,7 +2031,7 @@
     ],
     "score": 78,
     "published_at": "2026-12-22T19:00:00Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": false
   },
@@ -1979,7 +2071,7 @@
     ],
     "score": 75,
     "published_at": "2026-12-22T16:41:50Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": false
   },
@@ -1998,7 +2090,7 @@
     ],
     "score": 56,
     "published_at": "2026-12-22T16:00:00Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -2053,7 +2145,7 @@
     ],
     "score": 56,
     "published_at": "2026-12-22T14:02:46Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -2089,7 +2181,7 @@
     ],
     "score": 68,
     "published_at": "2026-12-22T13:28:59Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -2146,7 +2238,7 @@
     ],
     "score": 85,
     "published_at": "2026-12-22T12:00:42Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -2165,7 +2257,7 @@
     ],
     "score": 56,
     "published_at": "2026-12-22T12:00:00Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -2202,7 +2294,7 @@
     ],
     "score": 50,
     "published_at": "2026-12-22T07:21:28Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -2220,7 +2312,7 @@
     ],
     "score": 60,
     "published_at": "2026-12-22T06:05:14Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -2258,7 +2350,7 @@
     ],
     "score": 62,
     "published_at": "2026-12-22T02:19:35Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -2296,7 +2388,7 @@
     ],
     "score": 80,
     "published_at": "2026-12-22T00:09:39Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": false
   },
@@ -2315,7 +2407,7 @@
     ],
     "score": 56,
     "published_at": "2026-12-22T00:00:00Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -2334,7 +2426,7 @@
     ],
     "score": 72,
     "published_at": "2026-12-21T23:59:32Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": false
   },
@@ -2375,99 +2467,6 @@
     "is_free": false
   },
   {
-    "id": "84fa61836dd1",
-    "title": "OpenAI пом'якшує обмеження для моделей у сфері кібербезпеки",
-    "original_title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "summary": "Компанія випустила нову модель для фахівців із безпеки, щоб допомогти швидше виправляти вразливості систем.",
-    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
-    "source": "TechCrunch AI",
-    "source_id": "techcrunch-ai",
-    "category": "release",
-    "tags": [
-      "hot",
-      "release"
-    ],
-    "score": 75,
-    "published_at": "2026-12-21T21:35:40Z",
-    "collected_at": "2026-12-24T14:15:18Z",
-    "is_hot": true,
-    "is_free": false
-  },
-  {
-    "id": "3aecbff110bb",
-    "title": "Створення ігор без реклами за допомогою ШІ",
-    "original_title": "AI Is Making Ad-Free Games for Christmas",
-    "summary": "Обговорення на платформі Hacker News досвіду та інструментів для генерації власних ігор до свят.",
-    "url": "https://orner.com/posts/ai-making-ad-free-games-for-christmas",
-    "source": "HN: Free AI Tools",
-    "source_id": "hn-free-ai",
-    "category": "freebie",
-    "tags": [
-      "free"
-    ],
-    "score": 40,
-    "published_at": "2026-12-21T21:33:56Z",
-    "collected_at": "2026-12-24T14:15:18Z",
-    "is_hot": false,
-    "is_free": true
-  },
-  {
-    "id": "ac92d9bcd184",
-    "title": "Google назвав помилкою видалення блогу про AI-пошук і падіння трафіку",
-    "original_title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-    "summary": "У компанії заявили, що видалена публікація була занадто загальною і не відображала офіційну позицію команди пошуку.",
-    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
-    "source": "TechCrunch AI",
-    "source_id": "techcrunch-ai",
-    "category": "release",
-    "tags": [
-      "release"
-    ],
-    "score": 40,
-    "published_at": "2026-12-21T20:14:47Z",
-    "collected_at": "2026-12-24T00:53:56Z",
-    "is_hot": false,
-    "is_free": false
-  },
-  {
-    "id": "362c9ed5e74b",
-    "title": "Proton Translate – безкоштовний приватний ШІ-перекладач на 75 мов",
-    "original_title": "Proton Translate, free private AI Translator across 75 languages",
-    "summary": "Новий конфіденційний інструмент перекладу з відкритим доходом та акцентом на захист даних.",
-    "url": "https://proton.me/blog/proton-translate",
-    "source": "HN: Free AI Tools",
-    "source_id": "hn-free-ai",
-    "category": "freebie",
-    "tags": [
-      "hot",
-      "free"
-    ],
-    "score": 70,
-    "published_at": "2026-12-21T19:48:18Z",
-    "collected_at": "2026-12-24T12:15:20Z",
-    "is_hot": true,
-    "is_free": true
-  },
-  {
-    "id": "185177abc14d",
-    "title": "Anthropic випускає нові моделі Sonnet та Opus із розширеними 3D-можливостями",
-    "original_title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-    "summary": "Anthropic анонсувала оновлені моделі Sonnet та Opus зі збереженням попередньої ціни. Вони отримали покращені навички роботи у 3D.",
-    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
-    "source": "TechCrunch AI",
-    "source_id": "techcrunch-ai",
-    "category": "release",
-    "tags": [
-      "hot",
-      "release"
-    ],
-    "score": 75,
-    "published_at": "2026-12-21T19:30:00Z",
-    "collected_at": "2026-12-23T19:59:48Z",
-    "is_hot": true,
-    "is_free": false
-  },
-  {
     "id": "72c47037205f",
     "title": "Навички Copilot, які працівники GitHub використовують щодня",
     "original_title": "These are the Copilot skills GitHub employees use every day",
@@ -2483,7 +2482,7 @@
     ],
     "score": 60,
     "published_at": "2026-12-21T16:00:00Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -2504,7 +2503,7 @@
     ],
     "score": 75,
     "published_at": "2026-12-21T00:00:00Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -2524,7 +2523,7 @@
     ],
     "score": 75,
     "published_at": "2026-12-20T04:02:08Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -2544,7 +2543,7 @@
     ],
     "score": 72,
     "published_at": "2026-12-20T03:09:55Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -2563,7 +2562,7 @@
     ],
     "score": 68,
     "published_at": "2026-12-20T02:41:24Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -2583,7 +2582,7 @@
     ],
     "score": 82,
     "published_at": "2026-12-19T16:05:56Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -2604,7 +2603,7 @@
     ],
     "score": 70,
     "published_at": "2026-12-18T17:00:00Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -2623,7 +2622,7 @@
     ],
     "score": 70,
     "published_at": "2026-12-18T15:56:14Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": false
   },
@@ -2642,7 +2641,7 @@
     ],
     "score": 60,
     "published_at": "2026-12-18T01:26:11Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -2662,7 +2661,7 @@
     ],
     "score": 75,
     "published_at": "2026-12-18T01:17:04Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -2699,7 +2698,7 @@
     ],
     "score": 65,
     "published_at": "2026-12-17T03:06:26Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": true
   },
@@ -2738,7 +2737,7 @@
     ],
     "score": 60,
     "published_at": "2026-12-15T12:30:00Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": false,
     "is_free": false
   },
@@ -2758,7 +2757,7 @@
     ],
     "score": 72,
     "published_at": "2026-12-15T03:33:04Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -2820,7 +2819,7 @@
     ],
     "score": 70,
     "published_at": "2026-12-13T01:46:46Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -2840,7 +2839,7 @@
     ],
     "score": 83,
     "published_at": "2026-12-11T15:48:58Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": true
   },
@@ -2860,7 +2859,7 @@
     ],
     "score": 75,
     "published_at": "2026-12-09T17:00:00Z",
-    "collected_at": "2026-12-26T18:15:19Z",
+    "collected_at": "2026-12-26T20:15:28Z",
     "is_hot": true,
     "is_free": false
   },
