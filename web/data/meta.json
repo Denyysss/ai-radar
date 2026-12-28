@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T00:15:18Z",
-  "total_items": 146,
+  "updated_at": "2026-12-28T00:19:11Z",
+  "total_items": 148,
   "sources_checked": 29,
   "sources_ok": 29,
   "sources": [
@@ -208,9 +208,9 @@
       "error": null
     }
   ],
-  "ai_summarized": 146,
+  "ai_summarized": 148,
   "categories": {
-    "release": 100,
+    "release": 102,
     "limits": 15,
     "course": 15,
     "freebie": 16
