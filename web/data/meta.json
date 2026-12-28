@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T16:15:18Z",
-  "total_items": 148,
+  "updated_at": "2026-12-28T18:15:20Z",
+  "total_items": 149,
   "sources_checked": 29,
   "sources_ok": 28,
   "sources": [
@@ -127,7 +127,7 @@
       "id": "hn-deepseek-open",
       "name": "HN: DeepSeek",
       "ok": true,
-      "count": 5,
+      "count": 6,
       "error": null
     },
     {
@@ -155,14 +155,14 @@
       "id": "devto-free",
       "name": "Dev.to Free & Promos",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "error": null
     },
     {
       "id": "devto-ai",
       "name": "Dev.to AI",
       "ok": true,
-      "count": 3,
+      "count": 4,
       "error": null
     },
     {
@@ -208,11 +208,11 @@
       "error": null
     }
   ],
-  "ai_summarized": 148,
+  "ai_summarized": 149,
   "categories": {
     "release": 100,
     "limits": 15,
     "course": 15,
-    "freebie": 18
+    "freebie": 19
   }
 }
