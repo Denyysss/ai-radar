@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:27:45Z",
+  "updated_at": "2026-12-28T20:15:20Z",
   "total_items": 149,
   "sources_checked": 29,
   "sources_ok": 29,
@@ -127,7 +127,7 @@
       "id": "hn-deepseek-open",
       "name": "HN: DeepSeek",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "error": null
     },
     {
@@ -155,7 +155,7 @@
       "id": "devto-free",
       "name": "Dev.to Free & Promos",
       "ok": true,
-      "count": 6,
+      "count": 7,
       "error": null
     },
     {
