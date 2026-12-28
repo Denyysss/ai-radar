@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:15:18Z",
+  "updated_at": "2026-12-28T12:15:22Z",
   "total_items": 148,
   "sources_checked": 29,
   "sources_ok": 28,
@@ -155,7 +155,7 @@
       "id": "devto-free",
       "name": "Dev.to Free & Promos",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "error": null
     },
     {
@@ -210,9 +210,9 @@
   ],
   "ai_summarized": 148,
   "categories": {
-    "release": 102,
+    "release": 101,
     "limits": 15,
     "course": 15,
-    "freebie": 16
+    "freebie": 17
   }
 }
