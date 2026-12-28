@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T18:15:20Z",
+  "updated_at": "2026-12-28T19:27:45Z",
   "total_items": 149,
   "sources_checked": 29,
-  "sources_ok": 28,
+  "sources_ok": 29,
   "sources": [
     {
       "id": "openai-news",
@@ -14,9 +14,9 @@
     {
       "id": "deepmind-blog",
       "name": "Google DeepMind",
-      "ok": false,
-      "count": 0,
-      "error": "not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "count": 12,
+      "error": null
     },
     {
       "id": "google-ai-blog",
@@ -127,7 +127,7 @@
       "id": "hn-deepseek-open",
       "name": "HN: DeepSeek",
       "ok": true,
-      "count": 6,
+      "count": 5,
       "error": null
     },
     {
