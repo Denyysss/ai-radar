@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T00:15:42Z",
+  "updated_at": "2026-12-29T02:15:20Z",
   "total_items": 149,
   "sources_checked": 29,
-  "sources_ok": 28,
+  "sources_ok": 29,
   "sources": [
     {
       "id": "openai-news",
@@ -175,9 +175,9 @@
     {
       "id": "class-central",
       "name": "Class Central Report",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "count": 9,
+      "error": null
     },
     {
       "id": "coursera-blog",
