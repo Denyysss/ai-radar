@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T00:15:19Z",
+  "updated_at": "2026-12-31T01:20:50Z",
   "total_items": 149,
   "sources_checked": 29,
   "sources_ok": 28,
@@ -127,7 +127,7 @@
       "id": "hn-deepseek-open",
       "name": "HN: DeepSeek",
       "ok": true,
-      "count": 6,
+      "count": 5,
       "error": null
     },
     {
