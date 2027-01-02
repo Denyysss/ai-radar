@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T07:13:24Z",
+  "updated_at": "2027-01-02T08:15:34Z",
   "total_items": 148,
   "sources_checked": 29,
-  "sources_ok": 29,
+  "sources_ok": 28,
   "sources": [
     {
       "id": "openai-news",
@@ -127,7 +127,7 @@
       "id": "hn-deepseek-open",
       "name": "HN: DeepSeek",
       "ok": true,
-      "count": 4,
+      "count": 3,
       "error": null
     },
     {
@@ -175,9 +175,9 @@
     {
       "id": "class-central",
       "name": "Class Central Report",
-      "ok": true,
-      "count": 9,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "coursera-blog",
