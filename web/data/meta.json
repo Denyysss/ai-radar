@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T15:52:45Z",
-  "total_items": 146,
+  "updated_at": "2027-01-02T16:15:15Z",
+  "total_items": 147,
   "sources_checked": 29,
   "sources_ok": 29,
   "sources": [
@@ -148,7 +148,7 @@
       "id": "hn-limit-reset",
       "name": "HN: Limit Resets & Quotas",
       "ok": true,
-      "count": 6,
+      "count": 0,
       "error": null
     },
     {
@@ -208,9 +208,9 @@
       "error": null
     }
   ],
-  "ai_summarized": 146,
+  "ai_summarized": 147,
   "categories": {
-    "release": 98,
+    "release": 99,
     "limits": 15,
     "course": 15,
     "freebie": 18
