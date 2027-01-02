@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:15:15Z",
+  "updated_at": "2027-01-02T14:15:14Z",
   "total_items": 146,
   "sources_checked": 29,
   "sources_ok": 28,
@@ -210,9 +210,9 @@
   ],
   "ai_summarized": 146,
   "categories": {
-    "release": 99,
+    "release": 98,
     "limits": 15,
     "course": 15,
-    "freebie": 17
+    "freebie": 18
   }
 }
